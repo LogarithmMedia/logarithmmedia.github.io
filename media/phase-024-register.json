@@ -1952,12 +1952,19 @@
     }
   ],
   "phase_06": {
-    "state": "planned",
+    "state": "accepted-local-draft",
     "deliverables": [
       "Isolated draft landing preview",
       "Three hero variations",
       "Responsive local-only enquiry flow"
-    ]
+    ],
+    "preview": "pages/web/creative-preview/index.html",
+    "hero_variants": [
+      "A: responsive website",
+      "B: human-led",
+      "C: portfolio demonstration"
+    ],
+    "evidence": "All six local browser/viewport cases pass three variants, two themes, image decoding, axe, FAQ, local-only form, reflow and six demo links. All 12 hero captures and four full-page captures visually inspected; mobile CTAs visible before the artwork. Firefox subpixel sizing tolerance 0.1 CSS px. Public verification pending."
   },
   "phase_07": {
     "state": "planned",
@@ -2051,7 +2058,13 @@
       "date": "2026-11-30",
       "phase": "05-clean",
       "state": "accepted-draft",
-      "evidence": "Twelve clean derivative JPEGs visually reviewed on a labelled sheet, with full subject fit, source hashes, dimensions, separate headlines and distinct output hashes. Public verification pending."
+      "evidence": "Twelve clean derivative JPEGs visually reviewed on a labelled sheet, with full subject fit, source hashes, dimensions, separate headlines and distinct output hashes. Pages run 46374952260 succeeded at c47010792c3c9717bc7cb6a7ef669874a32b5cb4; 18/18 public byte parity including reserved root; all six local and six public gallery browser cases passed (227 images)."
+    },
+    {
+      "date": "2026-11-30",
+      "phase": "06",
+      "state": "accepted-local-draft",
+      "evidence": "All six local browser/viewport cases pass three variants, two themes, image decoding, axe, FAQ, local-only form, reflow and six demo links. All 12 hero captures and four full-page captures visually inspected; mobile CTAs visible before the artwork. Firefox subpixel sizing tolerance 0.1 CSS px. Public verification pending."
     }
   ],
   "supplemental_assets": [
