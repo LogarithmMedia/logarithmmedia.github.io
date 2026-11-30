@@ -7478,6 +7478,142 @@
       "acceptance_score": 94,
       "demo_url": "../demos/web-development/stillform/",
       "fictional_demo": true
+    },
+    {
+      "id": "LM-MEDIA-WEB-SHW-003-A",
+      "collection": "LM-MEDIA-024",
+      "service": "web-development",
+      "subcategory": "website-showcase",
+      "title": "Harbour Practice — healthcare",
+      "variant": "A",
+      "visual_type": "screenshot-derived-website-showcase",
+      "concept": "003",
+      "concept_title": "Harbour Practice — healthcare",
+      "description": "Desktop and mobile views of a fictional clinic with a consultation room photograph and service navigation.",
+      "alt": "Desktop and mobile views of a fictional clinic with a consultation room photograph and service navigation.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/web-development/LM-MEDIA-WEB-SHW-003-A-harbour.webp",
+      "bytes": 105568,
+      "sha256": "078188eea17c03c05d1f814f9c2efdc0a2097c84469ee6889edc204745020ed6",
+      "source_sha256": "cf819f24a71dd4425a55a6d3caba080838170b068c5a173aff9d4cd3cc42f3e4",
+      "source_dimensions": [
+        1440,
+        900
+      ],
+      "source_screenshots": [
+        {
+          "path": "demos/web-development/harbour/screenshots/1440-light.png",
+          "sha256": "cf819f24a71dd4425a55a6d3caba080838170b068c5a173aff9d4cd3cc42f3e4",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/web-development/harbour/screenshots/390-light.png",
+          "sha256": "e9c7fb5bc4bfe3ec6894ee952c7a2407c36df16dee5dfe8643fdc2dec1aa6354",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "source_type": "Screenshot-derived actual HTML demonstration",
+      "processing": "Actual Chromium desktop and mobile viewport screenshots, proportionally resized inside navy device frames with transparent canvas and soft shadows; optimized WebP quality 91.",
+      "usage": [
+        "Web development portfolio",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 29.11,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Fictional functional HTML demonstration; screenshot-derived artwork visually checked on cool white and deep navy. Draft only. Consultation enquiry is simulated and no medical services are provided.",
+      "production_ready": false,
+      "acceptance_score": 95,
+      "demo_url": "../demos/web-development/harbour/",
+      "fictional_demo": true
+    },
+    {
+      "id": "LM-MEDIA-WEB-SHW-004-A",
+      "collection": "LM-MEDIA-024",
+      "service": "web-development",
+      "subcategory": "website-showcase",
+      "title": "Terrace & Field — real estate",
+      "variant": "A",
+      "visual_type": "screenshot-derived-website-showcase",
+      "concept": "004",
+      "concept_title": "Terrace & Field — real estate",
+      "description": "Desktop and mobile views of a fictional real estate website with architectural photography and residence navigation.",
+      "alt": "Desktop and mobile views of a fictional real estate website with architectural photography and residence navigation.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/web-development/LM-MEDIA-WEB-SHW-004-A-terrace.webp",
+      "bytes": 195062,
+      "sha256": "85423f731bdd79fb08f1e9089e297e7c0088485d6b7849f208b9133cd641704c",
+      "source_sha256": "69faaaaf8b5c0d2ed4c19994d00fec1721ded46f4a369537d3f6222b4d5527f1",
+      "source_dimensions": [
+        1440,
+        900
+      ],
+      "source_screenshots": [
+        {
+          "path": "demos/web-development/terrace/screenshots/1440-light.png",
+          "sha256": "69faaaaf8b5c0d2ed4c19994d00fec1721ded46f4a369537d3f6222b4d5527f1",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/web-development/terrace/screenshots/390-light.png",
+          "sha256": "1dd918e8ee57662d3027fb5dd964bf3ce564ec9494aaf15adaf3fd51ab0b3ab7",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "source_type": "Screenshot-derived actual HTML demonstration",
+      "processing": "Actual Chromium desktop and mobile viewport screenshots, proportionally resized inside navy device frames with transparent canvas and soft shadows; optimized WebP quality 91.",
+      "usage": [
+        "Web development portfolio",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 26.25,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Fictional functional HTML demonstration; screenshot-derived artwork visually checked on cool white and deep navy. Draft only. Residence photograph is reused in the hero and apartment card; properties and enquiry are fictional. Device composition revised to preserve the complete desktop headline.",
+      "production_ready": false,
+      "acceptance_score": 95,
+      "demo_url": "../demos/web-development/terrace/",
+      "fictional_demo": true
     }
   ],
   "collections": [
