@@ -293,9 +293,32 @@
       "phase": 1,
       "batch": "01.3",
       "category": "technical",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 19,
+          "craftsmanship": 19,
+          "originality": 14,
+          "technical": 15,
+          "placement": 10
+        },
+        "total": 96,
+        "visual_checks": "Final WebP individually reviewed on cool white and deep navy. Clean theme-editor composition, natural beige products and small botanical accents; generic interface with no platform branding or partnership claim. Editorial draft acceptance; owner review required."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 142738,
+      "sha256": "06fbb9b7cbde3be715d48d782bbc531c3f840214925be1c58d905f35c31b533c",
+      "source_sha256": "4c17c8610c65c8460ef8d017fb1cd2da8f3c99e21b2eae5e5ea899ba86c3815a",
+      "alpha_zero_pct": 43.78,
+      "edge_alpha_max": 0,
+      "alt": "A storefront theme editor with neutral beauty products, mobile preview and movable content tiles.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-009-A-shopify-store-development.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved."
     },
     {
       "id": "LM-MEDIA-ECOM-010-A",
@@ -303,9 +326,32 @@
       "phase": 1,
       "batch": "01.3",
       "category": "technical",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 19,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 93,
+        "visual_checks": "Final WebP individually reviewed on cool white and deep navy. Distinct modular composition; curved cobalt band is a recurring decorative motif, and the interface is platform-neutral. Editorial draft acceptance; owner review required."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 102746,
+      "sha256": "ebc4bcbddc491d13b2a15bb2a39b4e135c5b2b1282a062efdd3da57648780c97",
+      "source_sha256": "f5498fea3335f843e59e7f261a2345048682aad34ee4622a5d6e4dceb2335e13",
+      "alpha_zero_pct": 43.54,
+      "edge_alpha_max": 0,
+      "alt": "A product-management panel with modular catalog, shopping bag and settings components, plus a storefront preview.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-010-A-woocommerce-store-development.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved."
     },
     {
       "id": "LM-MEDIA-ECOM-011-A",
@@ -313,9 +359,32 @@
       "phase": 1,
       "batch": "01.3",
       "category": "technical",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 14,
+          "technical": 15,
+          "placement": 10
+        },
+        "total": 97,
+        "visual_checks": "Final WebP individually reviewed on cool white and deep navy. Clear migration comparison with natural merchandise tones; illustrative design comparison without promised outcomes. Editorial draft acceptance; owner review required."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 104846,
+      "sha256": "eff4f5008dded5bdc6c019ec3390782f0e6524d1bb62576725690033e9769e1e",
+      "source_sha256": "a99832506dc5c83ebf6ae0ddbeb70714ab252db52aab562be0df9e2678c03a75",
+      "alpha_zero_pct": 45.55,
+      "edge_alpha_max": 0,
+      "alt": "A muted legacy storefront and refined responsive storefront with a product transfer tray.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-011-A-store-redesign-and-migration.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved."
     },
     {
       "id": "LM-MEDIA-ECOM-012-A",
@@ -323,9 +392,32 @@
       "phase": 1,
       "batch": "01.3",
       "category": "technical",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 14,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 96,
+        "visual_checks": "Final WebP individually reviewed on cool white and deep navy. Clear shopping sequence; generic readable Checkout and Order Confirmed labels are illustrative UI, no numeric performance or conversion claims. Editorial draft acceptance; owner review required."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 109428,
+      "sha256": "48fa26bed4ff5f08bc22b28c3ac52acd8d5a0f9e611f75863fdd1a521f6bf742",
+      "source_sha256": "d9069c395bc74381e635e14b6cc0f6d91a8eb0e757465cbac50139e80029dda9",
+      "alpha_zero_pct": 46.91,
+      "edge_alpha_max": 0,
+      "alt": "A product detail card, shopping basket, checkout confirmation panel and unnumbered performance dial.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-012-A-conversion-and-store-performance.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved."
     },
     {
       "id": "LM-MEDIA-ECOM-001-B",
@@ -937,6 +1029,13 @@
     },
     {
       "batch": "01.2",
+      "state": "accepted-draft",
+      "accepted": 4,
+      "planned_total": 64,
+      "visual_review": "4/4 individually reviewed on cool white and deep navy; editorial scores, checksum, alpha and edge verification; public deployment verified at caa2520ba4b0d70b02ce05b7e136a40c054484e2 (run 46389496514)."
+    },
+    {
+      "batch": "01.3",
       "state": "accepted-draft",
       "accepted": 4,
       "planned_total": 64,

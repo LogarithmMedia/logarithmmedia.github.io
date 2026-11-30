@@ -3,7 +3,7 @@
   "collection": "LM-MEDIA",
   "title": "Media Library",
   "release_status": "draft",
-  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review.",
+  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review.",
   "assets": [
     {
       "id": "LM-MEDIA-SVC-001-A",
@@ -9928,6 +9928,198 @@
       "review_notes": "Final WebP individually reviewed on cool white and deep navy. Compact structured straight-line connections; restrained blue highlight; no performance claims. Editorial draft acceptance; owner review required.",
       "production_ready": false,
       "acceptance_score": 95
+    },
+    {
+      "id": "LM-MEDIA-ECOM-009-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "technical-illustrations",
+      "title": "Shopify store development",
+      "variant": "A",
+      "visual_type": "3d-object-only",
+      "concept": "009",
+      "concept_title": "Shopify store development",
+      "description": "A storefront theme editor with neutral beauty products, mobile preview and movable content tiles.",
+      "alt": "A storefront theme editor with neutral beauty products, mobile preview and movable content tiles.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-009-A-shopify-store-development.webp",
+      "bytes": 142738,
+      "sha256": "06fbb9b7cbde3be715d48d782bbc531c3f840214925be1c58d905f35c31b533c",
+      "source_sha256": "4c17c8610c65c8460ef8d017fb1cd2da8f3c99e21b2eae5e5ea899ba86c3815a",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated conceptual artwork",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 43.78,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Final WebP individually reviewed on cool white and deep navy. Clean theme-editor composition, natural beige products and small botanical accents; generic interface with no platform branding or partnership claim. Editorial draft acceptance; owner review required.",
+      "production_ready": false,
+      "acceptance_score": 96
+    },
+    {
+      "id": "LM-MEDIA-ECOM-010-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "technical-illustrations",
+      "title": "WooCommerce store development",
+      "variant": "A",
+      "visual_type": "3d-object-only",
+      "concept": "010",
+      "concept_title": "WooCommerce store development",
+      "description": "A product-management panel with modular catalog, shopping bag and settings components, plus a storefront preview.",
+      "alt": "A product-management panel with modular catalog, shopping bag and settings components, plus a storefront preview.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-010-A-woocommerce-store-development.webp",
+      "bytes": 102746,
+      "sha256": "ebc4bcbddc491d13b2a15bb2a39b4e135c5b2b1282a062efdd3da57648780c97",
+      "source_sha256": "f5498fea3335f843e59e7f261a2345048682aad34ee4622a5d6e4dceb2335e13",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated conceptual artwork",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 43.54,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Final WebP individually reviewed on cool white and deep navy. Distinct modular composition; curved cobalt band is a recurring decorative motif, and the interface is platform-neutral. Editorial draft acceptance; owner review required.",
+      "production_ready": false,
+      "acceptance_score": 93
+    },
+    {
+      "id": "LM-MEDIA-ECOM-011-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "technical-illustrations",
+      "title": "Store redesign and migration",
+      "variant": "A",
+      "visual_type": "3d-object-only",
+      "concept": "011",
+      "concept_title": "Store redesign and migration",
+      "description": "A muted legacy storefront and refined responsive storefront with a product transfer tray.",
+      "alt": "A muted legacy storefront and refined responsive storefront with a product transfer tray.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-011-A-store-redesign-and-migration.webp",
+      "bytes": 104846,
+      "sha256": "eff4f5008dded5bdc6c019ec3390782f0e6524d1bb62576725690033e9769e1e",
+      "source_sha256": "a99832506dc5c83ebf6ae0ddbeb70714ab252db52aab562be0df9e2678c03a75",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated conceptual artwork",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 45.55,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Final WebP individually reviewed on cool white and deep navy. Clear migration comparison with natural merchandise tones; illustrative design comparison without promised outcomes. Editorial draft acceptance; owner review required.",
+      "production_ready": false,
+      "acceptance_score": 97
+    },
+    {
+      "id": "LM-MEDIA-ECOM-012-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "technical-illustrations",
+      "title": "Conversion and store performance",
+      "variant": "A",
+      "visual_type": "3d-object-only",
+      "concept": "012",
+      "concept_title": "Conversion and store performance",
+      "description": "A product detail card, shopping basket, checkout confirmation panel and unnumbered performance dial.",
+      "alt": "A product detail card, shopping basket, checkout confirmation panel and unnumbered performance dial.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-012-A-conversion-and-store-performance.webp",
+      "bytes": 109428,
+      "sha256": "48fa26bed4ff5f08bc22b28c3ac52acd8d5a0f9e611f75863fdd1a521f6bf742",
+      "source_sha256": "d9069c395bc74381e635e14b6cc0f6d91a8eb0e757465cbac50139e80029dda9",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated conceptual artwork",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 46.91,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Final WebP individually reviewed on cool white and deep navy. Clear shopping sequence; generic readable Checkout and Order Confirmed labels are illustrative UI, no numeric performance or conversion claims. Editorial draft acceptance; owner review required.",
+      "production_ready": false,
+      "acceptance_score": 96
     }
   ],
   "collections": [
