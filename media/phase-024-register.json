@@ -944,18 +944,49 @@
       "category": "advertising-export",
       "title": "Build your business online.",
       "intended_placement": "Draft advertising placement",
-      "state": "planned",
+      "state": "accepted-draft",
       "release_status": "draft",
       "production_ready": false,
-      "acceptance": null,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 8
+        },
+        "total": 94,
+        "visual_checks": "Individually visually checked square recomposition with full original artwork, readable headline, approved palette and intentional opaque background. Branded 1:1 draft for social/advertising layout review. Google responsive display square dimensions match, but overlaid branding, text and CTA require separate clean image assets; Meta feed recommends 4:5 JPG/PNG, so this WebP is a review master, not a verified upload-ready ad."
+      },
       "master_id": "LM-MEDIA-WEB-AD-001-A",
       "width": 1200,
-      "height": 1200
+      "height": 1200,
+      "bytes": 89958,
+      "sha256": "d7979ee86ff1210203edfbb4af92fd07e40b1c119d826b65c36bb2b0ff8e1eb7",
+      "alpha_zero_pct": 0,
+      "source_sha256": "15621135e5943542b5d0ebd84a2695092975670745b003ea7bc5137c8fd0eef9",
+      "alt": "Dark launch advertisement with laptop and phone displaying the fictional Stillform demo.",
+      "processing": "Recomposed HTML at 1200 x 1200; full 3:2 artwork retained without stretching; RGB WebP quality 92.",
+      "path": "assets/web-development/advertising/LM-MEDIA-WEB-AD-001-A-SQ.webp",
+      "source_composition": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-001-A-SQ.html",
+      "source_composition_sha256": "ce41ed4ca7501dec17fad1ea2e96097dbb54f54111fed847655762517b1bee38",
+      "source_stylesheet": "assets/web-development/advertising/source/export-square.css",
+      "source_stylesheet_sha256": "ee9c23e2eeca93e6b3b3fdfd4d2d2eaefe4fe0bad247dc1ecdfe09d00fe85222",
+      "source_artwork": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-001-A-artwork.webp",
+      "source_artwork_sha256": "320af8233393f6b2981cc3c260540e455bc6d858307f035da9db641424da9dfb",
+      "master_sha256": "6fe6ed9018ea40d57c945e6fa5da33e0f1465c7587231a69001c5057214b474e",
+      "placement_compatibility": "Branded 1:1 draft for social/advertising layout review. Google responsive display square dimensions match, but overlaid branding, text and CTA require separate clean image assets; Meta feed recommends 4:5 JPG/PNG, so this WebP is a review master, not a verified upload-ready ad.",
+      "placement_sources": [
+        "https://support.google.com/google-ads/answer/7005917",
+        "https://support.google.com/google-ads/answer/9823397",
+        "https://business-auth.facebook.com/business/ads-guide/update/image"
+      ]
     },
     {
       "id": "LM-MEDIA-WEB-AD-001-A-LS",
       "phase": 5,
-      "batch": "05.1",
+      "batch": "05.2",
       "category": "advertising-export",
       "title": "Build your business online.",
       "intended_placement": "Draft advertising placement",
@@ -970,7 +1001,7 @@
     {
       "id": "LM-MEDIA-WEB-AD-001-A-PT",
       "phase": 5,
-      "batch": "05.1",
+      "batch": "05.3",
       "category": "advertising-export",
       "title": "Build your business online.",
       "intended_placement": "Draft advertising placement",
@@ -1026,18 +1057,49 @@
       "category": "advertising-export",
       "title": "Your business has evolved. Has your website?",
       "intended_placement": "Draft advertising placement",
-      "state": "planned",
+      "state": "accepted-draft",
       "release_status": "draft",
       "production_ready": false,
-      "acceptance": null,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 8
+        },
+        "total": 94,
+        "visual_checks": "Individually visually checked square recomposition with full original artwork, readable headline, approved palette and intentional opaque background. Branded 1:1 draft for social/advertising layout review. Google responsive display square dimensions match, but overlaid branding, text and CTA require separate clean image assets; Meta feed recommends 4:5 JPG/PNG, so this WebP is a review master, not a verified upload-ready ad."
+      },
       "master_id": "LM-MEDIA-WEB-AD-002-A",
       "width": 1200,
-      "height": 1200
+      "height": 1200,
+      "bytes": 93480,
+      "sha256": "2abe1eda88ff8df0d74f7c4bb464bf1420f0c53be1319a660d5acfa113676e92",
+      "alpha_zero_pct": 0,
+      "source_sha256": "924e59894d57685c35df89d7e1ce7c47e3bc21023f69c5906cf152c5cd17425a",
+      "alt": "Light redesign advertisement comparing an older website layout with a modern layout.",
+      "processing": "Recomposed HTML at 1200 x 1200; full 3:2 artwork retained without stretching; RGB WebP quality 92.",
+      "path": "assets/web-development/advertising/LM-MEDIA-WEB-AD-002-A-SQ.webp",
+      "source_composition": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-002-A-SQ.html",
+      "source_composition_sha256": "704a60f300e15975ede852af9f674e565600ad727534297a5028bcb883b73bfb",
+      "source_stylesheet": "assets/web-development/advertising/source/export-square.css",
+      "source_stylesheet_sha256": "ee9c23e2eeca93e6b3b3fdfd4d2d2eaefe4fe0bad247dc1ecdfe09d00fe85222",
+      "source_artwork": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-002-A-artwork.webp",
+      "source_artwork_sha256": "9c00b07c172feb5650fc856fc17c1f44b67a161bc774936ab1c0ce525f14cd45",
+      "master_sha256": "2632dffae7616bac0676a19c7a22e57b7ba9f1e0dd463a35018e968b8be408c7",
+      "placement_compatibility": "Branded 1:1 draft for social/advertising layout review. Google responsive display square dimensions match, but overlaid branding, text and CTA require separate clean image assets; Meta feed recommends 4:5 JPG/PNG, so this WebP is a review master, not a verified upload-ready ad.",
+      "placement_sources": [
+        "https://support.google.com/google-ads/answer/7005917",
+        "https://support.google.com/google-ads/answer/9823397",
+        "https://business-auth.facebook.com/business/ads-guide/update/image"
+      ]
     },
     {
       "id": "LM-MEDIA-WEB-AD-002-A-LS",
       "phase": 5,
-      "batch": "05.1",
+      "batch": "05.2",
       "category": "advertising-export",
       "title": "Your business has evolved. Has your website?",
       "intended_placement": "Draft advertising placement",
@@ -1052,7 +1114,7 @@
     {
       "id": "LM-MEDIA-WEB-AD-002-A-PT",
       "phase": 5,
-      "batch": "05.1",
+      "batch": "05.3",
       "category": "advertising-export",
       "title": "Your business has evolved. Has your website?",
       "intended_placement": "Draft advertising placement",
@@ -1104,17 +1166,48 @@
     {
       "id": "LM-MEDIA-WEB-AD-003-A-SQ",
       "phase": 5,
-      "batch": "05.2",
+      "batch": "05.1",
       "category": "advertising-export",
       "title": "Turn website visitors into enquiries.",
       "intended_placement": "Draft advertising placement",
-      "state": "planned",
+      "state": "accepted-draft",
       "release_status": "draft",
       "production_ready": false,
-      "acceptance": null,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 8
+        },
+        "total": 94,
+        "visual_checks": "Individually visually checked square recomposition with full original artwork, readable headline, approved palette and intentional opaque background. Branded 1:1 draft for social/advertising layout review. Google responsive display square dimensions match, but overlaid branding, text and CTA require separate clean image assets; Meta feed recommends 4:5 JPG/PNG, so this WebP is a review master, not a verified upload-ready ad."
+      },
       "master_id": "LM-MEDIA-WEB-AD-003-A",
       "width": 1200,
-      "height": 1200
+      "height": 1200,
+      "bytes": 96004,
+      "sha256": "2359830260813f12f418c22f1680a29f620d365c9bae277de0cbdcf0f0a48dcf",
+      "alpha_zero_pct": 0,
+      "source_sha256": "7b2655bd51806d7f8cd2047a83c9a5d60bf07e0a9d8cbd8d7c5bc1b6d8b4b414",
+      "alt": "Dark lead-generation advertisement with an illustrative website and enquiry form.",
+      "processing": "Recomposed HTML at 1200 x 1200; full 3:2 artwork retained without stretching; RGB WebP quality 92.",
+      "path": "assets/web-development/advertising/LM-MEDIA-WEB-AD-003-A-SQ.webp",
+      "source_composition": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-003-A-SQ.html",
+      "source_composition_sha256": "3dc6f1a66458a3a0cb53ca96396fa58ee36773a6106cc22b6e20a346bc26095e",
+      "source_stylesheet": "assets/web-development/advertising/source/export-square.css",
+      "source_stylesheet_sha256": "ee9c23e2eeca93e6b3b3fdfd4d2d2eaefe4fe0bad247dc1ecdfe09d00fe85222",
+      "source_artwork": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-003-A-artwork.webp",
+      "source_artwork_sha256": "fb7bbdfdf917095c52fc98a8bef550d3da20297657c6b5156bb58f0d3f0929ae",
+      "master_sha256": "ce7cf82302e0833bf5db1df604754f4bcf774b7089614ea33b1473dac4ce8c1a",
+      "placement_compatibility": "Branded 1:1 draft for social/advertising layout review. Google responsive display square dimensions match, but overlaid branding, text and CTA require separate clean image assets; Meta feed recommends 4:5 JPG/PNG, so this WebP is a review master, not a verified upload-ready ad.",
+      "placement_sources": [
+        "https://support.google.com/google-ads/answer/7005917",
+        "https://support.google.com/google-ads/answer/9823397",
+        "https://business-auth.facebook.com/business/ads-guide/update/image"
+      ]
     },
     {
       "id": "LM-MEDIA-WEB-AD-003-A-LS",
@@ -1134,7 +1227,7 @@
     {
       "id": "LM-MEDIA-WEB-AD-003-A-PT",
       "phase": 5,
-      "batch": "05.2",
+      "batch": "05.3",
       "category": "advertising-export",
       "title": "Turn website visitors into enquiries.",
       "intended_placement": "Draft advertising placement",
@@ -1186,17 +1279,48 @@
     {
       "id": "LM-MEDIA-WEB-AD-004-A-SQ",
       "phase": 5,
-      "batch": "05.2",
+      "batch": "05.1",
       "category": "advertising-export",
       "title": "Make a stronger first impression.",
       "intended_placement": "Draft advertising placement",
-      "state": "planned",
+      "state": "accepted-draft",
       "release_status": "draft",
       "production_ready": false,
-      "acceptance": null,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 8
+        },
+        "total": 94,
+        "visual_checks": "Individually visually checked square recomposition with full original artwork, readable headline, approved palette and intentional opaque background. Branded 1:1 draft for social/advertising layout review. Google responsive display square dimensions match, but overlaid branding, text and CTA require separate clean image assets; Meta feed recommends 4:5 JPG/PNG, so this WebP is a review master, not a verified upload-ready ad."
+      },
       "master_id": "LM-MEDIA-WEB-AD-004-A",
       "width": 1200,
-      "height": 1200
+      "height": 1200,
+      "bytes": 150378,
+      "sha256": "923e5544131766c50b71cf7bc9a5853aa57a27ebba5d3c5d87178c446f5d6143",
+      "alpha_zero_pct": 0,
+      "source_sha256": "a9c71f3af16122f2fd9444fcb915719ba4c6bc0c09a4ccec517f29940579d910",
+      "alt": "Photorealistic professional reviewing a fictional B2B website in a contemporary office.",
+      "processing": "Recomposed HTML at 1200 x 1200; full 3:2 artwork retained without stretching; RGB WebP quality 92.",
+      "path": "assets/web-development/advertising/LM-MEDIA-WEB-AD-004-A-SQ.webp",
+      "source_composition": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-004-A-SQ.html",
+      "source_composition_sha256": "218e86be07b93000b9c8f064f600d1a8613c28d6690f560daa935bcc73479b85",
+      "source_stylesheet": "assets/web-development/advertising/source/export-square.css",
+      "source_stylesheet_sha256": "ee9c23e2eeca93e6b3b3fdfd4d2d2eaefe4fe0bad247dc1ecdfe09d00fe85222",
+      "source_artwork": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-004-A-artwork.webp",
+      "source_artwork_sha256": "9a3a12895e4bf99d44da24d0d6bba12e56b533dc7e2cc364cd83f4ff138312c1",
+      "master_sha256": "3791623e4f2e7a85de7cd799f1295292c3eceeff8efa7c2858941b6ab75705ac",
+      "placement_compatibility": "Branded 1:1 draft for social/advertising layout review. Google responsive display square dimensions match, but overlaid branding, text and CTA require separate clean image assets; Meta feed recommends 4:5 JPG/PNG, so this WebP is a review master, not a verified upload-ready ad.",
+      "placement_sources": [
+        "https://support.google.com/google-ads/answer/7005917",
+        "https://support.google.com/google-ads/answer/9823397",
+        "https://business-auth.facebook.com/business/ads-guide/update/image"
+      ]
     },
     {
       "id": "LM-MEDIA-WEB-AD-004-A-LS",
@@ -1216,7 +1340,7 @@
     {
       "id": "LM-MEDIA-WEB-AD-004-A-PT",
       "phase": 5,
-      "batch": "05.2",
+      "batch": "05.3",
       "category": "advertising-export",
       "title": "Make a stronger first impression.",
       "intended_placement": "Draft advertising placement",
@@ -1268,22 +1392,53 @@
     {
       "id": "LM-MEDIA-WEB-AD-005-A-SQ",
       "phase": 5,
-      "batch": "05.3",
+      "batch": "05.1",
       "category": "advertising-export",
       "title": "Built for every screen.",
       "intended_placement": "Draft advertising placement",
-      "state": "planned",
+      "state": "accepted-draft",
       "release_status": "draft",
       "production_ready": false,
-      "acceptance": null,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 8
+        },
+        "total": 94,
+        "visual_checks": "Individually visually checked square recomposition with full original artwork, readable headline, approved palette and intentional opaque background. Branded 1:1 draft for social/advertising layout review. Google responsive display square dimensions match, but overlaid branding, text and CTA require separate clean image assets; Meta feed recommends 4:5 JPG/PNG, so this WebP is a review master, not a verified upload-ready ad."
+      },
       "master_id": "LM-MEDIA-WEB-AD-005-A",
       "width": 1200,
-      "height": 1200
+      "height": 1200,
+      "bytes": 84218,
+      "sha256": "9432edee5c1ae99f671afa2ba8b9a30e370f40ff44ae33b68862260e67465d4d",
+      "alpha_zero_pct": 0,
+      "source_sha256": "46e67cd41a09c9fd8686710c5a43cbf91e192a92490ee258dcdb69c7bf2d867d",
+      "alt": "Phone-first website presentation with a secondary tablet and fictional responsive interface.",
+      "processing": "Recomposed HTML at 1200 x 1200; full 3:2 artwork retained without stretching; RGB WebP quality 92.",
+      "path": "assets/web-development/advertising/LM-MEDIA-WEB-AD-005-A-SQ.webp",
+      "source_composition": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-005-A-SQ.html",
+      "source_composition_sha256": "0955102439875e95943eab2d9b2a6f6a13f3d8263d0381fa009d1e2e1ae1e7c9",
+      "source_stylesheet": "assets/web-development/advertising/source/export-square.css",
+      "source_stylesheet_sha256": "ee9c23e2eeca93e6b3b3fdfd4d2d2eaefe4fe0bad247dc1ecdfe09d00fe85222",
+      "source_artwork": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-005-A-artwork.webp",
+      "source_artwork_sha256": "8c0643653b553012e234d2deeb7d00d2af2e918ce188a2bfdeac84f7c1a0ce1d",
+      "master_sha256": "f75339a9231122fc1f29a89219357f31f07f96e24ad33a36ac731387d7683e1e",
+      "placement_compatibility": "Branded 1:1 draft for social/advertising layout review. Google responsive display square dimensions match, but overlaid branding, text and CTA require separate clean image assets; Meta feed recommends 4:5 JPG/PNG, so this WebP is a review master, not a verified upload-ready ad.",
+      "placement_sources": [
+        "https://support.google.com/google-ads/answer/7005917",
+        "https://support.google.com/google-ads/answer/9823397",
+        "https://business-auth.facebook.com/business/ads-guide/update/image"
+      ]
     },
     {
       "id": "LM-MEDIA-WEB-AD-005-A-LS",
       "phase": 5,
-      "batch": "05.3",
+      "batch": "05.2",
       "category": "advertising-export",
       "title": "Built for every screen.",
       "intended_placement": "Draft advertising placement",
@@ -1350,22 +1505,53 @@
     {
       "id": "LM-MEDIA-WEB-AD-006-A-SQ",
       "phase": 5,
-      "batch": "05.3",
+      "batch": "05.1",
       "category": "advertising-export",
       "title": "Fast. Responsive. Built for growth.",
       "intended_placement": "Draft advertising placement",
-      "state": "planned",
+      "state": "accepted-draft",
       "release_status": "draft",
       "production_ready": false,
-      "acceptance": null,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 8
+        },
+        "total": 94,
+        "visual_checks": "Individually visually checked square recomposition with full original artwork, readable headline, approved palette and intentional opaque background. Branded 1:1 draft for social/advertising layout review. Google responsive display square dimensions match, but overlaid branding, text and CTA require separate clean image assets; Meta feed recommends 4:5 JPG/PNG, so this WebP is a review master, not a verified upload-ready ad."
+      },
       "master_id": "LM-MEDIA-WEB-AD-006-A",
       "width": 1200,
-      "height": 1200
+      "height": 1200,
+      "bytes": 102076,
+      "sha256": "00e2c02e75f478d9ac44b85b445ea029f91a4d2439b0d5abef6394622659ebf9",
+      "alpha_zero_pct": 0,
+      "source_sha256": "db17d4984c2b84c0ed32fc27b214577518399f5f6ae97962952ba1d74e27d0e5",
+      "alt": "Layered browser panels and a numberless timing dial illustrate efficient delivery.",
+      "processing": "Recomposed HTML at 1200 x 1200; full 3:2 artwork retained without stretching; RGB WebP quality 92.",
+      "path": "assets/web-development/advertising/LM-MEDIA-WEB-AD-006-A-SQ.webp",
+      "source_composition": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-006-A-SQ.html",
+      "source_composition_sha256": "f899a7dbfd5835e9ab96de88613d928d568db6f1bbaa79e0d9064d1b60a3faa9",
+      "source_stylesheet": "assets/web-development/advertising/source/export-square.css",
+      "source_stylesheet_sha256": "ee9c23e2eeca93e6b3b3fdfd4d2d2eaefe4fe0bad247dc1ecdfe09d00fe85222",
+      "source_artwork": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-006-A-artwork.webp",
+      "source_artwork_sha256": "bdfde409f42eed8da378ba3b76da5ea376dc84b525710399853ef8d867f95369",
+      "master_sha256": "532c5e2547fc2740790828512f67f64615b2dd1df37ea79f12a42aaf3f2a54f1",
+      "placement_compatibility": "Branded 1:1 draft for social/advertising layout review. Google responsive display square dimensions match, but overlaid branding, text and CTA require separate clean image assets; Meta feed recommends 4:5 JPG/PNG, so this WebP is a review master, not a verified upload-ready ad.",
+      "placement_sources": [
+        "https://support.google.com/google-ads/answer/7005917",
+        "https://support.google.com/google-ads/answer/9823397",
+        "https://business-auth.facebook.com/business/ads-guide/update/image"
+      ]
     },
     {
       "id": "LM-MEDIA-WEB-AD-006-A-LS",
       "phase": 5,
-      "batch": "05.3",
+      "batch": "05.2",
       "category": "advertising-export",
       "title": "Fast. Responsive. Built for growth.",
       "intended_placement": "Draft advertising placement",
@@ -1469,7 +1655,13 @@
       "date": "2026-11-30",
       "phase": "04.2",
       "state": "accepted-draft",
-      "evidence": "Three original composed ad masters; brand wordmark, font, layout and decoded images checked at 1536x1024; final optimized RGB WebP inspected individually, hashes and duplicate checks passed. Public verification pending."
+      "evidence": "Three original composed ad masters; brand wordmark, font, layout and decoded images checked at 1536x1024; final optimized RGB WebP inspected individually, hashes and duplicate checks passed. Pages run 46370554377 succeeded at 62e6923d94a75719a28c17e94196ced1f57c53d8; 14/14 public byte parity including reserved root. Initial public browser load timed out; retest pending."
+    },
+    {
+      "date": "2026-11-30",
+      "phase": "05.1",
+      "state": "accepted-draft",
+      "evidence": "Six square HTML recompositions; original 3:2 artwork preserved, font and image decoding and bounds checked, individual final WebP previews inspected, RGB dimensions and hashes validated. Public verification pending."
     }
   ]
 }

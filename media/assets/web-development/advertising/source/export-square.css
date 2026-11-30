@@ -1,0 +1,12 @@
+.ad.export-square{aspect-ratio:1/1;padding:5cqw;gap:2cqw;grid-template-rows:auto 1fr auto}
+.export-square .brand{width:21cqw}
+.export-square .stage{display:grid;grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:2.1cqw;align-items:center;min-height:0}
+.export-square .intro{display:grid;grid-template-columns:62% 1fr;gap:2.4cqw;align-items:end;grid-column:1;grid-row:1}
+.export-square h1{font-size:4.6cqw;line-height:1.12}
+.export-square .eyebrow{font-size:1.25cqw;margin:0 0 .8cqw}
+.export-square .copy{font-size:1.9cqw;line-height:1.45;margin:0}
+.export-square .art{grid-row:2;grid-column:1;aspect-ratio:3/2;width:100%;height:auto;max-height:100%;align-self:center;justify-self:center;border-radius:1.4cqw}
+.export-square .art>img{object-fit:contain}
+.export-square .art .screen{object-fit:cover}
+.export-square .footer{font-size:1.5cqw;padding-top:1.5cqw}
+.export-square .cta{font-size:1.5cqw;padding:1.15cqw 1.7cqw}
