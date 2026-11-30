@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Linen overshirt",
+    "category": "Tops",
+    "price": 1890,
+    "image": "overshirt",
+    "alt": "Ivory linen overshirt on a pale stone surface",
+    "description": "A relaxed button-front overshirt with a softly structured collar. Sample fabric: linen blend.",
+    "options": {
+      "Size": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "Color": [
+        "Ivory",
+        "Sand"
+      ]
+    }
+  },
+  {
+    "name": "Tailored cotton trousers",
+    "category": "Trousers",
+    "price": 2490,
+    "image": "trousers",
+    "alt": "Ink navy tailored cotton trousers",
+    "description": "Straight-leg everyday trousers with a clean waistband. Sample fabric: cotton.",
+    "options": {
+      "Size": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "Color": [
+        "Ink navy",
+        "Stone"
+      ]
+    }
+  },
+  {
+    "name": "Fine stripe blouse",
+    "category": "Tops",
+    "price": 1690,
+    "image": "blouse",
+    "alt": "Soft blue fine stripe cotton blouse",
+    "description": "A classic collared blouse with a fine woven stripe. Sample fabric: cotton.",
+    "options": {
+      "Size": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "Color": [
+        "Soft blue",
+        "White"
+      ]
+    }
+  }
+]

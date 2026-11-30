@@ -821,9 +821,52 @@
       "phase": 3,
       "batch": "03.1",
       "category": "showcase",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 13,
+          "technical": 15,
+          "placement": 10
+        },
+        "total": 97,
+        "visual_checks": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Cohesive natural linen imagery and readable responsive presentation; both devices use the same actual storefront viewport. Draft only."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 104602,
+      "sha256": "673d2964bd0ed8760319599f17b7e70e88a09b9a9791317efd6db9a41c8bfddf",
+      "source_sha256": "14ddf8e668d6b4e92f64daca2844d52dae37dd6380ebf3200f6d4230aacfa8b0",
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/loom-line/screenshots/1440-light.png",
+          "sha256": "14ddf8e668d6b4e92f64daca2844d52dae37dd6380ebf3200f6d4230aacfa8b0",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/loom-line/screenshots/390-light.png",
+          "sha256": "16bc24e3d23c625d9d7d4fc6579a91e1a7a94bf7ce155e93160e601dd96d3767",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "alpha_zero_pct": 26.54,
+      "edge_alpha_max": 0,
+      "alt": "Desktop and mobile views of Loom & Line, a fictional apparel storefront with editorial product photography and shopping bag navigation.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-001-A-loom-line.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "demo_url": "../demos/e-commerce/loom-line/",
+      "fictional_demo": true
     },
     {
       "id": "LM-MEDIA-ECOM-SHW-002-A",
@@ -831,9 +874,52 @@
       "phase": 3,
       "batch": "03.1",
       "category": "showcase",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 13,
+          "technical": 15,
+          "placement": 10
+        },
+        "total": 97,
+        "visual_checks": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Warm editorial product photography, clean rounded hero and readable device composition; related layout to the fashion demonstration. Draft only."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 85956,
+      "sha256": "e116986c4de1b01ba59b7193e214102c93b8553fa004eee3f89c06e85538623f",
+      "source_sha256": "1cc068ac42b97a2eea8a85070886faf9a4cb9e6734d98f3ace34b76e4140be74",
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/kindred-skin/screenshots/1440-light.png",
+          "sha256": "1cc068ac42b97a2eea8a85070886faf9a4cb9e6734d98f3ace34b76e4140be74",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/kindred-skin/screenshots/390-light.png",
+          "sha256": "2c13e2ffc5f14030687744574049a85f84a8abcd1c3a8e3245de0e5021dc502d",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "alpha_zero_pct": 26.22,
+      "edge_alpha_max": 0,
+      "alt": "Desktop and mobile views of Kindred / Skin, a fictional skincare storefront featuring a cleanser and product category navigation.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-002-A-kindred-skin.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "demo_url": "../demos/e-commerce/kindred-skin/",
+      "fictional_demo": true
     },
     {
       "id": "LM-MEDIA-ECOM-SHW-003-A",
@@ -1336,7 +1422,14 @@
       "state": "accepted-draft",
       "accepted": 4,
       "planned_total": 64,
-      "visual_review": "4/4 individually reviewed on cool white and deep navy; editorial scores, checksum, alpha and edge verification; public deployment pending verification."
+      "visual_review": "4/4 individually reviewed on cool white and deep navy; editorial scores, checksum, alpha and edge verification; public byte parity 8/8 and six browser cases passed at b0d39137e63ebf196173ca89b3c609d8e13a7b51 (run 46399935128)."
+    },
+    {
+      "batch": "03.1",
+      "state": "accepted-draft",
+      "accepted": 2,
+      "planned_total": 64,
+      "visual_review": "Both actual storefronts passed 12 local browser cases across Chromium, Firefox and WebKit; all product images and desktop/mobile screenshots reviewed, both transparent masters checked on both surfaces. Public deployment pending verification."
     }
   ],
   "supplemental_assets": []

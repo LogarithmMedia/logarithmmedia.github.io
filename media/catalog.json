@@ -3,7 +3,7 @@
   "collection": "LM-MEDIA",
   "title": "Media Library",
   "release_status": "draft",
-  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review.",
+  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review.",
   "assets": [
     {
       "id": "LM-MEDIA-SVC-001-A",
@@ -10696,6 +10696,142 @@
       "review_notes": "Final WebP individually reviewed on cool white and deep navy and visually compared against 85 existing human-led assets. Distinct mature model and comparative storefront layout; the illustrative screen uses the phrase high-converting, which requires copy review and is not evidence of measured conversion performance. Editorial draft acceptance; owner review required.",
       "production_ready": false,
       "acceptance_score": 95
+    },
+    {
+      "id": "LM-MEDIA-ECOM-SHW-001-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "website-showcase",
+      "title": "Fashion and apparel",
+      "variant": "A",
+      "visual_type": "screenshot-derived-website-showcase",
+      "concept": "001",
+      "concept_title": "Fashion and apparel",
+      "description": "Desktop and mobile views of Loom & Line, a fictional apparel storefront with editorial product photography and shopping bag navigation.",
+      "alt": "Desktop and mobile views of Loom & Line, a fictional apparel storefront with editorial product photography and shopping bag navigation.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-001-A-loom-line.webp",
+      "bytes": 104602,
+      "sha256": "673d2964bd0ed8760319599f17b7e70e88a09b9a9791317efd6db9a41c8bfddf",
+      "source_sha256": "14ddf8e668d6b4e92f64daca2844d52dae37dd6380ebf3200f6d4230aacfa8b0",
+      "source_dimensions": [
+        1440,
+        900
+      ],
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/loom-line/screenshots/1440-light.png",
+          "sha256": "14ddf8e668d6b4e92f64daca2844d52dae37dd6380ebf3200f6d4230aacfa8b0",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/loom-line/screenshots/390-light.png",
+          "sha256": "16bc24e3d23c625d9d7d4fc6579a91e1a7a94bf7ce155e93160e601dd96d3767",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "source_type": "Screenshot-derived actual HTML demonstration",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 26.54,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Cohesive natural linen imagery and readable responsive presentation; both devices use the same actual storefront viewport. Draft only.",
+      "production_ready": false,
+      "acceptance_score": 97,
+      "demo_url": "../demos/e-commerce/loom-line/",
+      "fictional_demo": true
+    },
+    {
+      "id": "LM-MEDIA-ECOM-SHW-002-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "website-showcase",
+      "title": "Beauty and skincare",
+      "variant": "A",
+      "visual_type": "screenshot-derived-website-showcase",
+      "concept": "002",
+      "concept_title": "Beauty and skincare",
+      "description": "Desktop and mobile views of Kindred / Skin, a fictional skincare storefront featuring a cleanser and product category navigation.",
+      "alt": "Desktop and mobile views of Kindred / Skin, a fictional skincare storefront featuring a cleanser and product category navigation.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-002-A-kindred-skin.webp",
+      "bytes": 85956,
+      "sha256": "e116986c4de1b01ba59b7193e214102c93b8553fa004eee3f89c06e85538623f",
+      "source_sha256": "1cc068ac42b97a2eea8a85070886faf9a4cb9e6734d98f3ace34b76e4140be74",
+      "source_dimensions": [
+        1440,
+        900
+      ],
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/kindred-skin/screenshots/1440-light.png",
+          "sha256": "1cc068ac42b97a2eea8a85070886faf9a4cb9e6734d98f3ace34b76e4140be74",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/kindred-skin/screenshots/390-light.png",
+          "sha256": "2c13e2ffc5f14030687744574049a85f84a8abcd1c3a8e3245de0e5021dc502d",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "source_type": "Screenshot-derived actual HTML demonstration",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 26.22,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Warm editorial product photography, clean rounded hero and readable device composition; related layout to the fashion demonstration. Draft only.",
+      "production_ready": false,
+      "acceptance_score": 97,
+      "demo_url": "../demos/e-commerce/kindred-skin/",
+      "fictional_demo": true
     }
   ],
   "collections": [

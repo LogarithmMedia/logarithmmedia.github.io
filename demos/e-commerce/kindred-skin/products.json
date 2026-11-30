@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Daily facial cleanser",
+    "category": "Cleanse",
+    "price": 790,
+    "image": "cleanser",
+    "alt": "Frosted cleanser bottle with dark pump on stone plinth",
+    "description": "Fictional daily rinse-off cleanser in a pump bottle. Ingredient details are illustrative and will be supplied for an actual product.",
+    "options": {
+      "Size": [
+        "100 ml",
+        "200 ml"
+      ]
+    }
+  },
+  {
+    "name": "Evening facial oil",
+    "category": "Treat",
+    "price": 1190,
+    "image": "oil",
+    "alt": "Amber dropper bottle on warm ivory stone",
+    "description": "Fictional facial oil in a glass dropper bottle. No efficacy or ingredient claims are made in this demo.",
+    "options": {
+      "Size": [
+        "15 ml",
+        "30 ml"
+      ]
+    }
+  },
+  {
+    "name": "Daily face cream",
+    "category": "Moisturize",
+    "price": 990,
+    "image": "cream",
+    "alt": "Matte cream jar with charcoal lid on pale stone",
+    "description": "Fictional face cream in a reusable-style jar. Formula details are illustrative placeholders.",
+    "options": {
+      "Size": [
+        "30 g",
+        "60 g"
+      ]
+    }
+  }
+]

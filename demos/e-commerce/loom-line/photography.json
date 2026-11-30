@@ -1,0 +1,20 @@
+[
+  {
+    "file": "overshirt.webp",
+    "source_sha256": "bf4b08fdb120a747a47edab33cfc45aa8e4a5ba852038957f2f36fcdcb76fd32",
+    "sha256": "49b96f5d0eb0a6000ff0d08d88120639f4a428fc5230f1f2c51e57ce0229e1b9",
+    "source": "Original AI-generated fictional product photography"
+  },
+  {
+    "file": "trousers.webp",
+    "source_sha256": "09b656b903298bf85003981e434194f464b18ef725b0ba7e8a7b3402c7d69f71",
+    "sha256": "18ed333ca990ecce7cab75151e59617f4c73fadf624e788d84e45421e5cbb64f",
+    "source": "Original AI-generated fictional product photography"
+  },
+  {
+    "file": "blouse.webp",
+    "source_sha256": "9a4495e03f6af612346e734d895c74199ec9a1e17540eb4f28885ae3e1bdbfe3",
+    "sha256": "ddd160695c95f04350985679f28e01ec29ecd5f1f5a37c541781ff1c6c1a54b1",
+    "source": "Original AI-generated fictional product photography"
+  }
+]
