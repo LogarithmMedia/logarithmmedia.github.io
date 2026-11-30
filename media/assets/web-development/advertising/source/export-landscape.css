@@ -1,0 +1,12 @@
+.ad.export-landscape{aspect-ratio:1200/628;padding:3.2cqw;gap:1.3cqw 2.4cqw;grid-template-columns:36% 1fr;grid-template-rows:auto 1fr auto}
+.export-landscape .brand{grid-column:1;grid-row:1;width:19cqw}
+.export-landscape .stage{display:contents}
+.export-landscape .intro{display:block;grid-column:1;grid-row:2;align-self:center;min-width:0}
+.export-landscape .eyebrow{font-size:1.13cqw;margin:0 0 1cqw}
+.export-landscape h1{font-size:3.95cqw;line-height:1.12}
+.export-landscape p.copy{font-size:1.6cqw;line-height:1.5;margin:1.25cqw 0 0}
+.export-landscape .art{grid-column:2;grid-row:1/4;width:100%;height:auto;aspect-ratio:3/2;align-self:center;justify-self:center;border-radius:1.25cqw}
+.export-landscape .art>img{object-fit:contain}
+.export-landscape .art .screen{object-fit:cover}
+.export-landscape .footer{grid-column:1;grid-row:3;align-items:flex-start;flex-direction:column;gap:1cqw;padding-top:1.15cqw;font-size:1.2cqw}
+.export-landscape .cta{font-size:1.4cqw;padding:1cqw 1.6cqw}
