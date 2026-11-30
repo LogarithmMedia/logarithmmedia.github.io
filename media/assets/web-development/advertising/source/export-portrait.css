@@ -1,0 +1,13 @@
+/* Portrait layout: full-width original artwork, stacked copy, separate footer. */
+.ad.export-portrait{aspect-ratio:4/5;padding:5.5cqw;gap:3cqw;grid-template-rows:auto 1fr auto}
+.export-portrait .brand{width:24cqw}
+.export-portrait .stage{display:grid;grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:3cqw;align-items:center;min-height:0}
+.export-portrait .intro{display:block;grid-column:1;grid-row:1;min-width:0}
+.export-portrait .eyebrow{font-size:1.55cqw;margin:0 0 1.35cqw}
+.export-portrait h1{font-size:6.15cqw;line-height:1.1;max-width:91%;letter-spacing:-.045em}
+.export-portrait p.copy{font-size:2.3cqw;line-height:1.45;margin:1.8cqw 0 0;max-width:88%}
+.export-portrait .art{grid-row:2;grid-column:1;width:100%;height:auto;aspect-ratio:3/2;align-self:center;justify-self:center;border-radius:1.7cqw}
+.export-portrait .art>img{object-fit:contain}
+.export-portrait .art .screen{object-fit:cover}
+.export-portrait .footer{font-size:1.65cqw;padding-top:2.25cqw;gap:1.5cqw}
+.export-portrait .cta{font-size:1.85cqw;padding:1.7cqw 2.2cqw}
