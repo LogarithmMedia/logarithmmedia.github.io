@@ -1153,10 +1153,35 @@
       "category": "advertising-master",
       "title": "Make a stronger first impression.",
       "intended_placement": "Draft advertising concept",
-      "state": "planned",
+      "state": "accepted-draft",
       "release_status": "draft",
       "production_ready": false,
-      "acceptance": null
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 95,
+        "visual_checks": "Intentional opaque composed ad; final optimized artwork visually inspected, including text and UI. Draft review only. AI-generated photograph and fictional interface; no actual client or endorsement."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 123250,
+      "sha256": "3791623e4f2e7a85de7cd799f1295292c3eceeff8efa7c2858941b6ab75705ac",
+      "alpha_zero_pct": 0,
+      "source_sha256": "a9c71f3af16122f2fd9444fcb915719ba4c6bc0c09a4ccec517f29940579d910",
+      "alt": "Photorealistic professional reviewing a fictional B2B website in a contemporary office.",
+      "processing": "Chromium HTML composition at 1536 × 1024, verified brand wordmark and Plus Jakarta Sans, optimized RGB WebP quality 92.",
+      "path": "assets/web-development/advertising/LM-MEDIA-WEB-AD-004-A-professional-brand-image.webp",
+      "source_composition": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-004-A.html",
+      "source_composition_sha256": "a453a465bf38765275922368d74441d849f935e8696b4f6ceb59eb9def94b820",
+      "source_artwork": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-004-A-artwork.webp",
+      "source_artwork_sha256": "9a3a12895e4bf99d44da24d0d6bba12e56b533dc7e2cc364cd83f4ff138312c1",
+      "target_audience": "B2B businesses and professional service companies"
     },
     {
       "id": "LM-MEDIA-WEB-AD-004-A-SQ",
@@ -1210,10 +1235,35 @@
       "category": "advertising-master",
       "title": "Built for every screen.",
       "intended_placement": "Draft advertising concept",
-      "state": "planned",
+      "state": "accepted-draft",
       "release_status": "draft",
       "production_ready": false,
-      "acceptance": null
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 95,
+        "visual_checks": "Intentional opaque composed ad; final optimized artwork visually inspected, including text and UI. Draft review only. Device screens are generated illustrative UI; no actual client or measured device performance."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 71044,
+      "sha256": "f75339a9231122fc1f29a89219357f31f07f96e24ad33a36ac731387d7683e1e",
+      "alpha_zero_pct": 0,
+      "source_sha256": "46e67cd41a09c9fd8686710c5a43cbf91e192a92490ee258dcdb69c7bf2d867d",
+      "alt": "Phone-first website presentation with a secondary tablet and fictional responsive interface.",
+      "processing": "Chromium HTML composition at 1536 × 1024, verified brand wordmark and Plus Jakarta Sans, optimized RGB WebP quality 92.",
+      "path": "assets/web-development/advertising/LM-MEDIA-WEB-AD-005-A-mobile-first.webp",
+      "source_composition": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-005-A.html",
+      "source_composition_sha256": "d16ae3e9f29488926e2f187decd020e414c13d03e334d44e728d38ac493f3525",
+      "source_artwork": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-005-A-artwork.webp",
+      "source_artwork_sha256": "8c0643653b553012e234d2deeb7d00d2af2e918ce188a2bfdeac84f7c1a0ce1d",
+      "target_audience": "Businesses with poor mobile website experiences"
     },
     {
       "id": "LM-MEDIA-WEB-AD-005-A-SQ",
@@ -1267,10 +1317,35 @@
       "category": "advertising-master",
       "title": "Fast. Responsive. Built for growth.",
       "intended_placement": "Draft advertising concept",
-      "state": "planned",
+      "state": "accepted-draft",
       "release_status": "draft",
       "production_ready": false,
-      "acceptance": null
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 94,
+        "visual_checks": "Intentional opaque composed ad; final optimized artwork visually inspected, including text and UI. Draft review only. Conceptual 3D artwork; no benchmark, numerical speed claim or guaranteed outcome."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 87552,
+      "sha256": "532c5e2547fc2740790828512f67f64615b2dd1df37ea79f12a42aaf3f2a54f1",
+      "alpha_zero_pct": 0,
+      "source_sha256": "db17d4984c2b84c0ed32fc27b214577518399f5f6ae97962952ba1d74e27d0e5",
+      "alt": "Layered browser panels and a numberless timing dial illustrate efficient delivery.",
+      "processing": "Chromium HTML composition at 1536 × 1024, verified brand wordmark and Plus Jakarta Sans, optimized RGB WebP quality 92.",
+      "path": "assets/web-development/advertising/LM-MEDIA-WEB-AD-006-A-website-performance.webp",
+      "source_composition": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-006-A.html",
+      "source_composition_sha256": "0abbde872aaac7b177a9316f440ef9e8a903c98b6cc73b84168914b40974ec86",
+      "source_artwork": "assets/web-development/advertising/source/LM-MEDIA-WEB-AD-006-A-artwork.webp",
+      "source_artwork_sha256": "bdfde409f42eed8da378ba3b76da5ea376dc84b525710399853ef8d867f95369",
+      "target_audience": "Businesses concerned about slow or inefficient websites"
     },
     {
       "id": "LM-MEDIA-WEB-AD-006-A-SQ",
@@ -1387,6 +1462,12 @@
     {
       "date": "2026-11-30",
       "phase": "04.1",
+      "state": "accepted-draft",
+      "evidence": "Three original composed ad masters; brand wordmark, font, layout and decoded images checked at 1536x1024; final optimized RGB WebP inspected individually, hashes and duplicate checks passed. Public Pages run 46368838302 succeeded at 403075beaf2ea5e3ae03d6a91045dca8dfe9278c; 6 gallery browser checks passed; 15 public files byte-identical including reserved root."
+    },
+    {
+      "date": "2026-11-30",
+      "phase": "04.2",
       "state": "accepted-draft",
       "evidence": "Three original composed ad masters; brand wordmark, font, layout and decoded images checked at 1536x1024; final optimized RGB WebP inspected individually, hashes and duplicate checks passed. Public verification pending."
     }
