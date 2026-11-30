@@ -1,0 +1,20 @@
+[
+  {
+    "file": "chair.webp",
+    "source_sha256": "dc9ca07575f452405a9e393a4c9607e5918a5f72e68859cab613cbae09306075",
+    "sha256": "4783318451fc6407c3a7be7cbf23d48d7d119be4cdcc3e5c5999369192c1a17b",
+    "source": "Original AI-generated fictional product photography"
+  },
+  {
+    "file": "lamp.webp",
+    "source_sha256": "4398a36faab25821e367a125f1823e0376a55ea08deb3c70b38f160a9a7e6523",
+    "sha256": "f3a7523c3eff9e3d3b073578f905e577f9f3df419bc3df2441803c2c054d0afd",
+    "source": "Original AI-generated fictional product photography"
+  },
+  {
+    "file": "cushion.webp",
+    "source_sha256": "4aa1fa98e11a643fac30c19e7276b351f39b70b1f1b607d1e7e30c18f9bd5f52",
+    "sha256": "248f32d3856ed183330d244e9842756ae8fa40ca7cdb570bbb25b8e472d257c7",
+    "source": "Original AI-generated fictional product photography"
+  }
+]

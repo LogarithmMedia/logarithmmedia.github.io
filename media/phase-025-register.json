@@ -927,9 +927,52 @@
       "phase": 3,
       "batch": "03.2",
       "category": "showcase",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 14,
+          "technical": 15,
+          "placement": 10
+        },
+        "total": 98,
+        "visual_checks": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Editorial image-first layout, natural product photography and legible responsive screens. Draft only."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 124884,
+      "sha256": "0295032cec40eedacc3820ae35f50799db5072e0bd21e1c10a85779155602e2d",
+      "source_sha256": "0e5a25c25f988af7b36cd6a2a16e2e77230eee1d8a559b6b2c2bcb3b227a696b",
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/hearth-form/screenshots/1440-light.png",
+          "sha256": "0e5a25c25f988af7b36cd6a2a16e2e77230eee1d8a559b6b2c2bcb3b227a696b",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/hearth-form/screenshots/390-light.png",
+          "sha256": "b357544aa7216800f7b8e1aa182e7254669e22015c62878fb76c0f1d3074fde0",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "alpha_zero_pct": 26.22,
+      "edge_alpha_max": 0,
+      "alt": "Desktop and mobile views of Hearth & Form, a fictional furnishings storefront with original chair, lighting and textile photography.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-003-A-hearth-form.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "demo_url": "../demos/e-commerce/hearth-form/",
+      "fictional_demo": true
     },
     {
       "id": "LM-MEDIA-ECOM-SHW-004-A",
@@ -937,9 +980,52 @@
       "phase": 3,
       "batch": "03.2",
       "category": "showcase",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 14,
+          "technical": 15,
+          "placement": 10
+        },
+        "total": 98,
+        "visual_checks": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Distinct rounded gift storefront and coherent product photography, with actual responsive screens. Draft only."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 121462,
+      "sha256": "e9d72d4a39826e41fd05c04e51c1294205d2b24696bfdcc3135d47fbc7ac3e72",
+      "source_sha256": "4868b36354431cde6a608572bb50178f8b8fd9037b5e55722480dc7aef0815fc",
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/little-occasion/screenshots/1440-light.png",
+          "sha256": "4868b36354431cde6a608572bb50178f8b8fd9037b5e55722480dc7aef0815fc",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/little-occasion/screenshots/390-light.png",
+          "sha256": "f568da0874db7a32342328235038fccc2c090fc4cdca3c44a122146705c8d40f",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "alpha_zero_pct": 26.54,
+      "edge_alpha_max": 0,
+      "alt": "Desktop and mobile views of Little Occasion, a fictional gifting storefront with occasion discovery and preset gift customization.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-004-A-little-occasion.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "demo_url": "../demos/e-commerce/little-occasion/",
+      "fictional_demo": true
     },
     {
       "id": "LM-MEDIA-ECOM-SHW-005-A",
@@ -1429,7 +1515,14 @@
       "state": "accepted-draft",
       "accepted": 2,
       "planned_total": 64,
-      "visual_review": "Both actual storefronts passed 12 local browser cases across Chromium, Firefox and WebKit; all product images and desktop/mobile screenshots reviewed, both transparent masters checked on both surfaces. Public deployment pending verification."
+      "visual_review": "Public byte parity 24/24, gallery 6/6 and store browser cases 12/12 passed at 4cb7b449f9e9bd8b4d2e39381aa3e95abc2fb2f4 (Pages run 46410429444)."
+    },
+    {
+      "batch": "03.2",
+      "state": "accepted-draft",
+      "accepted": 2,
+      "planned_total": 64,
+      "visual_review": "Both actual storefronts passed 12 local browser cases across Chromium, Firefox and WebKit; all six product images and both screenshot-derived masters reviewed on light and dark surfaces. Public deployment pending verification."
     }
   ],
   "supplemental_assets": []

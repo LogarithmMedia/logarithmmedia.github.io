@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Walnut lounge chair",
+    "category": "Furniture",
+    "price": 18900,
+    "image": "chair",
+    "alt": "Walnut lounge chair with oatmeal linen upholstery in a sunlit room",
+    "description": "Sample walnut-frame lounge chair with linen upholstery. Illustrative dimensions: 72 × 78 × 81 cm.",
+    "options": {
+      "Finish": [
+        "Natural walnut",
+        "Dark walnut"
+      ],
+      "Upholstery": [
+        "Oatmeal",
+        "Sand"
+      ]
+    }
+  },
+  {
+    "name": "Sculptural ceramic lamp",
+    "category": "Lighting",
+    "price": 4290,
+    "image": "lamp",
+    "alt": "Off-white ceramic lamp and linen shade on a walnut console",
+    "description": "Illustrative ceramic table lamp with linen shade, 48 cm tall. Electrical specifications for an actual product would require verification.",
+    "options": {
+      "Finish": [
+        "Ivory",
+        "Warm stone"
+      ]
+    }
+  },
+  {
+    "name": "Woven cotton cushion",
+    "category": "Textiles",
+    "price": 1290,
+    "image": "cushion",
+    "alt": "Sage and ivory striped cotton cushions on linen seating",
+    "description": "Sample woven cotton cushion cover with insert. Illustrative dimensions: 45 × 45 cm.",
+    "options": {
+      "Size": [
+        "45 × 45 cm",
+        "50 × 50 cm"
+      ],
+      "Color": [
+        "Sage",
+        "Ivory"
+      ]
+    }
+  }
+]

@@ -1,0 +1,8 @@
+body.hearth-form{--paper:#f4f0e8;--ink:#362d25;--muted:#625648;--line:#b5a899;--panel:#fcfaf5;--accent:#3d4737}
+.hearth-form .hero{grid-template-columns:1.25fr .75fr;background:transparent;min-height:420px}
+.hearth-form .hero-photo{grid-column:1;grid-row:1}
+.hearth-form .hero-copy{grid-column:2;grid-row:1;padding:clamp(24px,4vw,60px)}
+.hearth-form .hero-photo img{aspect-ratio:1.5}
+.hearth-form .collection{padding-top:48px}
+.hearth-form .product img{aspect-ratio:1.5}
+@media(max-width:680px){.hearth-form .hero{grid-template-columns:1fr}.hearth-form .hero-copy{grid-column:1;grid-row:1;padding:30px 8px}.hearth-form .hero-photo{grid-column:1;grid-row:2}}

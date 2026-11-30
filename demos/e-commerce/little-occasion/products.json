@@ -1,0 +1,59 @@
+[
+  {
+    "name": "Slow morning gift box",
+    "category": "Celebrations",
+    "price": 2490,
+    "image": "morning-box",
+    "alt": "Gift box with candle, pale blue ceramic cup and folded linen",
+    "description": "Illustrative gift bundle with candle, cup and linen. Choose a preset note and wrap. Sample delivery: 3–5 working days.",
+    "options": {
+      "Gift note": [
+        "Happy birthday",
+        "Congratulations",
+        "Thinking of you"
+      ],
+      "Wrap": [
+        "Blue ribbon",
+        "Natural twine"
+      ]
+    }
+  },
+  {
+    "name": "Thoughtful notes set",
+    "category": "Thank you",
+    "price": 1290,
+    "image": "notes-set",
+    "alt": "Navy linen notebook, brass pen and ivory gift sleeve",
+    "description": "Sample notebook and pen gift set. Choose a preset note and wrap. Sample delivery: 3–5 working days.",
+    "options": {
+      "Gift note": [
+        "Thank you",
+        "You are appreciated",
+        "Thinking of you"
+      ],
+      "Wrap": [
+        "Ivory sleeve",
+        "Natural twine"
+      ]
+    }
+  },
+  {
+    "name": "Coffee for two",
+    "category": "Everyday",
+    "price": 1590,
+    "image": "coffee-set",
+    "alt": "Blue and ivory ceramic espresso cups in a kraft gift box",
+    "description": "Sample pair of ceramic espresso cups, boxed for gifting. Choose a preset note and wrap. Sample delivery: 3–5 working days.",
+    "options": {
+      "Gift note": [
+        "Enjoy a little moment",
+        "Thinking of you",
+        "Congratulations"
+      ],
+      "Wrap": [
+        "Sage ribbon",
+        "Natural twine"
+      ]
+    }
+  }
+]

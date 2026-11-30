@@ -3,7 +3,7 @@
   "collection": "LM-MEDIA",
   "title": "Media Library",
   "release_status": "draft",
-  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review.",
+  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review.",
   "assets": [
     {
       "id": "LM-MEDIA-SVC-001-A",
@@ -10831,6 +10831,142 @@
       "production_ready": false,
       "acceptance_score": 97,
       "demo_url": "../demos/e-commerce/kindred-skin/",
+      "fictional_demo": true
+    },
+    {
+      "id": "LM-MEDIA-ECOM-SHW-003-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "website-showcase",
+      "title": "Home decor and furnishings",
+      "variant": "A",
+      "visual_type": "screenshot-derived-website-showcase",
+      "concept": "003",
+      "concept_title": "Home decor and furnishings",
+      "description": "Desktop and mobile views of Hearth & Form, a fictional furnishings storefront with original chair, lighting and textile photography.",
+      "alt": "Desktop and mobile views of Hearth & Form, a fictional furnishings storefront with original chair, lighting and textile photography.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-003-A-hearth-form.webp",
+      "bytes": 124884,
+      "sha256": "0295032cec40eedacc3820ae35f50799db5072e0bd21e1c10a85779155602e2d",
+      "source_sha256": "0e5a25c25f988af7b36cd6a2a16e2e77230eee1d8a559b6b2c2bcb3b227a696b",
+      "source_dimensions": [
+        1440,
+        900
+      ],
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/hearth-form/screenshots/1440-light.png",
+          "sha256": "0e5a25c25f988af7b36cd6a2a16e2e77230eee1d8a559b6b2c2bcb3b227a696b",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/hearth-form/screenshots/390-light.png",
+          "sha256": "b357544aa7216800f7b8e1aa182e7254669e22015c62878fb76c0f1d3074fde0",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "source_type": "Screenshot-derived actual HTML demonstration",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 26.22,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Editorial image-first layout, natural product photography and legible responsive screens. Draft only.",
+      "production_ready": false,
+      "acceptance_score": 98,
+      "demo_url": "../demos/e-commerce/hearth-form/",
+      "fictional_demo": true
+    },
+    {
+      "id": "LM-MEDIA-ECOM-SHW-004-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "website-showcase",
+      "title": "Gifts and lifestyle",
+      "variant": "A",
+      "visual_type": "screenshot-derived-website-showcase",
+      "concept": "004",
+      "concept_title": "Gifts and lifestyle",
+      "description": "Desktop and mobile views of Little Occasion, a fictional gifting storefront with occasion discovery and preset gift customization.",
+      "alt": "Desktop and mobile views of Little Occasion, a fictional gifting storefront with occasion discovery and preset gift customization.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-004-A-little-occasion.webp",
+      "bytes": 121462,
+      "sha256": "e9d72d4a39826e41fd05c04e51c1294205d2b24696bfdcc3135d47fbc7ac3e72",
+      "source_sha256": "4868b36354431cde6a608572bb50178f8b8fd9037b5e55722480dc7aef0815fc",
+      "source_dimensions": [
+        1440,
+        900
+      ],
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/little-occasion/screenshots/1440-light.png",
+          "sha256": "4868b36354431cde6a608572bb50178f8b8fd9037b5e55722480dc7aef0815fc",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/little-occasion/screenshots/390-light.png",
+          "sha256": "f568da0874db7a32342328235038fccc2c090fc4cdca3c44a122146705c8d40f",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "source_type": "Screenshot-derived actual HTML demonstration",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 26.54,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Distinct rounded gift storefront and coherent product photography, with actual responsive screens. Draft only.",
+      "production_ready": false,
+      "acceptance_score": 98,
+      "demo_url": "../demos/e-commerce/little-occasion/",
       "fictional_demo": true
     }
   ],

@@ -1,0 +1,11 @@
+body.little-occasion{--paper:#f7f5f0;--ink:#21334a;--muted:#4b5e73;--line:#aab7c7;--panel:#ffffff;--accent:#274366}
+.little-occasion .brand{font-family:Georgia,serif;font-style:italic;font-size:30px;letter-spacing:-.04em}
+.little-occasion .hero{grid-template-columns:1fr 1fr;min-height:390px;background:var(--panel);border-radius:24px;overflow:hidden}
+.little-occasion .hero-copy{text-align:center;padding:clamp(24px,4vw,60px)}
+.little-occasion .intro{margin-inline:auto}
+.little-occasion .hero-photo{padding:16px}
+.little-occasion .hero-photo img{border-radius:16px}
+.little-occasion .product img{border-radius:14px;aspect-ratio:1.5}
+.little-occasion .collection{padding-top:44px}
+.little-occasion .filter{border-radius:99px}
+@media(max-width:680px){.little-occasion .brand{font-size:24px}.little-occasion .hero{grid-template-columns:1fr}.little-occasion .hero-copy{padding:24px 16px}.little-occasion .hero-photo{padding:10px}}
