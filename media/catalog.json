@@ -3,7 +3,7 @@
   "collection": "LM-MEDIA",
   "title": "Media Library",
   "release_status": "draft",
-  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. E-commerce square advertising exports accepted for draft review. E-commerce landscape advertising exports accepted for draft review.",
+  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. E-commerce square advertising exports accepted for draft review. E-commerce landscape advertising exports accepted for draft review. E-commerce feed portrait advertising exports accepted for draft review.",
   "assets": [
     {
       "id": "LM-MEDIA-SVC-001-A",
@@ -13455,6 +13455,483 @@
       "draft_headline": "Connect your store. Simplify your operations.",
       "draft_description": "Connect your inventory, orders, fulfilment and store integrations around your workflows.",
       "draft_cta": "Get a store development quote"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-001-PT",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "Launch your online store PT",
+      "variant": "PT",
+      "visual_type": "composed-advertising",
+      "concept": "001",
+      "concept_title": "E-commerce store development",
+      "description": "Take your business online. Responsive Loom & Line fictional fashion store on desktop and mobile.",
+      "alt": "Take your business online. Responsive Loom & Line fictional fashion store on desktop and mobile.",
+      "format": "jpg",
+      "width": 1080,
+      "height": 1350,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-001-PT-launch-online-store.jpg",
+      "bytes": 235713,
+      "sha256": "48c53e899c323a0dae4ed3422066f97a867ccacfd4104d078f4da899cd6dd661",
+      "source_sha256": "832e10c5597e817acb4d1aa065fe7214dca6d00c62efadb16c38fdb6c150f140",
+      "source_dimensions": [
+        1080,
+        1350
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-001-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-001-PT.html",
+      "source_composition_sha256": "ec4348a4aa8f672a727b3d4578fbb7e7648d4663a5cf76f7fe99132edae8d1fc",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-001-A-loom-line.webp",
+          "sha256": "673d2964bd0ed8760319599f17b7e70e88a09b9a9791317efd6db9a41c8bfddf",
+          "alt": "Responsive Loom & Line fictional fashion store on desktop and mobile"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Entrepreneurs and new retail brands",
+      "draft_headline": "Take your business online.",
+      "draft_cta": "Discuss your online store",
+      "intended_placement": "Feed portrait branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. 4:5 is a Facebook Feed ratio candidate; 1080 × 1350 is the project target, check account-specific recommended resolution before upload.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-002-PT",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "Shopify development PT",
+      "variant": "PT",
+      "visual_type": "composed-advertising",
+      "concept": "002",
+      "concept_title": "Shopify store development",
+      "description": "Build a Shopify store designed for your business. Conceptual storefront and modular commerce administration interface.",
+      "alt": "Build a Shopify store designed for your business. Conceptual storefront and modular commerce administration interface.",
+      "format": "jpg",
+      "width": 1080,
+      "height": 1350,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-002-PT-shopify-development.jpg",
+      "bytes": 271471,
+      "sha256": "d264e5da1aea34071344d199ab7a792f27dc6f154666ebdf5bd936beca260ac5",
+      "source_sha256": "2d2486833522107835db9f4047ac03d1ef9437bbd91f5bd8e86f3485e2490308",
+      "source_dimensions": [
+        1080,
+        1350
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-002-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-002-PT.html",
+      "source_composition_sha256": "336378d2164ac44e421ca8dc4d41b059ee4d1bea0b90e4a99c9c73fc47a34f06",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-009-A-shopify-store-development.webp",
+          "sha256": "06fbb9b7cbde3be715d48d782bbc531c3f840214925be1c58d905f35c31b533c",
+          "alt": "Conceptual storefront and modular commerce administration interface"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Businesses considering Shopify",
+      "draft_headline": "Build a Shopify store designed for your business.",
+      "draft_cta": "Request a consultation",
+      "intended_placement": "Feed portrait branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. 4:5 is a Facebook Feed ratio candidate; 1080 × 1350 is the project target, check account-specific recommended resolution before upload.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-003-PT",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "WooCommerce development PT",
+      "variant": "PT",
+      "visual_type": "composed-advertising",
+      "concept": "003",
+      "concept_title": "WooCommerce store development",
+      "description": "Your online store. Built around your business. Modular commerce architecture with storefront, catalog and integration objects.",
+      "alt": "Your online store. Built around your business. Modular commerce architecture with storefront, catalog and integration objects.",
+      "format": "jpg",
+      "width": 1080,
+      "height": 1350,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-003-PT-woocommerce-development.jpg",
+      "bytes": 264145,
+      "sha256": "62fb18affcd4a7c42a59d768a0960b4e1686806359acd9720cdfdd44c6d9e9b8",
+      "source_sha256": "920753c6b6d51b77a5530293d158862c60633893b19e2cd72a6734001baaf8b0",
+      "source_dimensions": [
+        1080,
+        1350
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-003-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-003-PT.html",
+      "source_composition_sha256": "012f9eb103df4f6b1e60725df826eef62b7f8b1f844c01271e1ae23848d904ce",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-010-A-woocommerce-store-development.webp",
+          "sha256": "ebc4bcbddc491d13b2a15bb2a39b4e135c5b2b1282a062efdd3da57648780c97",
+          "alt": "Modular commerce architecture with storefront, catalog and integration objects"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Businesses requiring flexible commerce solutions",
+      "draft_headline": "Your online store. Built around your business.",
+      "draft_cta": "Get a store development quote",
+      "intended_placement": "Feed portrait branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. 4:5 is a Facebook Feed ratio candidate; 1080 × 1350 is the project target, check account-specific recommended resolution before upload.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-004-PT",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "Retail to online commerce PT",
+      "variant": "PT",
+      "visual_type": "composed-advertising",
+      "concept": "004",
+      "concept_title": "Retail-to-online commerce",
+      "description": "Bring your products to more customers. Illustrative retailer photographing a product at a workbench and Fictional Circuit / Desk online store on desktop and mobile.",
+      "alt": "Bring your products to more customers. Illustrative retailer photographing a product at a workbench and Fictional Circuit / Desk online store on desktop and mobile.",
+      "format": "jpg",
+      "width": 1080,
+      "height": 1350,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-004-PT-retail-to-online.jpg",
+      "bytes": 218764,
+      "sha256": "f2e98d15678c62bab7126d2f469d708346e4bd1ef8f7028947ab342b374ae726",
+      "source_sha256": "25686581a321c79042cb73c93becd1372bd10aedd8c33480494d16ea5be58f5a",
+      "source_dimensions": [
+        1080,
+        1350
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-004-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-004-PT.html",
+      "source_composition_sha256": "94d9133ecfc44c1cda12627e009ab7a9050b438d95d8b7d7253764a4237221ed",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-002-C-product-catalog-management.webp",
+          "sha256": "31f21c3022057125114328a130819b65508c47cca750251864615a0eb5e3ed72",
+          "alt": "Illustrative retailer photographing a product at a workbench"
+        },
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-007-A-circuit-desk.webp",
+          "sha256": "d8741fc21b94d82d9fcdc40518c0ad6248f47571c427505bfc3150b9f92ae8d3",
+          "alt": "Fictional Circuit / Desk online store on desktop and mobile"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 92,
+      "target_audience": "Established offline retailers",
+      "draft_headline": "Bring your products to more customers.",
+      "draft_cta": "Discuss your online store",
+      "intended_placement": "Feed portrait branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. 4:5 is a Facebook Feed ratio candidate; 1080 × 1350 is the project target, check account-specific recommended resolution before upload.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-005-PT",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "Store redesign PT",
+      "variant": "PT",
+      "visual_type": "composed-advertising",
+      "concept": "005",
+      "concept_title": "Store redesign",
+      "description": "Give your online store a better shopping experience. Illustrated transition from an older storefront to a modern responsive store.",
+      "alt": "Give your online store a better shopping experience. Illustrated transition from an older storefront to a modern responsive store.",
+      "format": "jpg",
+      "width": 1080,
+      "height": 1350,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-005-PT-store-redesign.jpg",
+      "bytes": 262425,
+      "sha256": "75479078ccf31d031573088fa6ccde0c716fb83ef63820b3db62fc04391599a8",
+      "source_sha256": "28da25a9c66043425b78cf1a7e1d99f00f93c46d9d38e8c1431858368a18a332",
+      "source_dimensions": [
+        1080,
+        1350
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-005-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-005-PT.html",
+      "source_composition_sha256": "12da63e9bc8f00f5bd934173c19ba169ef93215eb520195415fdc82c0c946f49",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-011-A-store-redesign-and-migration.webp",
+          "sha256": "eff4f5008dded5bdc6c019ec3390782f0e6524d1bb62576725690033e9769e1e",
+          "alt": "Illustrated transition from an older storefront to a modern responsive store"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Existing online store owners",
+      "draft_headline": "Give your online store a better shopping experience.",
+      "draft_cta": "Explore your store redesign options",
+      "intended_placement": "Feed portrait branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. 4:5 is a Facebook Feed ratio candidate; 1080 × 1350 is the project target, check account-specific recommended resolution before upload.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-006-PT",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "Mobile commerce PT",
+      "variant": "PT",
+      "visual_type": "composed-advertising",
+      "concept": "006",
+      "concept_title": "Mobile commerce",
+      "description": "Make shopping effortless on every screen. Conceptual smartphone-first product discovery and mobile storefront.",
+      "alt": "Make shopping effortless on every screen. Conceptual smartphone-first product discovery and mobile storefront.",
+      "format": "jpg",
+      "width": 1080,
+      "height": 1350,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-006-PT-mobile-commerce.jpg",
+      "bytes": 210325,
+      "sha256": "c7a87897464ff990d5230a2a5514dae81fc1fd9e95bf4af91aab951571e89579",
+      "source_sha256": "b790087497d40a4c3750f60974842345909f2b1a2ca97caebbb6ff9ec5fdf6a0",
+      "source_dimensions": [
+        1080,
+        1350
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-006-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-006-PT.html",
+      "source_composition_sha256": "ee9ec46d977e3ecaa7e5a37ccac49ac8e3a8fde0b598a76d87239b5303e23f56",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-003-A-mobile-shopping-experience.webp",
+          "sha256": "3e556560ec31a5e94f8f9480cc9ac74a2bc439ce749cf7eb01cd251e422debea",
+          "alt": "Conceptual smartphone-first product discovery and mobile storefront"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Businesses improving mobile shopping",
+      "draft_headline": "Make shopping effortless on every screen.",
+      "draft_cta": "Discuss your online store",
+      "intended_placement": "Feed portrait branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. 4:5 is a Facebook Feed ratio candidate; 1080 × 1350 is the project target, check account-specific recommended resolution before upload.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-007-PT",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "Conversion-focused commerce PT",
+      "variant": "PT",
+      "visual_type": "composed-advertising",
+      "concept": "007",
+      "concept_title": "Conversion-focused commerce",
+      "description": "Build a smoother path from browsing to buying. Illustrated shopping cart and checkout sequence.",
+      "alt": "Build a smoother path from browsing to buying. Illustrated shopping cart and checkout sequence.",
+      "format": "jpg",
+      "width": 1080,
+      "height": 1350,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-007-PT-conversion-focused-commerce.jpg",
+      "bytes": 255438,
+      "sha256": "5abbe9c65bc5199d67b826be9d9763157932a5249a4abf7bc25fb8dbdb7f7b99",
+      "source_sha256": "c8639703309e3e81fbca51d0e7f7ae3e2d6e06495326af4584034058c64c99c0",
+      "source_dimensions": [
+        1080,
+        1350
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-007-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-007-PT.html",
+      "source_composition_sha256": "018ad622af53f3050c55c0c5afa19ce8dbbcf5aca146c33bf40c261976617d02",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-004-A-shopping-cart-and-checkout.webp",
+          "sha256": "ce0442bc482c282ae98924d204dfa0a72b35f1751545710eceae917264dbc48c",
+          "alt": "Illustrated shopping cart and checkout sequence"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Businesses improving their purchase journey",
+      "draft_headline": "Build a smoother path from browsing to buying.",
+      "draft_cta": "Request a consultation",
+      "intended_placement": "Feed portrait branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. 4:5 is a Facebook Feed ratio candidate; 1080 × 1350 is the project target, check account-specific recommended resolution before upload.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-008-PT",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "Connected commerce operations PT",
+      "variant": "PT",
+      "visual_type": "composed-advertising",
+      "concept": "008",
+      "concept_title": "Connected commerce operations",
+      "description": "Connect your store. Simplify your operations. Conceptual commerce automation and connected operational modules.",
+      "alt": "Connect your store. Simplify your operations. Conceptual commerce automation and connected operational modules.",
+      "format": "jpg",
+      "width": 1080,
+      "height": 1350,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-008-PT-connected-operations.jpg",
+      "bytes": 252977,
+      "sha256": "afdd6e8f2ed7c57fbdd3cb7a73da65be5f75a005f6d4d72619234b432359332f",
+      "source_sha256": "ea61060afa0d0a2dd6a8c38fb94cd7b68b254cb9af6f930e025c9043e98b72ca",
+      "source_dimensions": [
+        1080,
+        1350
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-008-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-008-PT.html",
+      "source_composition_sha256": "dfffcac4684b905db37255e6a3403a111ea976d70a3b28ac689da8616a48aa7d",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-008-A-commerce-automation.webp",
+          "sha256": "98caa83c33e16fa782d62355d314c3776434b7254eeced9c13e46819df5fd9e0",
+          "alt": "Conceptual commerce automation and connected operational modules"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Businesses with fragmented store management",
+      "draft_headline": "Connect your store. Simplify your operations.",
+      "draft_cta": "Get a store development quote",
+      "intended_placement": "Feed portrait branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. 4:5 is a Facebook Feed ratio candidate; 1080 × 1350 is the project target, check account-specific recommended resolution before upload.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
     }
   ],
   "collections": [
