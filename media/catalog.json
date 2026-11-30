@@ -7342,6 +7342,142 @@
       "review_notes": "Photorealistic AI-generated illustration; final optimized artwork individually reviewed on cool white and deep navy. Draft review required before production use.",
       "production_ready": false,
       "acceptance_score": 94
+    },
+    {
+      "id": "LM-MEDIA-WEB-SHW-001-A",
+      "collection": "LM-MEDIA-024",
+      "service": "web-development",
+      "subcategory": "website-showcase",
+      "title": "Northline Advisory — corporate and B2B",
+      "variant": "A",
+      "visual_type": "screenshot-derived-website-showcase",
+      "concept": "001",
+      "concept_title": "Northline Advisory — corporate and B2B",
+      "description": "Desktop and mobile views of a fictional corporate advisory website with an architectural hero and enquiry navigation.",
+      "alt": "Desktop and mobile views of a fictional corporate advisory website with an architectural hero and enquiry navigation.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/web-development/LM-MEDIA-WEB-SHW-001-A-northline.webp",
+      "bytes": 135140,
+      "sha256": "af028d974d73ab9fc5c1c48ec4c28fb2488901140594d31fd9186d1ea83f2cd7",
+      "source_sha256": "1941ec0a2363f33b4642341925485db7b85ea5fbead7dce83e5b3b60b21c1eff",
+      "source_dimensions": [
+        1440,
+        900
+      ],
+      "source_screenshots": [
+        {
+          "path": "demos/web-development/northline/screenshots/1440-light.png",
+          "sha256": "1941ec0a2363f33b4642341925485db7b85ea5fbead7dce83e5b3b60b21c1eff",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/web-development/northline/screenshots/390-light.png",
+          "sha256": "80d58b35045a1767efb6f47bde9cf9c766368e88508bd141a0b6ce3f1c8aa5de",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "source_type": "Screenshot-derived actual HTML demonstration",
+      "processing": "Actual Chromium desktop and mobile viewport screenshots, proportionally resized inside navy device frames with transparent canvas and soft shadows; optimized WebP quality 91.",
+      "usage": [
+        "Web development portfolio",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 29.9,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Fictional functional HTML demonstration; screenshot-derived artwork visually checked on cool white and deep navy. Draft only.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "demo_url": "../demos/web-development/northline/",
+      "fictional_demo": true
+    },
+    {
+      "id": "LM-MEDIA-WEB-SHW-002-A",
+      "collection": "LM-MEDIA-024",
+      "service": "web-development",
+      "subcategory": "website-showcase",
+      "title": "Stillform — e-commerce",
+      "variant": "A",
+      "visual_type": "screenshot-derived-website-showcase",
+      "concept": "002",
+      "concept_title": "Stillform — e-commerce",
+      "description": "Desktop and mobile views of a fictional desk accessory shop with a product hero and shopping bag navigation.",
+      "alt": "Desktop and mobile views of a fictional desk accessory shop with a product hero and shopping bag navigation.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/web-development/LM-MEDIA-WEB-SHW-002-A-stillform.webp",
+      "bytes": 83770,
+      "sha256": "0246529e23bce2643804fa8edfed9f2443ed70bf9514c43d1f2b80efa51c0d77",
+      "source_sha256": "e9005d1f1dead31d778d82f51de0d3c6ce244dcce7831a79795f15983b235417",
+      "source_dimensions": [
+        1440,
+        900
+      ],
+      "source_screenshots": [
+        {
+          "path": "demos/web-development/stillform/screenshots/1440-light.png",
+          "sha256": "e9005d1f1dead31d778d82f51de0d3c6ce244dcce7831a79795f15983b235417",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/web-development/stillform/screenshots/390-light.png",
+          "sha256": "012630e074ebd42e8c9a7f0b31df6b3e629a6489b7bc305dd4e562e706899b61",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "source_type": "Screenshot-derived actual HTML demonstration",
+      "processing": "Actual Chromium desktop and mobile viewport screenshots, proportionally resized inside navy device frames with transparent canvas and soft shadows; optimized WebP quality 91.",
+      "usage": [
+        "Web development portfolio",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 29.9,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Fictional functional HTML demonstration; screenshot-derived artwork visually checked on cool white and deep navy. Draft only. Single product photograph is also used for the two-unit option; checkout is simulated.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "demo_url": "../demos/web-development/stillform/",
+      "fictional_demo": true
     }
   ],
   "collections": [

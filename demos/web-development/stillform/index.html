@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>stillform | Fictional website demonstration</title><link rel="stylesheet" href="../demo.css"><style>
+:root{--page:#f8f7f4;--surface:#fff;--text:#142034;--muted:#495366;--accent:#233d61;--inverted:#fff;--line:#dedbd4}
+:root[data-theme="dark"]{--page:#0a1320;--surface:#121d2e;--text:#f6f8fc;--muted:#c3cedf;--accent:#a8c1ff;--inverted:#0a1320;--line:#3c4b63}
+@media(prefers-color-scheme:dark){:root:not([data-theme]),:root[data-theme="system"]{--page:#0a1320;--surface:#121d2e;--text:#f6f8fc;--muted:#c3cedf;--accent:#a8c1ff;--inverted:#0a1320;--line:#3c4b63}}
+.brand{font-size:1.55rem;font-weight:600;letter-spacing:-.065em}.brand-mark{border-radius:50%;font-size:.95rem}
+.shop-hero{display:grid;grid-template-columns:1fr 1fr;background:var(--surface)}
+.shop-copy{padding:clamp(2rem,5vw,5rem);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1.3rem}
+.shop-hero img{height:100%;max-height:540px;object-fit:cover}
+.shop-copy h1{font-weight:500;letter-spacing:-.055em;font-size:clamp(2.7rem,5vw,5rem)}
+.shop-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.product{border:1px solid var(--line);background:var(--surface)}
+.product img{aspect-ratio:1.65;object-fit:cover}.product:nth-child(2) img{object-position:center 64%}
+.product-info{padding:1.3rem;display:grid;gap:.65rem}.product-info p{color:var(--muted)}
+.product-info .price{color:var(--text);font-weight:700}
+.shop-actions{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}
+.cart-area{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+.cart-line{display:grid;grid-template-columns:1fr auto;gap:.75rem;border-bottom:1px solid var(--line);padding:1rem 0}
+.cart-line button{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:.25rem;min-height:36px;min-width:36px}
+.cart-line p{color:var(--muted);font-size:.9rem}
+.cart-total{display:flex;justify-content:space-between;gap:1rem;font-weight:700;margin:1.25rem 0}
+details{border-top:1px solid var(--line);padding-top:.65rem}summary{cursor:pointer;font-weight:600}
+#cart-status{min-height:1.5rem}
+@media(max-width:700px){.shop-hero,.shop-grid,.cart-area{grid-template-columns:1fr}.shop-copy{padding:2rem 1.25rem}.shop-hero img{height:260px}.shop-grid{gap:1rem}}
+</style><script src="../demo.js" defer></script><script src="shop.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="demo-bar" role="region" aria-label="Demonstration controls"><div class="wrap"><span>Fictional website demonstration by LogarithmMedia</span><div class="theme"><a href="../../../media/">Media Library</a><label for="demo-theme">Theme</label><select id="demo-theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></div></div></div>
+<header><div class="wrap nav"><a href="#main" class="brand"><span class="brand-mark" aria-hidden="true">s</span>stillform.</a><nav aria-label="Main navigation"><a href="#shop">Shop</a><a href="#cart">Shopping bag</a><a class="btn" href="#cart">Bag (<span id="bag-count">0</span>)</a></nav></div></header>
+<main id="main">
+<section class="shop-hero wrap"><div class="shop-copy"><p class="eyebrow">The desktop collection</p><h1>Make space for better work.</h1><p class="lead">Thoughtful essentials for a calmer, more considered desk. Begin with the stillform aluminium tray.</p><a class="btn" href="#shop">Explore the collection <span aria-hidden="true">↗</span></a></div><img src="tray.webp" alt="Deep navy aluminium desk tray on a warm ivory stone surface" width="1254" height="1254"></section>
+<section class="section wrap" id="shop"><div class="section-heading"><p class="eyebrow">Shop the collection</p><h2>One object. Two ways to order.</h2><p class="lead">Illustrative products and sample prices for this store demonstration.</p><label class="field" for="product-filter">Browse options</label><select id="product-filter"><option value="all">All options</option><option value="single">Single tray</option><option value="pair">Pair bundle</option></select></div><div class="shop-grid">
+<article class="product" data-product="single"><img src="tray.webp" alt="Single navy aluminium desk tray" width="1254" height="1254" loading="lazy"><div class="product-info"><h3>Form Tray · Navy</h3><p>A single catch-all tray for everyday desk essentials.</p><p class="price">₹1,490 · sample price</p><details><summary>Product details</summary><p>Illustrative finish: navy anodised aluminium. Rounded edges and a low profile.</p></details><button class="btn" data-add="single">Add single tray</button></div></article>
+<article class="product" data-product="pair"><img src="tray.webp" alt="Navy tray shown as a reference for a two-tray bundle" width="1254" height="1254" loading="lazy"><div class="product-info"><h3>Form Tray · Pair</h3><p>Two identical navy trays for coordinating separate workspaces.</p><p class="price">₹2,690 · sample price</p><details><summary>Bundle details</summary><p>Includes two of the same navy tray. Photography shows one tray.</p></details><button class="btn" data-add="pair">Add tray pair</button></div></article>
+</div><p id="cart-status" class="status" role="status"></p></section>
+<section class="section wrap cart-area" id="cart"><div class="section-heading"><p class="eyebrow">Shopping bag</p><h2>Review your selection.</h2><p class="lead">Explore a working cart with quantity controls. This fictional shop does not accept payments or submit orders.</p></div><div class="panel"><div id="cart-lines"><p>Your bag is empty.</p></div><div class="cart-total"><span>Sample subtotal</span><span id="cart-total">₹0</span></div><button class="btn" id="checkout" disabled>Preview checkout</button><p class="status" id="checkout-status" role="status"></p></div></section>
+</main><footer><div class="wrap"><span>stillform. · Fictional design demonstration</span><a href="../../../media/">Back to LogarithmMedia Media Library</a></div></footer></body></html>

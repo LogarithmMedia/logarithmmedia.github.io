@@ -589,11 +589,51 @@
       "category": "website-showcase",
       "title": "Corporate and B2B",
       "intended_placement": "Portfolio / industry demos",
-      "state": "planned",
+      "state": "accepted-draft",
       "release_status": "draft",
       "production_ready": false,
-      "acceptance": null,
-      "fictional_demo": true
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 94,
+        "visual_checks": "Fictional functional HTML demonstration; screenshot-derived artwork visually checked on cool white and deep navy. Draft only. Local Chromium, Firefox and WebKit desktop/mobile accessibility and interaction tests passed."
+      },
+      "fictional_demo": true,
+      "width": 1536,
+      "height": 1024,
+      "bytes": 135140,
+      "sha256": "af028d974d73ab9fc5c1c48ec4c28fb2488901140594d31fd9186d1ea83f2cd7",
+      "alpha_zero_pct": 29.9,
+      "source_sha256": "1941ec0a2363f33b4642341925485db7b85ea5fbead7dce83e5b3b60b21c1eff",
+      "edge_alpha_max": 0,
+      "alt": "Desktop and mobile views of a fictional corporate advisory website with an architectural hero and enquiry navigation.",
+      "processing": "Actual Chromium desktop and mobile viewport screenshots, proportionally resized inside navy device frames with transparent canvas and soft shadows; optimized WebP quality 91.",
+      "path": "assets/web-development/LM-MEDIA-WEB-SHW-001-A-northline.webp",
+      "source_screenshots": [
+        {
+          "path": "demos/web-development/northline/screenshots/1440-light.png",
+          "sha256": "1941ec0a2363f33b4642341925485db7b85ea5fbead7dce83e5b3b60b21c1eff",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/web-development/northline/screenshots/390-light.png",
+          "sha256": "80d58b35045a1767efb6f47bde9cf9c766368e88508bd141a0b6ce3f1c8aa5de",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "demo_url": "../demos/web-development/northline/"
     },
     {
       "id": "LM-MEDIA-WEB-SHW-002-A",
@@ -602,11 +642,51 @@
       "category": "website-showcase",
       "title": "E-commerce",
       "intended_placement": "Portfolio / industry demos",
-      "state": "planned",
+      "state": "accepted-draft",
       "release_status": "draft",
       "production_ready": false,
-      "acceptance": null,
-      "fictional_demo": true
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 94,
+        "visual_checks": "Fictional functional HTML demonstration; screenshot-derived artwork visually checked on cool white and deep navy. Draft only. Single product photograph is also used for the two-unit option; checkout is simulated. Local Chromium, Firefox and WebKit desktop/mobile accessibility and interaction tests passed."
+      },
+      "fictional_demo": true,
+      "width": 1536,
+      "height": 1024,
+      "bytes": 83770,
+      "sha256": "0246529e23bce2643804fa8edfed9f2443ed70bf9514c43d1f2b80efa51c0d77",
+      "alpha_zero_pct": 29.9,
+      "source_sha256": "e9005d1f1dead31d778d82f51de0d3c6ce244dcce7831a79795f15983b235417",
+      "edge_alpha_max": 0,
+      "alt": "Desktop and mobile views of a fictional desk accessory shop with a product hero and shopping bag navigation.",
+      "processing": "Actual Chromium desktop and mobile viewport screenshots, proportionally resized inside navy device frames with transparent canvas and soft shadows; optimized WebP quality 91.",
+      "path": "assets/web-development/LM-MEDIA-WEB-SHW-002-A-stillform.webp",
+      "source_screenshots": [
+        {
+          "path": "demos/web-development/stillform/screenshots/1440-light.png",
+          "sha256": "e9005d1f1dead31d778d82f51de0d3c6ce244dcce7831a79795f15983b235417",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/web-development/stillform/screenshots/390-light.png",
+          "sha256": "012630e074ebd42e8c9a7f0b31df6b3e629a6489b7bc305dd4e562e706899b61",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "demo_url": "../demos/web-development/stillform/"
     },
     {
       "id": "LM-MEDIA-WEB-SHW-003-A",
@@ -1049,7 +1129,13 @@
       "date": "2026-11-28",
       "phase": "02.2",
       "state": "accepted-draft",
-      "evidence": "Four final male-led WebPs individually visually reviewed in both themes; dimensions, alpha, edges and checksums verified. Two original candidates regenerated for palette. Public deployment verification pending."
+      "evidence": "Four final male-led WebPs individually visually reviewed in both themes; dimensions, alpha, edges and checksums verified. Two original candidates regenerated for palette. GitHub Pages deployment 46153514118 succeeded at e38ec6f9f25c8eda20c9bd0633ae4d735b6bcc05; six public browser checks passed (185 image decodes, filters, themes, reflow, axe), changed files and root byte parity verified."
+    },
+    {
+      "date": "2026-11-30",
+      "phase": "03.1",
+      "state": "accepted-draft",
+      "evidence": "Two actual fictional HTML demos and screenshot-derived masters; 12 local engine/site/viewport test combinations passed across themes, interactions, accessibility and network checks. Both masters inspected on both surfaces, alpha and checksums verified. Public verification pending."
     }
   ]
 }
