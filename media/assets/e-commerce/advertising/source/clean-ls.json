@@ -1,0 +1,194 @@
+[
+  {
+    "id": "LM-MEDIA-ECOM-AD-001-LS-CLEAN",
+    "source_master": "LM-MEDIA-ECOM-AD-001-A",
+    "source_path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-001-A-loom-line.webp",
+    "source_sha256": "673d2964bd0ed8760319599f17b7e70e88a09b9a9791317efd6db9a41c8bfddf",
+    "alt": "Responsive Loom & Line fictional fashion store on desktop and mobile",
+    "width": 1200,
+    "height": 628,
+    "background": "#f6f8fc",
+    "source_crop": [
+      26,
+      126,
+      1466,
+      901
+    ],
+    "scaled_size": [
+      1050,
+      565
+    ],
+    "headline": "Take your business online.",
+    "description": "Build a professional online store around your products, customers and business.",
+    "cta": "Discuss your online store",
+    "sha256": "8b8deac094df0026b9f72551912a945e30784b470474748db999ba7cc8bd0406"
+  },
+  {
+    "id": "LM-MEDIA-ECOM-AD-002-LS-CLEAN",
+    "source_master": "LM-MEDIA-ECOM-AD-002-A",
+    "source_path": "assets/e-commerce/LM-MEDIA-ECOM-009-A-shopify-store-development.webp",
+    "source_sha256": "06fbb9b7cbde3be715d48d782bbc531c3f840214925be1c58d905f35c31b533c",
+    "alt": "Conceptual storefront and modular commerce administration interface",
+    "width": 1200,
+    "height": 628,
+    "background": "#f6f8fc",
+    "source_crop": [
+      141,
+      63,
+      1396,
+      962
+    ],
+    "scaled_size": [
+      789,
+      565
+    ],
+    "headline": "Build a Shopify store designed for your business.",
+    "description": "Store design, product merchandising and integrations tailored to your requirements.",
+    "cta": "Request a consultation",
+    "sha256": "4866f7007eb433a605b7bbea613339ed587fccaf1278ec41d4da22a73630613d"
+  },
+  {
+    "id": "LM-MEDIA-ECOM-AD-003-LS-CLEAN",
+    "source_master": "LM-MEDIA-ECOM-AD-003-A",
+    "source_path": "assets/e-commerce/LM-MEDIA-ECOM-010-A-woocommerce-store-development.webp",
+    "source_sha256": "ebc4bcbddc491d13b2a15bb2a39b4e135c5b2b1282a062efdd3da57648780c97",
+    "alt": "Modular commerce architecture with storefront, catalog and integration objects",
+    "width": 1200,
+    "height": 628,
+    "background": "#f6f8fc",
+    "source_crop": [
+      120,
+      62,
+      1415,
+      961
+    ],
+    "scaled_size": [
+      814,
+      565
+    ],
+    "headline": "Your online store. Built around your business.",
+    "description": "Flexible store development for your catalog, checkout and business integrations.",
+    "cta": "Get a store development quote",
+    "sha256": "0a620e0ec875d8dc4bee09df9c57d2bc70f8d35ba0ae8fb394b977aef9dbd3f3"
+  },
+  {
+    "id": "LM-MEDIA-ECOM-AD-004-LS-CLEAN",
+    "source_master": "LM-MEDIA-ECOM-AD-004-A",
+    "source_path": "assets/e-commerce/LM-MEDIA-ECOM-002-C-product-catalog-management.webp",
+    "source_sha256": "31f21c3022057125114328a130819b65508c47cca750251864615a0eb5e3ed72",
+    "alt": "Illustrative retailer photographing a product at a workbench",
+    "width": 1200,
+    "height": 628,
+    "background": "#f6f8fc",
+    "source_crop": [
+      102,
+      63,
+      1433,
+      962
+    ],
+    "scaled_size": [
+      837,
+      565
+    ],
+    "headline": "Bring your products to more customers.",
+    "description": "Create a digital storefront for your existing retail business, with shopping and order management in mind.",
+    "cta": "Discuss your online store",
+    "sha256": "fa380e2349af4c7fd1567d33a285463f9bde35f489cf758591577fc599d4f950"
+  },
+  {
+    "id": "LM-MEDIA-ECOM-AD-005-LS-CLEAN",
+    "source_master": "LM-MEDIA-ECOM-AD-005-A",
+    "source_path": "assets/e-commerce/LM-MEDIA-ECOM-011-A-store-redesign-and-migration.webp",
+    "source_sha256": "eff4f5008dded5bdc6c019ec3390782f0e6524d1bb62576725690033e9769e1e",
+    "alt": "Illustrated transition from an older storefront to a modern responsive store",
+    "width": 1200,
+    "height": 628,
+    "background": "#f6f8fc",
+    "source_crop": [
+      78,
+      101,
+      1458,
+      923
+    ],
+    "scaled_size": [
+      949,
+      565
+    ],
+    "headline": "Give your online store a better shopping experience.",
+    "description": "Refresh product discovery, navigation and the shopping journey around your customers.",
+    "cta": "Explore your store redesign options",
+    "sha256": "78a4f7e7245c696dd153a428a7c86fc3d06d9f5d8b5ffdcc99d969db9448f66e"
+  },
+  {
+    "id": "LM-MEDIA-ECOM-AD-006-LS-CLEAN",
+    "source_master": "LM-MEDIA-ECOM-AD-006-A",
+    "source_path": "assets/e-commerce/LM-MEDIA-ECOM-003-A-mobile-shopping-experience.webp",
+    "source_sha256": "3e556560ec31a5e94f8f9480cc9ac74a2bc439ce749cf7eb01cd251e422debea",
+    "alt": "Conceptual smartphone-first product discovery and mobile storefront",
+    "width": 1200,
+    "height": 628,
+    "background": "#f6f8fc",
+    "source_crop": [
+      263,
+      62,
+      1273,
+      960
+    ],
+    "scaled_size": [
+      636,
+      565
+    ],
+    "headline": "Make shopping effortless on every screen.",
+    "description": "Create a mobile-first experience with clear products, navigation and checkout.",
+    "cta": "Discuss your online store",
+    "sha256": "9e795134dada3de5edbec01f9440cc00662779e7488a0673b3939df551a7b638"
+  },
+  {
+    "id": "LM-MEDIA-ECOM-AD-007-LS-CLEAN",
+    "source_master": "LM-MEDIA-ECOM-AD-007-A",
+    "source_path": "assets/e-commerce/LM-MEDIA-ECOM-004-A-shopping-cart-and-checkout.webp",
+    "source_sha256": "ce0442bc482c282ae98924d204dfa0a72b35f1751545710eceae917264dbc48c",
+    "alt": "Illustrated shopping cart and checkout sequence",
+    "width": 1200,
+    "height": 628,
+    "background": "#f6f8fc",
+    "source_crop": [
+      86,
+      149,
+      1448,
+      872
+    ],
+    "scaled_size": [
+      1065,
+      565
+    ],
+    "headline": "Build a smoother path from browsing to buying.",
+    "description": "Bring product discovery, cart and checkout together in one cohesive shopping journey.",
+    "cta": "Request a consultation",
+    "sha256": "a7a24bcc1b539abc09792a6735734dff47dad9606d776dca5eaf1d9e0fd02140"
+  },
+  {
+    "id": "LM-MEDIA-ECOM-AD-008-LS-CLEAN",
+    "source_master": "LM-MEDIA-ECOM-AD-008-A",
+    "source_path": "assets/e-commerce/LM-MEDIA-ECOM-008-A-commerce-automation.webp",
+    "source_sha256": "98caa83c33e16fa782d62355d314c3776434b7254eeced9c13e46819df5fd9e0",
+    "alt": "Conceptual commerce automation and connected operational modules",
+    "width": 1200,
+    "height": 628,
+    "background": "#f6f8fc",
+    "source_crop": [
+      78,
+      100,
+      1458,
+      923
+    ],
+    "scaled_size": [
+      948,
+      565
+    ],
+    "headline": "Connect your store. Simplify your operations.",
+    "description": "Connect your inventory, orders, fulfilment and store integrations around your workflows.",
+    "cta": "Get a store development quote",
+    "sha256": "7bcd937c8eb7f6108a2dff2f1e4e8f9d07b59b00781ccd31a1a68bcda4c517d2"
+  }
+]
