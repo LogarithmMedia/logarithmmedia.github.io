@@ -3,7 +3,7 @@
   "collection": "LM-MEDIA",
   "title": "Media Library",
   "release_status": "draft",
-  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review.",
+  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review.",
   "assets": [
     {
       "id": "LM-MEDIA-SVC-001-A",
@@ -9734,6 +9734,198 @@
         ]
       },
       "review_notes": "Final WebP individually reviewed on cool white and deep navy. Clear progression, no real personal or financial information; symbolic checkout controls. Editorial draft acceptance; owner review required.",
+      "production_ready": false,
+      "acceptance_score": 95
+    },
+    {
+      "id": "LM-MEDIA-ECOM-005-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "technical-illustrations",
+      "title": "Payment integrations",
+      "variant": "A",
+      "visual_type": "3d-object-only",
+      "concept": "005",
+      "concept_title": "Payment integrations",
+      "description": "A payment terminal with a confirmation receipt and symbolic card, bank and wallet choices.",
+      "alt": "A payment terminal with a confirmation receipt and symbolic card, bank and wallet choices.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-005-A-payment-integrations.webp",
+      "bytes": 100106,
+      "sha256": "fc731f701b3e577273c4ce9cc079e7d81124f7e68e937148e8a3bdfe8fdc6fc1",
+      "source_sha256": "22668ee06947b5241926dac00751748389bb9400c8131c1fdf84e56b70048a6b",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated conceptual artwork",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 53.39,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Final WebP individually reviewed on cool white and deep navy. Brand-aligned palette; physical terminal symbolizes payments and should be paired with online checkout imagery where needed. Editorial draft acceptance; owner review required.",
+      "production_ready": false,
+      "acceptance_score": 93
+    },
+    {
+      "id": "LM-MEDIA-ECOM-006-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "technical-illustrations",
+      "title": "Inventory and order management",
+      "variant": "A",
+      "visual_type": "3d-object-only",
+      "concept": "006",
+      "concept_title": "Inventory and order management",
+      "description": "A stock rack and order administration screen with abstract product and status indicators.",
+      "alt": "A stock rack and order administration screen with abstract product and status indicators.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-006-A-inventory-and-order-management.webp",
+      "bytes": 121596,
+      "sha256": "ad02d36c90d70bb0df9f80f3e944d7a80da5c8de19782fd2c5f9d13d8438b8f6",
+      "source_sha256": "c842b2a5593ac43d89cb548bbf3ce6384269e3aa7a607b0c14ac82eef32922d2",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated conceptual artwork",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 43.44,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Final WebP individually reviewed on cool white and deep navy. Natural kraft cardboard and small green and amber functional status accents; no actual metrics. Editorial draft acceptance; owner review required.",
+      "production_ready": false,
+      "acceptance_score": 95
+    },
+    {
+      "id": "LM-MEDIA-ECOM-007-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "technical-illustrations",
+      "title": "Shipping and fulfilment",
+      "variant": "A",
+      "visual_type": "3d-object-only",
+      "concept": "007",
+      "concept_title": "Shipping and fulfilment",
+      "description": "Open product packaging, a sealed parcel with symbolic barcode and a delivery tracking screen.",
+      "alt": "Open product packaging, a sealed parcel with symbolic barcode and a delivery tracking screen.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-007-A-shipping-and-fulfilment.webp",
+      "bytes": 125340,
+      "sha256": "3ca80936d5095238755257b92b875c978fc5a887a48c8bc7daa2058eb2300acc",
+      "source_sha256": "194712f9a3f429b85a8d0dedd886e12055c2cc224eba74d5a24ae086819519c8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated conceptual artwork",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 47.7,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Final WebP individually reviewed on cool white and deep navy. Distinct fulfilment composition with natural kraft material, no personal details or delivery promises. Editorial draft acceptance; owner review required.",
+      "production_ready": false,
+      "acceptance_score": 97
+    },
+    {
+      "id": "LM-MEDIA-ECOM-008-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "technical-illustrations",
+      "title": "Commerce automation",
+      "variant": "A",
+      "visual_type": "3d-object-only",
+      "concept": "008",
+      "concept_title": "Commerce automation",
+      "description": "A connected order-event interface, inventory drawer, envelope notification and parcel module.",
+      "alt": "A connected order-event interface, inventory drawer, envelope notification and parcel module.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-008-A-commerce-automation.webp",
+      "bytes": 97878,
+      "sha256": "98caa83c33e16fa782d62355d314c3776434b7254eeced9c13e46819df5fd9e0",
+      "source_sha256": "35437712c9cdcaf6b7c84318ab5cd54ff78fa4d9128d7666eda02109a1d3ad95",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated conceptual artwork",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 53.52,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Final WebP individually reviewed on cool white and deep navy. Compact structured straight-line connections; restrained blue highlight; no performance claims. Editorial draft acceptance; owner review required.",
       "production_ready": false,
       "acceptance_score": 95
     }

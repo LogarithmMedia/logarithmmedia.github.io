@@ -161,9 +161,32 @@
       "phase": 1,
       "batch": "01.2",
       "category": "technical",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 17,
+          "craftsmanship": 19,
+          "originality": 14,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 93,
+        "visual_checks": "Final WebP individually reviewed on cool white and deep navy. Brand-aligned palette; physical terminal symbolizes payments and should be paired with online checkout imagery where needed. Editorial draft acceptance; owner review required."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 100106,
+      "sha256": "fc731f701b3e577273c4ce9cc079e7d81124f7e68e937148e8a3bdfe8fdc6fc1",
+      "source_sha256": "22668ee06947b5241926dac00751748389bb9400c8131c1fdf84e56b70048a6b",
+      "alpha_zero_pct": 53.39,
+      "edge_alpha_max": 0,
+      "alt": "A payment terminal with a confirmation receipt and symbolic card, bank and wallet choices.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-005-A-payment-integrations.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved."
     },
     {
       "id": "LM-MEDIA-ECOM-006-A",
@@ -171,9 +194,32 @@
       "phase": 1,
       "batch": "01.2",
       "category": "technical",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 18,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 14,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 95,
+        "visual_checks": "Final WebP individually reviewed on cool white and deep navy. Natural kraft cardboard and small green and amber functional status accents; no actual metrics. Editorial draft acceptance; owner review required."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 121596,
+      "sha256": "ad02d36c90d70bb0df9f80f3e944d7a80da5c8de19782fd2c5f9d13d8438b8f6",
+      "source_sha256": "c842b2a5593ac43d89cb548bbf3ce6384269e3aa7a607b0c14ac82eef32922d2",
+      "alpha_zero_pct": 43.44,
+      "edge_alpha_max": 0,
+      "alt": "A stock rack and order administration screen with abstract product and status indicators.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-006-A-inventory-and-order-management.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved."
     },
     {
       "id": "LM-MEDIA-ECOM-007-A",
@@ -181,9 +227,32 @@
       "phase": 1,
       "batch": "01.2",
       "category": "technical",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 14,
+          "technical": 15,
+          "placement": 10
+        },
+        "total": 97,
+        "visual_checks": "Final WebP individually reviewed on cool white and deep navy. Distinct fulfilment composition with natural kraft material, no personal details or delivery promises. Editorial draft acceptance; owner review required."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 125340,
+      "sha256": "3ca80936d5095238755257b92b875c978fc5a887a48c8bc7daa2058eb2300acc",
+      "source_sha256": "194712f9a3f429b85a8d0dedd886e12055c2cc224eba74d5a24ae086819519c8",
+      "alpha_zero_pct": 47.7,
+      "edge_alpha_max": 0,
+      "alt": "Open product packaging, a sealed parcel with symbolic barcode and a delivery tracking screen.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-007-A-shipping-and-fulfilment.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved."
     },
     {
       "id": "LM-MEDIA-ECOM-008-A",
@@ -191,9 +260,32 @@
       "phase": 1,
       "batch": "01.2",
       "category": "technical",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 95,
+        "visual_checks": "Final WebP individually reviewed on cool white and deep navy. Compact structured straight-line connections; restrained blue highlight; no performance claims. Editorial draft acceptance; owner review required."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 97878,
+      "sha256": "98caa83c33e16fa782d62355d314c3776434b7254eeced9c13e46819df5fd9e0",
+      "source_sha256": "35437712c9cdcaf6b7c84318ab5cd54ff78fa4d9128d7666eda02109a1d3ad95",
+      "alpha_zero_pct": 53.52,
+      "edge_alpha_max": 0,
+      "alt": "A connected order-event interface, inventory drawer, envelope notification and parcel module.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-008-A-commerce-automation.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved."
     },
     {
       "id": "LM-MEDIA-ECOM-009-A",
@@ -841,7 +933,14 @@
       "state": "accepted-draft",
       "accepted": 4,
       "planned_total": 64,
-      "visual_review": "4/4 light/dark; editorial scores, checksum and alpha verification; public deployment pending verification."
+      "visual_review": "4/4 light/dark; editorial scores, checksum and alpha verification; public deployment verified at 453b53884e99e2b9b4cd4020b1a39cb1a7763db3 (run 46387609966)."
+    },
+    {
+      "batch": "01.2",
+      "state": "accepted-draft",
+      "accepted": 4,
+      "planned_total": 64,
+      "visual_review": "4/4 individually reviewed on cool white and deep navy; editorial scores, checksum, alpha and edge verification; public deployment pending verification."
     }
   ],
   "supplemental_assets": []
