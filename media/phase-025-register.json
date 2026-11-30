@@ -689,9 +689,32 @@
       "phase": 2,
       "batch": "02.3",
       "category": "human-led",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 15,
+          "technical": 15,
+          "placement": 10
+        },
+        "total": 98,
+        "visual_checks": "Final WebP individually reviewed on cool white and deep navy and visually compared against 85 existing human-led assets. Natural inventory task and restrained palette; intentional lower-body and furniture crop. Editorial draft acceptance; owner review required."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 138886,
+      "sha256": "23e3f12ffd6f50ca44996719c5e0705cc20598e5d96c5bdb24c2ab4b9669aefa",
+      "source_sha256": "84eee469a1fa7cb4be0ccd0e4f39b9bfba628698049a3769d253f3dd8d5cb75c",
+      "alpha_zero_pct": 47.76,
+      "edge_alpha_max": 0,
+      "alt": "A woman checks a boxed item and a handheld inventory tablet beside apparel shelving and a stock monitor.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-006-B-inventory-management.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved."
     },
     {
       "id": "LM-MEDIA-ECOM-007-C",
@@ -699,9 +722,32 @@
       "phase": 2,
       "batch": "02.3",
       "category": "human-led",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 15,
+          "technical": 15,
+          "placement": 10
+        },
+        "total": 98,
+        "visual_checks": "Final WebP individually reviewed on cool white and deep navy and visually compared against 85 existing human-led assets. Distinct fulfilment task, realistic hands and materials; intentional tabletop crop and natural kraft tones. Editorial draft acceptance; owner review required."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 175584,
+      "sha256": "65dcfeb2cc7687fcb337f43bf092ec2a440008fdb64bd16fe6d572abcf333dc1",
+      "source_sha256": "642400e190f7dd5d1373c04b541a472457b3618883265474ad3df4908f00dc33",
+      "alpha_zero_pct": 53.14,
+      "edge_alpha_max": 0,
+      "alt": "A man packs a ceramic product into a kraft shipping box beside a label printer.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-007-C-order-fulfilment.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved."
     },
     {
       "id": "LM-MEDIA-ECOM-008-B",
@@ -709,9 +755,32 @@
       "phase": 2,
       "batch": "02.3",
       "category": "human-led",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 13,
+          "technical": 15,
+          "placement": 10
+        },
+        "total": 97,
+        "visual_checks": "Final WebP individually reviewed on cool white and deep navy and visually compared against 85 existing human-led assets. Realistic professional and restrained physical interface; deliberately cropped legs, generic illustrative workflow, similar standing-display layout to some earlier assets. Editorial draft acceptance; owner review required."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 99988,
+      "sha256": "dfcb31c36cfa36257b998af4ad2255dc40c2632460128b293f5112f794fbc554",
+      "source_sha256": "aa38978939940864f7fcea48504ed1d9c775bf675d0d0d92c5f76752b670df8f",
+      "alpha_zero_pct": 67.85,
+      "edge_alpha_max": 0,
+      "alt": "A woman points to a standing display connecting orders, stock and notifications.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-008-B-commerce-operations-automation.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved."
     },
     {
       "id": "LM-MEDIA-ECOM-011-C",
@@ -719,9 +788,32 @@
       "phase": 2,
       "batch": "02.3",
       "category": "human-led",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 14,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 95,
+        "visual_checks": "Final WebP individually reviewed on cool white and deep navy and visually compared against 85 existing human-led assets. Distinct mature model and comparative storefront layout; the illustrative screen uses the phrase high-converting, which requires copy review and is not evidence of measured conversion performance. Editorial draft acceptance; owner review required."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 153252,
+      "sha256": "4fdece1981315359a360685399e46c6cc4b32e3685721a00c4ed1e55ff5ca079",
+      "source_sha256": "5b8bc96bb66480545fd593c069387ca94471a0d6ef3f523c3eaee994ada99df1",
+      "alpha_zero_pct": 39.17,
+      "edge_alpha_max": 0,
+      "alt": "A mature man holds a notebook beside a display comparing fictional old and redesigned online stores.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-011-C-online-store-transformation.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved."
     },
     {
       "id": "LM-MEDIA-ECOM-SHW-001-A",
@@ -1234,6 +1326,13 @@
     },
     {
       "batch": "02.2",
+      "state": "accepted-draft",
+      "accepted": 4,
+      "planned_total": 64,
+      "visual_review": "4/4 individually reviewed on cool white and deep navy; editorial scores, checksum, alpha and edge verification; public deployment verified at a13d14ffe07faafe3871a03c40ae0b240ff54c1b (run 46397422154)."
+    },
+    {
+      "batch": "02.3",
       "state": "accepted-draft",
       "accepted": 4,
       "planned_total": 64,

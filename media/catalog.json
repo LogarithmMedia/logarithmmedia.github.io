@@ -3,7 +3,7 @@
   "collection": "LM-MEDIA",
   "title": "Media Library",
   "release_status": "draft",
-  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review.",
+  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review.",
   "assets": [
     {
       "id": "LM-MEDIA-SVC-001-A",
@@ -10504,6 +10504,198 @@
       "review_notes": "Final WebP individually reviewed on cool white and deep navy and visually compared against 81 existing human-led assets. Distinct mature model and checkout display; example cart prices are fictional, screen text requires review before production. Editorial draft acceptance; owner review required.",
       "production_ready": false,
       "acceptance_score": 97
+    },
+    {
+      "id": "LM-MEDIA-ECOM-006-B",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "female-led",
+      "title": "Inventory management",
+      "variant": "B",
+      "visual_type": "photorealistic-female-led",
+      "concept": "006",
+      "concept_title": "Inventory management",
+      "description": "A woman checks a boxed item and a handheld inventory tablet beside apparel shelving and a stock monitor.",
+      "alt": "A woman checks a boxed item and a handheld inventory tablet beside apparel shelving and a stock monitor.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-006-B-inventory-management.webp",
+      "bytes": 138886,
+      "sha256": "23e3f12ffd6f50ca44996719c5e0705cc20598e5d96c5bdb24c2ab4b9669aefa",
+      "source_sha256": "84eee469a1fa7cb4be0ccd0e4f39b9bfba628698049a3769d253f3dd8d5cb75c",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 47.76,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Final WebP individually reviewed on cool white and deep navy and visually compared against 85 existing human-led assets. Natural inventory task and restrained palette; intentional lower-body and furniture crop. Editorial draft acceptance; owner review required.",
+      "production_ready": false,
+      "acceptance_score": 98
+    },
+    {
+      "id": "LM-MEDIA-ECOM-007-C",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "male-led",
+      "title": "Order fulfilment",
+      "variant": "C",
+      "visual_type": "photorealistic-male-led",
+      "concept": "007",
+      "concept_title": "Order fulfilment",
+      "description": "A man packs a ceramic product into a kraft shipping box beside a label printer.",
+      "alt": "A man packs a ceramic product into a kraft shipping box beside a label printer.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-007-C-order-fulfilment.webp",
+      "bytes": 175584,
+      "sha256": "65dcfeb2cc7687fcb337f43bf092ec2a440008fdb64bd16fe6d572abcf333dc1",
+      "source_sha256": "642400e190f7dd5d1373c04b541a472457b3618883265474ad3df4908f00dc33",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 53.14,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Final WebP individually reviewed on cool white and deep navy and visually compared against 85 existing human-led assets. Distinct fulfilment task, realistic hands and materials; intentional tabletop crop and natural kraft tones. Editorial draft acceptance; owner review required.",
+      "production_ready": false,
+      "acceptance_score": 98
+    },
+    {
+      "id": "LM-MEDIA-ECOM-008-B",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "female-led",
+      "title": "Commerce operations automation",
+      "variant": "B",
+      "visual_type": "photorealistic-female-led",
+      "concept": "008",
+      "concept_title": "Commerce operations automation",
+      "description": "A woman points to a standing display connecting orders, stock and notifications.",
+      "alt": "A woman points to a standing display connecting orders, stock and notifications.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-008-B-commerce-operations-automation.webp",
+      "bytes": 99988,
+      "sha256": "dfcb31c36cfa36257b998af4ad2255dc40c2632460128b293f5112f794fbc554",
+      "source_sha256": "aa38978939940864f7fcea48504ed1d9c775bf675d0d0d92c5f76752b670df8f",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 67.85,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Final WebP individually reviewed on cool white and deep navy and visually compared against 85 existing human-led assets. Realistic professional and restrained physical interface; deliberately cropped legs, generic illustrative workflow, similar standing-display layout to some earlier assets. Editorial draft acceptance; owner review required.",
+      "production_ready": false,
+      "acceptance_score": 97
+    },
+    {
+      "id": "LM-MEDIA-ECOM-011-C",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "male-led",
+      "title": "Online store transformation",
+      "variant": "C",
+      "visual_type": "photorealistic-male-led",
+      "concept": "011",
+      "concept_title": "Online store transformation",
+      "description": "A mature man holds a notebook beside a display comparing fictional old and redesigned online stores.",
+      "alt": "A mature man holds a notebook beside a display comparing fictional old and redesigned online stores.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-011-C-online-store-transformation.webp",
+      "bytes": 153252,
+      "sha256": "4fdece1981315359a360685399e46c6cc4b32e3685721a00c4ed1e55ff5ca079",
+      "source_sha256": "5b8bc96bb66480545fd593c069387ca94471a0d6ef3f523c3eaee994ada99df1",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "processing": "Low-alpha residue cleared, near-opaque alpha normalized, proportional transparent padding, WebP quality 90; original preserved.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 39.17,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Final WebP individually reviewed on cool white and deep navy and visually compared against 85 existing human-led assets. Distinct mature model and comparative storefront layout; the illustrative screen uses the phrase high-converting, which requires copy review and is not evidence of measured conversion performance. Editorial draft acceptance; owner review required.",
+      "production_ready": false,
+      "acceptance_score": 95
     }
   ],
   "collections": [
