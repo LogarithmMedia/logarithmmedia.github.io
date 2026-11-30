@@ -1952,7 +1952,7 @@
     }
   ],
   "phase_06": {
-    "state": "accepted-local-draft",
+    "state": "accepted-draft",
     "deliverables": [
       "Isolated draft landing preview",
       "Three hero variations",
@@ -1964,16 +1964,43 @@
       "B: human-led",
       "C: portfolio demonstration"
     ],
-    "evidence": "All six local browser/viewport cases pass three variants, two themes, image decoding, axe, FAQ, local-only form, reflow and six demo links. All 12 hero captures and four full-page captures visually inspected; mobile CTAs visible before the artwork. Firefox subpixel sizing tolerance 0.1 CSS px. Public verification pending."
+    "evidence": "All six local browser/viewport cases pass three variants, two themes, image decoding, axe, FAQ, local-only form, reflow and six demo links. All 12 hero captures and four full-page captures visually inspected; mobile CTAs visible before the artwork. Firefox subpixel sizing tolerance 0.1 CSS px. Phase 06 public verification: GitHub Pages run 46375724163 succeeded at a02cb30d2ec54afe111d9fed20ea46569d5f6c39; all six public browser/viewport cases passed three hero variants, two themes, images, axe, FAQ, local-only form, reflow and six demo links. Public byte parity for 68 files including all 58 phase assets, root, manifests, gallery and landing source."
   },
   "phase_07": {
-    "state": "planned",
-    "deliverables": [
-      "Reconcile registry and gallery",
-      "Final QA",
-      "Master and export packages",
-      "Demo sources and handoff"
-    ]
+    "state": "accepted-draft",
+    "report": "phase-024-final-report.md",
+    "packages": [
+      {
+        "path": "downloads/LM-MEDIA-024-master-assets.zip",
+        "asset_count": 28,
+        "entries": 68,
+        "bytes": 4264733,
+        "sha256": "71d860f339e6b305ed725b67031926c175666adca7f8f54cdc14b9ad4d6fefe1"
+      },
+      {
+        "path": "downloads/LM-MEDIA-024-branded-ad-exports.zip",
+        "asset_count": 18,
+        "entries": 58,
+        "bytes": 3079194,
+        "sha256": "162ea790dcd4f1f69f89794e00f3bac0eb032fa4525d76b1530c3ce9df0dccba"
+      },
+      {
+        "path": "downloads/LM-MEDIA-024-clean-ad-images.zip",
+        "asset_count": 12,
+        "entries": 15,
+        "bytes": 1277340,
+        "sha256": "58377e31df2c9c2b2195bfc4413f8174b2f2d49496d453884d99695d73d11b92"
+      },
+      {
+        "path": "downloads/LM-MEDIA-024-demo-sources.zip",
+        "asset_count": 0,
+        "entries": 39,
+        "bytes": 5588601,
+        "sha256": "32dc20351364d1a9e41511a18bb1213cbf52f6b46ac143c3bb6c2b2c81729d7c",
+        "demo_site_count": 6
+      }
+    ],
+    "evidence": "All 227 catalog assets decoded and matched ID, unique path, unique SHA-256, byte length, dimensions, format, actual alpha and draft availability. All 58 phase records reconciled with core and supplemental manifests, rubric scores 92–98, source relationships, screenshot hashes and clear alpha edges. ZIP CRC, contents and manifest hashes verified. All six final local browser/viewport cases passed 227 image decodes, collection/topic filters, both themes, backdrop, reflow, axe, keyboard-focusable full-size image and four download links, and local HTTP download signatures. The preceding public gallery, all 58 phase images and landing passed public verification; final handoff deployment proof is recorded separately in Progress-Memory."
   },
   "checkpoints": [
     {
@@ -2063,8 +2090,14 @@
     {
       "date": "2026-11-30",
       "phase": "06",
-      "state": "accepted-local-draft",
-      "evidence": "All six local browser/viewport cases pass three variants, two themes, image decoding, axe, FAQ, local-only form, reflow and six demo links. All 12 hero captures and four full-page captures visually inspected; mobile CTAs visible before the artwork. Firefox subpixel sizing tolerance 0.1 CSS px. Public verification pending."
+      "state": "accepted-draft",
+      "evidence": "All six local browser/viewport cases pass three variants, two themes, image decoding, axe, FAQ, local-only form, reflow and six demo links. All 12 hero captures and four full-page captures visually inspected; mobile CTAs visible before the artwork. Firefox subpixel sizing tolerance 0.1 CSS px. Phase 06 public verification: GitHub Pages run 46375724163 succeeded at a02cb30d2ec54afe111d9fed20ea46569d5f6c39; all six public browser/viewport cases passed three hero variants, two themes, images, axe, FAQ, local-only form, reflow and six demo links. Public byte parity for 68 files including all 58 phase assets, root, manifests, gallery and landing source."
+    },
+    {
+      "date": "2026-11-30",
+      "phase": "07",
+      "state": "accepted-draft",
+      "evidence": "All 227 catalog assets decoded and matched ID, unique path, unique SHA-256, byte length, dimensions, format, actual alpha and draft availability. All 58 phase records reconciled with core and supplemental manifests, rubric scores 92–98, source relationships, screenshot hashes and clear alpha edges. ZIP CRC, contents and manifest hashes verified. All six final local browser/viewport cases passed 227 image decodes, collection/topic filters, both themes, backdrop, reflow, axe, keyboard-focusable full-size image and four download links, and local HTTP download signatures. The preceding public gallery, all 58 phase images and landing passed public verification; final handoff deployment proof is recorded separately in Progress-Memory."
     }
   ],
   "supplemental_assets": [
