@@ -3,7 +3,7 @@
   "collection": "LM-MEDIA",
   "title": "Media Library",
   "release_status": "draft",
-  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. Four E-commerce advertising master compositions accepted for draft review.",
+  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. E-commerce square advertising exports accepted for draft review.",
   "assets": [
     {
       "id": "LM-MEDIA-SVC-001-A",
@@ -11669,6 +11669,899 @@
       "draft_headline": "Connect your store. Simplify your operations.",
       "draft_cta": "Get a store development quote",
       "service_source": "https://logarithmmedia.com/service/e-commerce/"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-001-SQ",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "Launch your online store SQ",
+      "variant": "SQ",
+      "visual_type": "composed-advertising",
+      "concept": "001",
+      "concept_title": "E-commerce store development",
+      "description": "Take your business online. Responsive Loom & Line fictional fashion store on desktop and mobile.",
+      "alt": "Take your business online. Responsive Loom & Line fictional fashion store on desktop and mobile.",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-001-SQ-launch-online-store.jpg",
+      "bytes": 224757,
+      "sha256": "8efcd5096d79acdb79664745df51423bc5406e05c54ca358391a6fa6389fa6d0",
+      "source_sha256": "dc1dd1a3857117e146bba09ec6f3ffcd56c5b72c48d5209f8cee65af7ee84f62",
+      "source_dimensions": [
+        1200,
+        1200
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-001-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-001-SQ.html",
+      "source_composition_sha256": "f71240dbaad46a610d587adf6a2569c95d1fed30bb9a33d1a6460b1bced7010d",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-001-A-loom-line.webp",
+          "sha256": "673d2964bd0ed8760319599f17b7e70e88a09b9a9791317efd6db9a41c8bfddf",
+          "alt": "Responsive Loom & Line fictional fashion store on desktop and mobile"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Entrepreneurs and new retail brands",
+      "draft_headline": "Take your business online.",
+      "draft_cta": "Discuss your online store",
+      "intended_placement": "Square branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. The corresponding image-only supplemental version has a Google recommended aspect ratio and dimensions; actual acceptance is subject to platform review.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-002-SQ",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "Shopify development SQ",
+      "variant": "SQ",
+      "visual_type": "composed-advertising",
+      "concept": "002",
+      "concept_title": "Shopify store development",
+      "description": "Build a Shopify store designed for your business. Conceptual storefront and modular commerce administration interface.",
+      "alt": "Build a Shopify store designed for your business. Conceptual storefront and modular commerce administration interface.",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-002-SQ-shopify-development.jpg",
+      "bytes": 247589,
+      "sha256": "0954aa52ed09ea11f7e906c594ce409011a432f37d12920315fb84def1f1ae16",
+      "source_sha256": "78acae68b27f48d19f3e9ea929a4bdcd4d11d6f3d73cca43bb25c8651a197977",
+      "source_dimensions": [
+        1200,
+        1200
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-002-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-002-SQ.html",
+      "source_composition_sha256": "1c9b7e700edd6b357d8b5b0eede2c033912d6f95a9d74ad3ccf7ac63d631fadc",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-009-A-shopify-store-development.webp",
+          "sha256": "06fbb9b7cbde3be715d48d782bbc531c3f840214925be1c58d905f35c31b533c",
+          "alt": "Conceptual storefront and modular commerce administration interface"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Businesses considering Shopify",
+      "draft_headline": "Build a Shopify store designed for your business.",
+      "draft_cta": "Request a consultation",
+      "intended_placement": "Square branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. The corresponding image-only supplemental version has a Google recommended aspect ratio and dimensions; actual acceptance is subject to platform review.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-003-SQ",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "WooCommerce development SQ",
+      "variant": "SQ",
+      "visual_type": "composed-advertising",
+      "concept": "003",
+      "concept_title": "WooCommerce store development",
+      "description": "Your online store. Built around your business. Modular commerce architecture with storefront, catalog and integration objects.",
+      "alt": "Your online store. Built around your business. Modular commerce architecture with storefront, catalog and integration objects.",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-003-SQ-woocommerce-development.jpg",
+      "bytes": 242161,
+      "sha256": "c986370fa9b06d03c1d109fba6f2cfce8e9f8f824e25f97cbacf09ba46c503f7",
+      "source_sha256": "822a3350a27d942fbb6369db00331401b504561f14cc317d326a6bcd2e029b56",
+      "source_dimensions": [
+        1200,
+        1200
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-003-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-003-SQ.html",
+      "source_composition_sha256": "d3665224051b8808c3c7b72bd47b92987b1bf71f72ac7094a0c86ab9152bc7d7",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-010-A-woocommerce-store-development.webp",
+          "sha256": "ebc4bcbddc491d13b2a15bb2a39b4e135c5b2b1282a062efdd3da57648780c97",
+          "alt": "Modular commerce architecture with storefront, catalog and integration objects"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Businesses requiring flexible commerce solutions",
+      "draft_headline": "Your online store. Built around your business.",
+      "draft_cta": "Get a store development quote",
+      "intended_placement": "Square branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. The corresponding image-only supplemental version has a Google recommended aspect ratio and dimensions; actual acceptance is subject to platform review.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-004-SQ",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "Retail to online commerce SQ",
+      "variant": "SQ",
+      "visual_type": "composed-advertising",
+      "concept": "004",
+      "concept_title": "Retail-to-online commerce",
+      "description": "Bring your products to more customers. Illustrative retailer photographing a product at a workbench and Fictional Circuit / Desk online store on desktop and mobile.",
+      "alt": "Bring your products to more customers. Illustrative retailer photographing a product at a workbench and Fictional Circuit / Desk online store on desktop and mobile.",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-004-SQ-retail-to-online.jpg",
+      "bytes": 218045,
+      "sha256": "9a7de310491d17af74ba0b4a6df27ce9ce968bd87d0a1156ee0e1e05c0003663",
+      "source_sha256": "ef58e6e345cef29a26d3a9d677be4d6a249f96fdd87ecdc9bd9c7cba20be2306",
+      "source_dimensions": [
+        1200,
+        1200
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-004-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-004-SQ.html",
+      "source_composition_sha256": "aa8e2197b0caba49e187d60fc577abc44ca7ba5ba661cc23e750f2d79c502709",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-002-C-product-catalog-management.webp",
+          "sha256": "31f21c3022057125114328a130819b65508c47cca750251864615a0eb5e3ed72",
+          "alt": "Illustrative retailer photographing a product at a workbench"
+        },
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-007-A-circuit-desk.webp",
+          "sha256": "d8741fc21b94d82d9fcdc40518c0ad6248f47571c427505bfc3150b9f92ae8d3",
+          "alt": "Fictional Circuit / Desk online store on desktop and mobile"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 92,
+      "target_audience": "Established offline retailers",
+      "draft_headline": "Bring your products to more customers.",
+      "draft_cta": "Discuss your online store",
+      "intended_placement": "Square branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. The corresponding image-only supplemental version has a Google recommended aspect ratio and dimensions; actual acceptance is subject to platform review.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-005-SQ",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "Store redesign SQ",
+      "variant": "SQ",
+      "visual_type": "composed-advertising",
+      "concept": "005",
+      "concept_title": "Store redesign",
+      "description": "Give your online store a better shopping experience. Illustrated transition from an older storefront to a modern responsive store.",
+      "alt": "Give your online store a better shopping experience. Illustrated transition from an older storefront to a modern responsive store.",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-005-SQ-store-redesign.jpg",
+      "bytes": 236731,
+      "sha256": "ca29ef4d1f93695f95416416e404ca426eaa65a22c63e0d77aa578b1b4ec943a",
+      "source_sha256": "c7fa606aea718c2874cc1a16149072139e821557e6621e31d4dee8e583c5a64c",
+      "source_dimensions": [
+        1200,
+        1200
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-005-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-005-SQ.html",
+      "source_composition_sha256": "1621d0774d30060cbdc7b6fc8db91d3a986353fc76c17c8a964ad834a065f636",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-011-A-store-redesign-and-migration.webp",
+          "sha256": "eff4f5008dded5bdc6c019ec3390782f0e6524d1bb62576725690033e9769e1e",
+          "alt": "Illustrated transition from an older storefront to a modern responsive store"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Existing online store owners",
+      "draft_headline": "Give your online store a better shopping experience.",
+      "draft_cta": "Explore your store redesign options",
+      "intended_placement": "Square branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. The corresponding image-only supplemental version has a Google recommended aspect ratio and dimensions; actual acceptance is subject to platform review.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-006-SQ",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "Mobile commerce SQ",
+      "variant": "SQ",
+      "visual_type": "composed-advertising",
+      "concept": "006",
+      "concept_title": "Mobile commerce",
+      "description": "Make shopping effortless on every screen. Conceptual smartphone-first product discovery and mobile storefront.",
+      "alt": "Make shopping effortless on every screen. Conceptual smartphone-first product discovery and mobile storefront.",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-006-SQ-mobile-commerce.jpg",
+      "bytes": 193918,
+      "sha256": "933eb3d342b96a7069f3269b7898255d8a218158636308e75eb60de8ae7b6d46",
+      "source_sha256": "c4d106e49ca72fc6a02c9ab50c88b8a1a391e814cb6056458bf05d594f32bd88",
+      "source_dimensions": [
+        1200,
+        1200
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-006-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-006-SQ.html",
+      "source_composition_sha256": "833450806d283426ca2a21c7e1e8ab90d219393e1bf3611d8faba972f70bbe16",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-003-A-mobile-shopping-experience.webp",
+          "sha256": "3e556560ec31a5e94f8f9480cc9ac74a2bc439ce749cf7eb01cd251e422debea",
+          "alt": "Conceptual smartphone-first product discovery and mobile storefront"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Businesses improving mobile shopping",
+      "draft_headline": "Make shopping effortless on every screen.",
+      "draft_cta": "Discuss your online store",
+      "intended_placement": "Square branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. The corresponding image-only supplemental version has a Google recommended aspect ratio and dimensions; actual acceptance is subject to platform review.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-007-SQ",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "Conversion-focused commerce SQ",
+      "variant": "SQ",
+      "visual_type": "composed-advertising",
+      "concept": "007",
+      "concept_title": "Conversion-focused commerce",
+      "description": "Build a smoother path from browsing to buying. Illustrated shopping cart and checkout sequence.",
+      "alt": "Build a smoother path from browsing to buying. Illustrated shopping cart and checkout sequence.",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-007-SQ-conversion-focused-commerce.jpg",
+      "bytes": 226949,
+      "sha256": "2abf4918a16ffb3082ee7058fadb453406acf60095a7520b3b130ff5f062f491",
+      "source_sha256": "131d47762ddef69cc5a06f9770ce9edb2b883bee916b067ac315a8a3bd2f8ba9",
+      "source_dimensions": [
+        1200,
+        1200
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-007-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-007-SQ.html",
+      "source_composition_sha256": "efb82587c2806c92996abee5668e8e5797ec7510bcb528fc31778557a70714ea",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-004-A-shopping-cart-and-checkout.webp",
+          "sha256": "ce0442bc482c282ae98924d204dfa0a72b35f1751545710eceae917264dbc48c",
+          "alt": "Illustrated shopping cart and checkout sequence"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Businesses improving their purchase journey",
+      "draft_headline": "Build a smoother path from browsing to buying.",
+      "draft_cta": "Request a consultation",
+      "intended_placement": "Square branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. The corresponding image-only supplemental version has a Google recommended aspect ratio and dimensions; actual acceptance is subject to platform review.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-008-SQ",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-export",
+      "title": "Connected commerce operations SQ",
+      "variant": "SQ",
+      "visual_type": "composed-advertising",
+      "concept": "008",
+      "concept_title": "Connected commerce operations",
+      "description": "Connect your store. Simplify your operations. Conceptual commerce automation and connected operational modules.",
+      "alt": "Connect your store. Simplify your operations. Conceptual commerce automation and connected operational modules.",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/LM-MEDIA-ECOM-AD-008-SQ-connected-operations.jpg",
+      "bytes": 233628,
+      "sha256": "e8bce33b0912b0afe1d5af3b8cd4773b97862baa4d3cfcaf86d8fa5d53f37c31",
+      "source_sha256": "0cf674d8c6bdf982f2d76e0212744c70bc31de5872ccec28b07fbd925b3411e1",
+      "source_dimensions": [
+        1200,
+        1200
+      ],
+      "source_master": "LM-MEDIA-ECOM-AD-008-A",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-008-SQ.html",
+      "source_composition_sha256": "4ce047a9dc2aee92ec8516897f8cbf4b8539421fa9bde69b26702c226dc1e84d",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-008-A-commerce-automation.webp",
+          "sha256": "98caa83c33e16fa782d62355d314c3776434b7254eeced9c13e46819df5fd9e0",
+          "alt": "Conceptual commerce automation and connected operational modules"
+        }
+      ],
+      "processing": "Aspect-specific editable HTML composition rendered at native size, RGB JPEG quality 94, 4:4:4.",
+      "usage": [
+        "Draft advertising export"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Visual review of all eight compositions at intended aspect ratio, with approved brand typography and palette. Original source artwork preserved and layout recomposed; no stretch or cropping of subjects. Font, image loading and element overflow checked in Chromium. Draft copy and CTA require final campaign approval.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Businesses with fragmented store management",
+      "draft_headline": "Connect your store. Simplify your operations.",
+      "draft_cta": "Get a store development quote",
+      "intended_placement": "Square branded advertising draft; platform review required. Contains promotional copy and CTA artwork; exclude from Google image-only asset uploads. The corresponding image-only supplemental version has a Google recommended aspect ratio and dimensions; actual acceptance is subject to platform review.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-001-SQ-CLEAN",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-image-only",
+      "title": "E-commerce store development — Square image-only",
+      "variant": "SQ-CLEAN",
+      "visual_type": "image-only-advertising",
+      "concept": "001",
+      "description": "Responsive Loom & Line fictional fashion store on desktop and mobile",
+      "alt": "Responsive Loom & Line fictional fashion store on desktop and mobile",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/clean/LM-MEDIA-ECOM-AD-001-SQ-CLEAN-launch-online-store.jpg",
+      "bytes": 171853,
+      "sha256": "4983ae5d5b8a7c9d447528be32ce14231802316f4a6fdf57f3b43b260cf57744",
+      "source_master": "LM-MEDIA-ECOM-AD-001-A",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-001-A-loom-line.webp",
+          "sha256": "673d2964bd0ed8760319599f17b7e70e88a09b9a9791317efd6db9a41c8bfddf",
+          "alt": "Responsive Loom & Line fictional fashion store on desktop and mobile"
+        }
+      ],
+      "source_recipe": "assets/e-commerce/advertising/source/clean-sq.json",
+      "processing": "Source alpha bounds cropped, proportional resize and composite on cool white; RGB JPEG quality 94.",
+      "usage": [
+        "Supplemental image-only draft"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Image-only draft derivative of accepted source artwork, with no added promotional overlay, logo or button. Existing store interface content remains visible where present. Subject kept intact on cool white. Platform review required; composition may have substantial negative space.",
+      "production_ready": false,
+      "acceptance_score": 92,
+      "intended_placement": "Square image-only candidate; Google recommended dimensions, final review required.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30",
+      "draft_headline": "Take your business online.",
+      "draft_description": "Build a professional online store around your products, customers and business.",
+      "draft_cta": "Discuss your online store"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-002-SQ-CLEAN",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-image-only",
+      "title": "Shopify store development — Square image-only",
+      "variant": "SQ-CLEAN",
+      "visual_type": "image-only-advertising",
+      "concept": "002",
+      "description": "Conceptual storefront and modular commerce administration interface",
+      "alt": "Conceptual storefront and modular commerce administration interface",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/clean/LM-MEDIA-ECOM-AD-002-SQ-CLEAN-shopify-development.jpg",
+      "bytes": 239086,
+      "sha256": "2874bbe44d2cbd736c626f2cca60cdfca88a315302a7f73a0b5e6064897304ca",
+      "source_master": "LM-MEDIA-ECOM-AD-002-A",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-009-A-shopify-store-development.webp",
+          "sha256": "06fbb9b7cbde3be715d48d782bbc531c3f840214925be1c58d905f35c31b533c",
+          "alt": "Conceptual storefront and modular commerce administration interface"
+        }
+      ],
+      "source_recipe": "assets/e-commerce/advertising/source/clean-sq.json",
+      "processing": "Source alpha bounds cropped, proportional resize and composite on cool white; RGB JPEG quality 94.",
+      "usage": [
+        "Supplemental image-only draft"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Image-only draft derivative of accepted source artwork, with no added promotional overlay, logo or button. Existing store interface content remains visible where present. Subject kept intact on cool white. Platform review required; composition may have substantial negative space.",
+      "production_ready": false,
+      "acceptance_score": 92,
+      "intended_placement": "Square image-only candidate; Google recommended dimensions, final review required.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30",
+      "draft_headline": "Build a Shopify store designed for your business.",
+      "draft_description": "Store design, product merchandising and integrations tailored to your requirements.",
+      "draft_cta": "Request a consultation"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-003-SQ-CLEAN",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-image-only",
+      "title": "WooCommerce store development — Square image-only",
+      "variant": "SQ-CLEAN",
+      "visual_type": "image-only-advertising",
+      "concept": "003",
+      "description": "Modular commerce architecture with storefront, catalog and integration objects",
+      "alt": "Modular commerce architecture with storefront, catalog and integration objects",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/clean/LM-MEDIA-ECOM-AD-003-SQ-CLEAN-woocommerce-development.jpg",
+      "bytes": 197758,
+      "sha256": "fa0638b3989f462fcc6c3ba32fc89417635765780be46f0a7f56b557f1398e35",
+      "source_master": "LM-MEDIA-ECOM-AD-003-A",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-010-A-woocommerce-store-development.webp",
+          "sha256": "ebc4bcbddc491d13b2a15bb2a39b4e135c5b2b1282a062efdd3da57648780c97",
+          "alt": "Modular commerce architecture with storefront, catalog and integration objects"
+        }
+      ],
+      "source_recipe": "assets/e-commerce/advertising/source/clean-sq.json",
+      "processing": "Source alpha bounds cropped, proportional resize and composite on cool white; RGB JPEG quality 94.",
+      "usage": [
+        "Supplemental image-only draft"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Image-only draft derivative of accepted source artwork, with no added promotional overlay, logo or button. Existing store interface content remains visible where present. Subject kept intact on cool white. Platform review required; composition may have substantial negative space.",
+      "production_ready": false,
+      "acceptance_score": 92,
+      "intended_placement": "Square image-only candidate; Google recommended dimensions, final review required.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30",
+      "draft_headline": "Your online store. Built around your business.",
+      "draft_description": "Flexible store development for your catalog, checkout and business integrations.",
+      "draft_cta": "Get a store development quote"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-004-SQ-CLEAN",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-image-only",
+      "title": "Retail-to-online commerce — Square image-only",
+      "variant": "SQ-CLEAN",
+      "visual_type": "image-only-advertising",
+      "concept": "004",
+      "description": "Illustrative retailer photographing a product at a workbench",
+      "alt": "Illustrative retailer photographing a product at a workbench",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/clean/LM-MEDIA-ECOM-AD-004-SQ-CLEAN-retail-to-online.jpg",
+      "bytes": 185346,
+      "sha256": "8f9596dd8fe6cf4db4a486e628a8bae8dadf0fd6c4b2179bbc6c15a37004e17b",
+      "source_master": "LM-MEDIA-ECOM-AD-004-A",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-002-C-product-catalog-management.webp",
+          "sha256": "31f21c3022057125114328a130819b65508c47cca750251864615a0eb5e3ed72",
+          "alt": "Illustrative retailer photographing a product at a workbench"
+        }
+      ],
+      "source_recipe": "assets/e-commerce/advertising/source/clean-sq.json",
+      "processing": "Source alpha bounds cropped, proportional resize and composite on cool white; RGB JPEG quality 94.",
+      "usage": [
+        "Supplemental image-only draft"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Image-only draft derivative of accepted source artwork, with no added promotional overlay, logo or button. Existing store interface content remains visible where present. Subject kept intact on cool white. Platform review required; composition may have substantial negative space.",
+      "production_ready": false,
+      "acceptance_score": 92,
+      "intended_placement": "Square image-only candidate; Google recommended dimensions, final review required.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30",
+      "draft_headline": "Bring your products to more customers.",
+      "draft_description": "Create a digital storefront for your existing retail business, with shopping and order management in mind.",
+      "draft_cta": "Discuss your online store"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-005-SQ-CLEAN",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-image-only",
+      "title": "Store redesign — Square image-only",
+      "variant": "SQ-CLEAN",
+      "visual_type": "image-only-advertising",
+      "concept": "005",
+      "description": "Illustrated transition from an older storefront to a modern responsive store",
+      "alt": "Illustrated transition from an older storefront to a modern responsive store",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/clean/LM-MEDIA-ECOM-AD-005-SQ-CLEAN-store-redesign.jpg",
+      "bytes": 188276,
+      "sha256": "7b693704c1a09a6d6c88ec59fd89c7e06a4e19d16b498c9cf2e9737687187b67",
+      "source_master": "LM-MEDIA-ECOM-AD-005-A",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-011-A-store-redesign-and-migration.webp",
+          "sha256": "eff4f5008dded5bdc6c019ec3390782f0e6524d1bb62576725690033e9769e1e",
+          "alt": "Illustrated transition from an older storefront to a modern responsive store"
+        }
+      ],
+      "source_recipe": "assets/e-commerce/advertising/source/clean-sq.json",
+      "processing": "Source alpha bounds cropped, proportional resize and composite on cool white; RGB JPEG quality 94.",
+      "usage": [
+        "Supplemental image-only draft"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Image-only draft derivative of accepted source artwork, with no added promotional overlay, logo or button. Existing store interface content remains visible where present. Subject kept intact on cool white. Platform review required; composition may have substantial negative space.",
+      "production_ready": false,
+      "acceptance_score": 92,
+      "intended_placement": "Square image-only candidate; Google recommended dimensions, final review required.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30",
+      "draft_headline": "Give your online store a better shopping experience.",
+      "draft_description": "Refresh product discovery, navigation and the shopping journey around your customers.",
+      "draft_cta": "Explore your store redesign options"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-006-SQ-CLEAN",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-image-only",
+      "title": "Mobile commerce — Square image-only",
+      "variant": "SQ-CLEAN",
+      "visual_type": "image-only-advertising",
+      "concept": "006",
+      "description": "Conceptual smartphone-first product discovery and mobile storefront",
+      "alt": "Conceptual smartphone-first product discovery and mobile storefront",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/clean/LM-MEDIA-ECOM-AD-006-SQ-CLEAN-mobile-commerce.jpg",
+      "bytes": 170677,
+      "sha256": "05e4ec856fcd02cda60c40c0d34c8d709164c53ac403239f67593973b280f0d0",
+      "source_master": "LM-MEDIA-ECOM-AD-006-A",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-003-A-mobile-shopping-experience.webp",
+          "sha256": "3e556560ec31a5e94f8f9480cc9ac74a2bc439ce749cf7eb01cd251e422debea",
+          "alt": "Conceptual smartphone-first product discovery and mobile storefront"
+        }
+      ],
+      "source_recipe": "assets/e-commerce/advertising/source/clean-sq.json",
+      "processing": "Source alpha bounds cropped, proportional resize and composite on cool white; RGB JPEG quality 94.",
+      "usage": [
+        "Supplemental image-only draft"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Image-only draft derivative of accepted source artwork, with no added promotional overlay, logo or button. Existing store interface content remains visible where present. Subject kept intact on cool white. Platform review required; composition may have substantial negative space.",
+      "production_ready": false,
+      "acceptance_score": 92,
+      "intended_placement": "Square image-only candidate; Google recommended dimensions, final review required.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30",
+      "draft_headline": "Make shopping effortless on every screen.",
+      "draft_description": "Create a mobile-first experience with clear products, navigation and checkout.",
+      "draft_cta": "Discuss your online store"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-007-SQ-CLEAN",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-image-only",
+      "title": "Conversion-focused commerce — Square image-only",
+      "variant": "SQ-CLEAN",
+      "visual_type": "image-only-advertising",
+      "concept": "007",
+      "description": "Illustrated shopping cart and checkout sequence",
+      "alt": "Illustrated shopping cart and checkout sequence",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/clean/LM-MEDIA-ECOM-AD-007-SQ-CLEAN-conversion-focused-commerce.jpg",
+      "bytes": 170745,
+      "sha256": "7e1e9de4212c3377d781d8fda721c2c1e0e66cfe7d8304198f2fcfff5200c533",
+      "source_master": "LM-MEDIA-ECOM-AD-007-A",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-004-A-shopping-cart-and-checkout.webp",
+          "sha256": "ce0442bc482c282ae98924d204dfa0a72b35f1751545710eceae917264dbc48c",
+          "alt": "Illustrated shopping cart and checkout sequence"
+        }
+      ],
+      "source_recipe": "assets/e-commerce/advertising/source/clean-sq.json",
+      "processing": "Source alpha bounds cropped, proportional resize and composite on cool white; RGB JPEG quality 94.",
+      "usage": [
+        "Supplemental image-only draft"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Image-only draft derivative of accepted source artwork, with no added promotional overlay, logo or button. Existing store interface content remains visible where present. Subject kept intact on cool white. Platform review required; composition may have substantial negative space.",
+      "production_ready": false,
+      "acceptance_score": 92,
+      "intended_placement": "Square image-only candidate; Google recommended dimensions, final review required.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30",
+      "draft_headline": "Build a smoother path from browsing to buying.",
+      "draft_description": "Bring product discovery, cart and checkout together in one cohesive shopping journey.",
+      "draft_cta": "Request a consultation"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-008-SQ-CLEAN",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-image-only",
+      "title": "Connected commerce operations — Square image-only",
+      "variant": "SQ-CLEAN",
+      "visual_type": "image-only-advertising",
+      "concept": "008",
+      "description": "Conceptual commerce automation and connected operational modules",
+      "alt": "Conceptual commerce automation and connected operational modules",
+      "format": "jpg",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/exports/clean/LM-MEDIA-ECOM-AD-008-SQ-CLEAN-connected-operations.jpg",
+      "bytes": 159930,
+      "sha256": "bfaf86c54abf771570f13943ec16dad8c45cfea5e668ff51c01401bcaa53cd20",
+      "source_master": "LM-MEDIA-ECOM-AD-008-A",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-008-A-commerce-automation.webp",
+          "sha256": "98caa83c33e16fa782d62355d314c3776434b7254eeced9c13e46819df5fd9e0",
+          "alt": "Conceptual commerce automation and connected operational modules"
+        }
+      ],
+      "source_recipe": "assets/e-commerce/advertising/source/clean-sq.json",
+      "processing": "Source alpha bounds cropped, proportional resize and composite on cool white; RGB JPEG quality 94.",
+      "usage": [
+        "Supplemental image-only draft"
+      ],
+      "background_policy": "intentional opaque",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Image-only draft derivative of accepted source artwork, with no added promotional overlay, logo or button. Existing store interface content remains visible where present. Subject kept intact on cool white. Platform review required; composition may have substantial negative space.",
+      "production_ready": false,
+      "acceptance_score": 92,
+      "intended_placement": "Square image-only candidate; Google recommended dimensions, final review required.",
+      "placement_sources": {
+        "google": "https://support.google.com/google-ads/answer/9823397?hl=en",
+        "google_policy": "https://support.google.com/adspolicy/answer/10347108",
+        "meta": "https://business-auth.facebook.com/business/ads-guide/update/image/facebook-feed/outcome-leads"
+      },
+      "placement_checked": "2026-11-30",
+      "draft_headline": "Connect your store. Simplify your operations.",
+      "draft_description": "Connect your inventory, orders, fulfilment and store integrations around your workflows.",
+      "draft_cta": "Get a store development quote"
     }
   ],
   "collections": [
