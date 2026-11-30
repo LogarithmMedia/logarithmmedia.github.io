@@ -1,0 +1,9 @@
+body.indigo-thread{--paper:#f7f4ed;--ink:#233348;--muted:#4d5b68;--line:#a8b1bd;--panel:#fffdf8;--accent:#2b4664}
+.indigo-thread .brand{font-family:Georgia,serif;font-style:italic;font-size:31px;letter-spacing:-.04em}
+.indigo-thread .hero{grid-template-columns:1.15fr .85fr;background:transparent;min-height:420px;gap:24px}
+.indigo-thread .hero-photo{grid-column:1;grid-row:1}
+.indigo-thread .hero-copy{grid-column:2;grid-row:1;padding:clamp(22px,3vw,48px);border-block:1px solid var(--line)}
+.indigo-thread .hero-photo img{aspect-ratio:1.5;border-radius:160px 160px 0 0}
+.indigo-thread .product img{aspect-ratio:1.5}
+.indigo-thread .collection{padding-top:42px}
+@media(max-width:680px){.indigo-thread .brand{font-size:24px}.indigo-thread .hero{grid-template-columns:1fr;min-height:0;gap:12px}.indigo-thread .hero-copy{grid-column:1;grid-row:1;padding:28px 8px}.indigo-thread .hero-photo{grid-column:1;grid-row:2}.indigo-thread .hero-photo img{border-radius:80px 80px 0 0}}

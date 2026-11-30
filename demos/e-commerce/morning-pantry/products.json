@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Roasted coffee",
+    "category": "Coffee",
+    "price": 490,
+    "image": "coffee",
+    "alt": "Kraft coffee pouch beside espresso and roasted beans",
+    "description": "Sample roasted coffee. Illustrative ingredient field: roasted coffee beans. Grind and pack options are fictional. Final ingredient, allergen and nutrition labels require verification.",
+    "options": {
+      "Pack size": [
+        "250 g",
+        "500 g"
+      ],
+      "Grind": [
+        "Whole bean",
+        "Ground"
+      ]
+    }
+  },
+  {
+    "name": "Oat granola",
+    "category": "Breakfast",
+    "price": 340,
+    "image": "granola",
+    "alt": "Glass jar of granola beside an oat bowl",
+    "description": "Sample oat granola. Illustrative ingredient fields: oats, nuts and seeds. Allergen and nutrition information placeholders require verification.",
+    "options": {
+      "Pack size": [
+        "250 g",
+        "500 g"
+      ]
+    }
+  },
+  {
+    "name": "Ginger lemon sparkling drink",
+    "category": "Drinks",
+    "price": 120,
+    "image": "sparkling",
+    "alt": "Amber drink bottle beside a glass, lemon and ginger",
+    "description": "Sample nonalcoholic sparkling beverage. Illustrative ingredient fields: water, ginger and lemon. Final ingredient and nutrition labels require verification.",
+    "options": {
+      "Pack size": [
+        "250 ml",
+        "4 × 250 ml"
+      ]
+    }
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "file": "bowl.webp",
+    "source_sha256": "1a9946816f40fd4efc1055637432d55b1907704f5d72fb95bd8aa79bb12c5cf4",
+    "sha256": "fe74534a27226d4c257b3c9c7c3e22fec09846421418fffa754c721184ebb086",
+    "source": "Original AI-generated fictional product photography"
+  },
+  {
+    "file": "scarf.webp",
+    "source_sha256": "27771bc9387765164683a72b7ed491abc9259695ccb5f99d4791a54860f39d1a",
+    "sha256": "1f98451b3d0653e2e56fc9b16caad9e57737fac8c29fb9387f7e2de74221211e",
+    "source": "Original AI-generated fictional product photography"
+  },
+  {
+    "file": "basket.webp",
+    "source_sha256": "22a25eb74f148b916dc5d4c0ab69fd4b043c0614185cf4bb8bf7376c75da9c2a",
+    "sha256": "b0f2556799edda20461b36b05dfd87dfadaab2c272067ad1ab99bed1e139cdad",
+    "source": "Original AI-generated fictional product photography"
+  }
+]

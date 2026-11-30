@@ -1,0 +1,8 @@
+body.morning-pantry{--paper:#f7f0e2;--ink:#332d22;--muted:#5d5543;--line:#b8a98f;--panel:#fff9ef;--accent:#414c32}
+.morning-pantry .brand{font-size:21px;letter-spacing:.09em}
+.morning-pantry .hero{grid-template-columns:.83fr 1.17fr;border:1px solid var(--line);min-height:420px}
+.morning-pantry h1{font-family:var(--lm-font);font-weight:650;font-size:clamp(2.5rem,3.9vw,4rem);letter-spacing:-.055em}
+.morning-pantry .hero-photo img,.morning-pantry .product img{aspect-ratio:1.5}
+.morning-pantry .collection{padding-top:42px}
+.morning-pantry .product{border-top:2px solid var(--line);padding-top:10px}
+@media(max-width:680px){.morning-pantry .hero{grid-template-columns:1fr;min-height:0}.morning-pantry .brand{font-size:17px}}

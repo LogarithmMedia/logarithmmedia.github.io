@@ -1033,9 +1033,52 @@
       "phase": 3,
       "batch": "03.3",
       "category": "showcase",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 10
+        },
+        "total": 96,
+        "visual_checks": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Warm editorial grocery identity, ingredient placeholders and pack-size controls; hero-dominant viewport. Draft only."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 114914,
+      "sha256": "287e04c1f7589409ecfa6ea26de2293867f42ef6f58367b06b6590f056b73794",
+      "source_sha256": "1a7bdb4e0fc9fe4a2434229a92e2092f2805939451e16bd7d082b32981b88682",
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/morning-pantry/screenshots/1440-light.png",
+          "sha256": "1a7bdb4e0fc9fe4a2434229a92e2092f2805939451e16bd7d082b32981b88682",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/morning-pantry/screenshots/390-light.png",
+          "sha256": "11f939034a01e063a33b5f7e707445573d011f8eee046b55c4819b55846baf4c",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "alpha_zero_pct": 26.54,
+      "edge_alpha_max": 0,
+      "alt": "Desktop and mobile views of Morning Pantry, a fictional specialty grocery storefront with original coffee, granola and sparkling drink photography.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-005-A-morning-pantry.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "demo_url": "../demos/e-commerce/morning-pantry/",
+      "fictional_demo": true
     },
     {
       "id": "LM-MEDIA-ECOM-SHW-006-A",
@@ -1043,9 +1086,52 @@
       "phase": 3,
       "batch": "03.3",
       "category": "showcase",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 14,
+          "technical": 15,
+          "placement": 10
+        },
+        "total": 98,
+        "visual_checks": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Distinct indigo identity, editorial craft presentation and verified responsive layouts. Draft only."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 113214,
+      "sha256": "b13aabc4508fd55260723c0d5f66d94ccb3812a49a2b44df1904bd370359b095",
+      "source_sha256": "06343ddb06af2570f95a4a8ec0d3390538cf70e43e1f0dd36436c24233409cfd",
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/indigo-thread/screenshots/1440-light.png",
+          "sha256": "06343ddb06af2570f95a4a8ec0d3390538cf70e43e1f0dd36436c24233409cfd",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/indigo-thread/screenshots/390-light.png",
+          "sha256": "6c73a2a2415a3ec543fd88615f76ccae0a25b6d0ec5dabb827b53df82e38d305",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "alpha_zero_pct": 26.22,
+      "edge_alpha_max": 0,
+      "alt": "Desktop and mobile views of Indigo & Thread, a fictional craft storefront with original ceramics, textiles and basket photography.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-006-A-indigo-thread.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "demo_url": "../demos/e-commerce/indigo-thread/",
+      "fictional_demo": true
     },
     {
       "id": "LM-MEDIA-ECOM-SHW-007-A",
@@ -1519,6 +1605,13 @@
     },
     {
       "batch": "03.2",
+      "state": "accepted-draft",
+      "accepted": 2,
+      "planned_total": 64,
+      "visual_review": "Public byte parity 24/24, gallery 6/6 and store browser cases 12/12 passed at 7ecbfb74676702e88ec90cf305bad7f40b3b3b3d (Pages run 46413004372)."
+    },
+    {
+      "batch": "03.3",
       "state": "accepted-draft",
       "accepted": 2,
       "planned_total": 64,

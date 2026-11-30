@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Indigo stoneware bowl",
+    "category": "Ceramics",
+    "price": 890,
+    "image": "bowl",
+    "alt": "Indigo glazed stoneware bowl on natural linen",
+    "description": "Fictional glazed stoneware bowl with subtle tonal variation. Sample dimensions: 16 cm diameter. Care and food-contact specifications would need verification.",
+    "options": {
+      "Size": [
+        "16 cm",
+        "20 cm"
+      ],
+      "Glaze": [
+        "Indigo",
+        "Ivory"
+      ]
+    }
+  },
+  {
+    "name": "Indigo woven scarf",
+    "category": "Textiles",
+    "price": 1490,
+    "image": "scarf",
+    "alt": "Indigo and ivory patterned woven scarf with fringe",
+    "description": "Illustrative cotton scarf inspired by woven patterns. Sample dimensions: 45 × 180 cm. Material and care details are placeholders.",
+    "options": {
+      "Color": [
+        "Indigo",
+        "Ivory"
+      ],
+      "Length": [
+        "180 cm",
+        "200 cm"
+      ]
+    }
+  },
+  {
+    "name": "Lidded cane basket",
+    "category": "Basketry",
+    "price": 1290,
+    "image": "basket",
+    "alt": "Natural handwoven cane basket with curved lid on a cream pedestal",
+    "description": "Sample woven cane basket for small household objects. Illustrative dimensions: 22 cm diameter. Product origin and maker details require verification.",
+    "options": {
+      "Size": [
+        "22 cm",
+        "28 cm"
+      ],
+      "Finish": [
+        "Natural",
+        "Dark cane"
+      ]
+    }
+  }
+]

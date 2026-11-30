@@ -3,7 +3,7 @@
   "collection": "LM-MEDIA",
   "title": "Media Library",
   "release_status": "draft",
-  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review.",
+  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review.",
   "assets": [
     {
       "id": "LM-MEDIA-SVC-001-A",
@@ -10967,6 +10967,142 @@
       "production_ready": false,
       "acceptance_score": 98,
       "demo_url": "../demos/e-commerce/little-occasion/",
+      "fictional_demo": true
+    },
+    {
+      "id": "LM-MEDIA-ECOM-SHW-005-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "website-showcase",
+      "title": "Packaged food and beverages",
+      "variant": "A",
+      "visual_type": "screenshot-derived-website-showcase",
+      "concept": "005",
+      "concept_title": "Packaged food and beverages",
+      "description": "Desktop and mobile views of Morning Pantry, a fictional specialty grocery storefront with original coffee, granola and sparkling drink photography.",
+      "alt": "Desktop and mobile views of Morning Pantry, a fictional specialty grocery storefront with original coffee, granola and sparkling drink photography.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-005-A-morning-pantry.webp",
+      "bytes": 114914,
+      "sha256": "287e04c1f7589409ecfa6ea26de2293867f42ef6f58367b06b6590f056b73794",
+      "source_sha256": "1a7bdb4e0fc9fe4a2434229a92e2092f2805939451e16bd7d082b32981b88682",
+      "source_dimensions": [
+        1440,
+        900
+      ],
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/morning-pantry/screenshots/1440-light.png",
+          "sha256": "1a7bdb4e0fc9fe4a2434229a92e2092f2805939451e16bd7d082b32981b88682",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/morning-pantry/screenshots/390-light.png",
+          "sha256": "11f939034a01e063a33b5f7e707445573d011f8eee046b55c4819b55846baf4c",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "source_type": "Screenshot-derived actual HTML demonstration",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 26.54,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Warm editorial grocery identity, ingredient placeholders and pack-size controls; hero-dominant viewport. Draft only.",
+      "production_ready": false,
+      "acceptance_score": 96,
+      "demo_url": "../demos/e-commerce/morning-pantry/",
+      "fictional_demo": true
+    },
+    {
+      "id": "LM-MEDIA-ECOM-SHW-006-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "website-showcase",
+      "title": "Specialty retail and handcrafted products",
+      "variant": "A",
+      "visual_type": "screenshot-derived-website-showcase",
+      "concept": "006",
+      "concept_title": "Specialty retail and handcrafted products",
+      "description": "Desktop and mobile views of Indigo & Thread, a fictional craft storefront with original ceramics, textiles and basket photography.",
+      "alt": "Desktop and mobile views of Indigo & Thread, a fictional craft storefront with original ceramics, textiles and basket photography.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-006-A-indigo-thread.webp",
+      "bytes": 113214,
+      "sha256": "b13aabc4508fd55260723c0d5f66d94ccb3812a49a2b44df1904bd370359b095",
+      "source_sha256": "06343ddb06af2570f95a4a8ec0d3390538cf70e43e1f0dd36436c24233409cfd",
+      "source_dimensions": [
+        1440,
+        900
+      ],
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/indigo-thread/screenshots/1440-light.png",
+          "sha256": "06343ddb06af2570f95a4a8ec0d3390538cf70e43e1f0dd36436c24233409cfd",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/indigo-thread/screenshots/390-light.png",
+          "sha256": "6c73a2a2415a3ec543fd88615f76ccae0a25b6d0ec5dabb827b53df82e38d305",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "source_type": "Screenshot-derived actual HTML demonstration",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 26.22,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Distinct indigo identity, editorial craft presentation and verified responsive layouts. Draft only.",
+      "production_ready": false,
+      "acceptance_score": 98,
+      "demo_url": "../demos/e-commerce/indigo-thread/",
       "fictional_demo": true
     }
   ],
