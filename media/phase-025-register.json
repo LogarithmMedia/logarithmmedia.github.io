@@ -1139,9 +1139,52 @@
       "phase": 3,
       "batch": "03.4",
       "category": "showcase",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 10
+        },
+        "total": 96,
+        "visual_checks": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Clean technology identity and accessible search, product comparison and cart; hero-dominant viewport. Draft only."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 79808,
+      "sha256": "d8741fc21b94d82d9fcdc40518c0ad6248f47571c427505bfc3150b9f92ae8d3",
+      "source_sha256": "daec612ee685dd36b6117688014f824106a5e4c96eb39b0ae1ec4a6dc9a314ea",
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/circuit-desk/screenshots/1440-light.png",
+          "sha256": "daec612ee685dd36b6117688014f824106a5e4c96eb39b0ae1ec4a6dc9a314ea",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/circuit-desk/screenshots/390-light.png",
+          "sha256": "5a0d8271e6a3332a3a18908a9ccc1d83205c273122675701482c5c774e54a56a",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "alpha_zero_pct": 26.54,
+      "edge_alpha_max": 0,
+      "alt": "Desktop and mobile views of Circuit / Desk, a fictional electronics accessory storefront with original charging dock, headphone and keyboard photography.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-007-A-circuit-desk.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "demo_url": "../demos/e-commerce/circuit-desk/",
+      "fictional_demo": true
     },
     {
       "id": "LM-MEDIA-ECOM-SHW-008-A",
@@ -1149,9 +1192,52 @@
       "phase": 3,
       "batch": "03.4",
       "category": "showcase",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 10
+        },
+        "total": 96,
+        "visual_checks": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Distinct wholesale identity and verified category search, simulated bulk quote and account preview; hero-dominant viewport. Draft only."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 88912,
+      "sha256": "abe698dbab0cd96e3b97039882d7531f16515372de294102cf128a787828925d",
+      "source_sha256": "05f8d8dccbd76f7598c261b186d5e81f367e2d2a27082e9c7df39be694db80ef",
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/supply-collective/screenshots/1440-light.png",
+          "sha256": "05f8d8dccbd76f7598c261b186d5e81f367e2d2a27082e9c7df39be694db80ef",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/supply-collective/screenshots/390-light.png",
+          "sha256": "38b71603ca0dee6a129362f1f5b48342b38a561efd5b8f2d89ba792adb68a446",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "alpha_zero_pct": 26.22,
+      "edge_alpha_max": 0,
+      "alt": "Desktop and mobile views of Supply Collective, a fictional wholesale catalog with original shipping carton, canvas bag and protective paper photography.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-008-A-supply-collective.webp",
+      "intended_placement": "E-commerce service page",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "demo_url": "../demos/e-commerce/supply-collective/",
+      "fictional_demo": true
     },
     {
       "id": "LM-MEDIA-ECOM-AD-001-A",
@@ -1612,6 +1698,13 @@
     },
     {
       "batch": "03.3",
+      "state": "accepted-draft",
+      "accepted": 2,
+      "planned_total": 64,
+      "visual_review": "Public byte parity 24/24, gallery 6/6 and store browser cases 12/12 passed at d0bc5c4396fb623904c0fcdb97263d555e31fbdd (Pages run 46415610525)."
+    },
+    {
+      "batch": "03.4",
       "state": "accepted-draft",
       "accepted": 2,
       "planned_total": 64,

@@ -1,0 +1,20 @@
+[
+  {
+    "file": "dock.webp",
+    "source_sha256": "efd9166057241063c603c7c661f845675b55d24e3e1b8cf8f09cedd13094b8f7",
+    "sha256": "7f222b6f7f8383bba584093a65038d1af19e7043da12e1b28a26148179fd7b60",
+    "source": "Original AI-generated fictional product photography"
+  },
+  {
+    "file": "headphones.webp",
+    "source_sha256": "3c5a9ded6cbeac806d6b270eea33be201970666bccd8d8c35aa05d12a4fcb76c",
+    "sha256": "99921a80d92284960250fe9b8fd6227afd4ee997470df966fcc8622e969fa28c",
+    "source": "Original AI-generated fictional product photography"
+  },
+  {
+    "file": "keyboard.webp",
+    "source_sha256": "ce8f17f5689bbaff9fa6da805856e810674a9809bff53b6605f5c49b2042fc1e",
+    "sha256": "cec352bcff586ed96669686d2a2d57bfb634274126ccd635ad391a96c92820d0",
+    "source": "Original AI-generated fictional product photography"
+  }
+]

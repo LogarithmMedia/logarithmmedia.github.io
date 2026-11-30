@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Desktop charging dock",
+    "category": "Charging",
+    "price": 2490,
+    "image": "dock",
+    "alt": "Dark navy charging dock and coiled USB-C cable",
+    "description": "Illustrative USB-C charging dock. Sample connection: USB-C; finish: matte navy. Output and compatibility require verification.",
+    "options": {
+      "Finish": [
+        "Navy",
+        "Graphite"
+      ],
+      "Cable": [
+        "1 m",
+        "2 m"
+      ]
+    }
+  },
+  {
+    "name": "Studio headphones",
+    "category": "Audio",
+    "price": 4490,
+    "image": "headphones",
+    "alt": "Graphite over-ear headphones with navy cushions",
+    "description": "Sample over-ear headphones. Illustrative connectivity: wireless; ear pads: cushioned. Battery and compatibility specifications require verification.",
+    "options": {
+      "Finish": [
+        "Navy",
+        "Graphite"
+      ],
+      "Fit": [
+        "Standard",
+        "Wide"
+      ]
+    }
+  },
+  {
+    "name": "Compact keyboard",
+    "category": "Input",
+    "price": 3290,
+    "image": "keyboard",
+    "alt": "Compact charcoal keyboard with a cobalt key",
+    "description": "Sample compact wireless keyboard. Illustrative layout: compact; connection: wireless. Switch and device compatibility require verification.",
+    "options": {
+      "Switch": [
+        "Tactile",
+        "Linear"
+      ],
+      "Finish": [
+        "Graphite",
+        "Navy"
+      ]
+    }
+  }
+]

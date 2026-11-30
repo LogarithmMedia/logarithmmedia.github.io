@@ -1,0 +1,11 @@
+body.supply-collective{--paper:#f3f0e9;--ink:#233c37;--muted:#4c5c56;--line:#a6b0a6;--panel:#fffdf8;--accent:#25483b}
+.supply-collective .brand{letter-spacing:.06em;font-size:20px}
+.supply-collective .hero{grid-template-columns:1.05fr .95fr;min-height:390px;border:1px solid var(--line)}
+.supply-collective h1,.supply-collective h2{font-family:var(--lm-font);font-weight:650;letter-spacing:-.045em}
+.supply-collective .hero-photo img,.supply-collective .product img{aspect-ratio:1.5}
+.supply-collective .product{border-top:3px solid var(--line);padding-top:10px}
+.supply-collective .collection{padding-top:34px}
+.trade{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:32px 0;border-top:1px solid var(--line)}
+.trade-panel{background:var(--panel);border:1px solid var(--line);padding:24px}
+@media(max-width:680px){.supply-collective .hero,.trade{grid-template-columns:1fr;min-height:0}.supply-collective .brand{font-size:16px}}
+.catalog-tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px}.catalog-tools input{max-width:100%;min-width:0}.catalog-tools label{font-weight:650}

@@ -1,0 +1,20 @@
+[
+  {
+    "file": "cartons.webp",
+    "source_sha256": "bc69687425eaf9e2c3230b226f7ae79a57fa34d3d214d91a7861224214faa688",
+    "sha256": "aa7a6aa7e3448faca05e2ea47e34578cd5ee1a73d5dd4d09c74d8a31c2952fde",
+    "source": "Original AI-generated fictional product photography"
+  },
+  {
+    "file": "totes.webp",
+    "source_sha256": "2074a62392852a7454368add65bc631e0b0214d79eb37a3d50448d629533ee8a",
+    "sha256": "e75b0d6d06e5e81ad27442dd7da02d50a9798b3ec4fe4d196ff3d13068bd6020",
+    "source": "Original AI-generated fictional product photography"
+  },
+  {
+    "file": "wrap.webp",
+    "source_sha256": "0a74a4404710ec4121f898334627747b61b3fb6a528f5de052345641bfdc2dcb",
+    "sha256": "9387da2a96d5b18d9c1d6fb04a83fd080e47e73579b72982977b2501a92cef4b",
+    "source": "Original AI-generated fictional product photography"
+  }
+]

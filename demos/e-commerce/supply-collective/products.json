@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Kraft shipping cartons",
+    "category": "Cartons",
+    "price": 650,
+    "image": "cartons",
+    "alt": "Nested kraft corrugated shipping cartons",
+    "description": "Sample corrugated cartons. Illustrative size: 30 × 20 × 15 cm; kraft finish; price per sample pack of 10. Load specifications require verification.",
+    "options": {
+      "Pack": [
+        "10 cartons",
+        "25 cartons"
+      ],
+      "Size": [
+        "30 × 20 × 15 cm",
+        "40 × 30 × 20 cm"
+      ]
+    }
+  },
+  {
+    "name": "Canvas carry bags",
+    "category": "Carry bags",
+    "price": 1250,
+    "image": "totes",
+    "alt": "Stacked dark navy cotton canvas tote bags",
+    "description": "Sample reusable canvas carry bags. Illustrative size: 38 × 42 cm; price per sample bundle of 10. Material and load ratings require verification.",
+    "options": {
+      "Pack": [
+        "10 bags",
+        "25 bags"
+      ],
+      "Finish": [
+        "Navy",
+        "Natural"
+      ]
+    }
+  },
+  {
+    "name": "Honeycomb paper wrap",
+    "category": "Protection",
+    "price": 890,
+    "image": "wrap",
+    "alt": "Kraft honeycomb protective paper rolls",
+    "description": "Sample protective kraft paper roll. Illustrative width: 30 cm; price per sample roll. Protection and material performance require verification.",
+    "options": {
+      "Pack": [
+        "1 roll",
+        "5 rolls"
+      ],
+      "Width": [
+        "30 cm",
+        "50 cm"
+      ]
+    }
+  }
+]

@@ -3,7 +3,7 @@
   "collection": "LM-MEDIA",
   "title": "Media Library",
   "release_status": "draft",
-  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review.",
+  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review.",
   "assets": [
     {
       "id": "LM-MEDIA-SVC-001-A",
@@ -11103,6 +11103,142 @@
       "production_ready": false,
       "acceptance_score": 98,
       "demo_url": "../demos/e-commerce/indigo-thread/",
+      "fictional_demo": true
+    },
+    {
+      "id": "LM-MEDIA-ECOM-SHW-007-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "website-showcase",
+      "title": "Electronics and accessories",
+      "variant": "A",
+      "visual_type": "screenshot-derived-website-showcase",
+      "concept": "007",
+      "concept_title": "Electronics and accessories",
+      "description": "Desktop and mobile views of Circuit / Desk, a fictional electronics accessory storefront with original charging dock, headphone and keyboard photography.",
+      "alt": "Desktop and mobile views of Circuit / Desk, a fictional electronics accessory storefront with original charging dock, headphone and keyboard photography.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-007-A-circuit-desk.webp",
+      "bytes": 79808,
+      "sha256": "d8741fc21b94d82d9fcdc40518c0ad6248f47571c427505bfc3150b9f92ae8d3",
+      "source_sha256": "daec612ee685dd36b6117688014f824106a5e4c96eb39b0ae1ec4a6dc9a314ea",
+      "source_dimensions": [
+        1440,
+        900
+      ],
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/circuit-desk/screenshots/1440-light.png",
+          "sha256": "daec612ee685dd36b6117688014f824106a5e4c96eb39b0ae1ec4a6dc9a314ea",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/circuit-desk/screenshots/390-light.png",
+          "sha256": "5a0d8271e6a3332a3a18908a9ccc1d83205c273122675701482c5c774e54a56a",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "source_type": "Screenshot-derived actual HTML demonstration",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 26.54,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Clean technology identity and accessible search, product comparison and cart; hero-dominant viewport. Draft only.",
+      "production_ready": false,
+      "acceptance_score": 96,
+      "demo_url": "../demos/e-commerce/circuit-desk/",
+      "fictional_demo": true
+    },
+    {
+      "id": "LM-MEDIA-ECOM-SHW-008-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "website-showcase",
+      "title": "B2B and wholesale commerce",
+      "variant": "A",
+      "visual_type": "screenshot-derived-website-showcase",
+      "concept": "008",
+      "concept_title": "B2B and wholesale commerce",
+      "description": "Desktop and mobile views of Supply Collective, a fictional wholesale catalog with original shipping carton, canvas bag and protective paper photography.",
+      "alt": "Desktop and mobile views of Supply Collective, a fictional wholesale catalog with original shipping carton, canvas bag and protective paper photography.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-008-A-supply-collective.webp",
+      "bytes": 88912,
+      "sha256": "abe698dbab0cd96e3b97039882d7531f16515372de294102cf128a787828925d",
+      "source_sha256": "05f8d8dccbd76f7598c261b186d5e81f367e2d2a27082e9c7df39be694db80ef",
+      "source_dimensions": [
+        1440,
+        900
+      ],
+      "source_screenshots": [
+        {
+          "path": "demos/e-commerce/supply-collective/screenshots/1440-light.png",
+          "sha256": "05f8d8dccbd76f7598c261b186d5e81f367e2d2a27082e9c7df39be694db80ef",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/e-commerce/supply-collective/screenshots/390-light.png",
+          "sha256": "38b71603ca0dee6a129362f1f5b48342b38a561efd5b8f2d89ba792adb68a446",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "source_type": "Screenshot-derived actual HTML demonstration",
+      "processing": "Actual Chromium desktop and mobile screenshots proportionally resized within navy frames with transparent padding and soft shadows; optimized WebP quality 91.",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 26.22,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Fictional functional HTML storefront. Actual screenshots and product imagery reviewed; final WebP individually checked on cool white and deep navy. Distinct wholesale identity and verified category search, simulated bulk quote and account preview; hero-dominant viewport. Draft only.",
+      "production_ready": false,
+      "acceptance_score": 96,
+      "demo_url": "../demos/e-commerce/supply-collective/",
       "fictional_demo": true
     }
   ],
