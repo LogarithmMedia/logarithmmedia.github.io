@@ -1422,9 +1422,42 @@
       "phase": 4,
       "batch": "04.2",
       "category": "advertising-master",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 96,
+        "visual_checks": "Opaque branded composition, optimized image visually inspected with legible typography and draft CTA. Existing accepted imagery reused in an original editable advertising layout; fictional or conceptual visuals. No platform affiliation, performance promise or approved offer implied."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 85612,
+      "sha256": "e8f9bd05ec635314a0e94925cbb22497799e640e2c15a7164274463f43b29619",
+      "source_sha256": "c0cd7eb251f83bb5eda594a786a469b71018c3aeeb0cba29a331bb6a3ccb7497",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-005-A.html",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-011-A-store-redesign-and-migration.webp",
+          "sha256": "eff4f5008dded5bdc6c019ec3390782f0e6524d1bb62576725690033e9769e1e",
+          "alt": "Illustrated transition from an older storefront to a modern responsive store"
+        }
+      ],
+      "alpha_zero_pct": 0,
+      "alt": "Store redesign advertisement: Give your online store a better shopping experience. Illustrated transition from an older storefront to a modern responsive store.",
+      "path": "assets/e-commerce/advertising/LM-MEDIA-ECOM-AD-005-A-store-redesign.webp",
+      "intended_placement": "Draft advertising master",
+      "processing": "Chromium-rendered editable HTML at 1536 × 1024 using verified Plus Jakarta Sans and brand wordmark, converted to RGB WebP quality 92.",
+      "draft_headline": "Give your online store a better shopping experience.",
+      "draft_cta": "Explore your store redesign options",
+      "target_audience": "Existing online store owners"
     },
     {
       "id": "LM-MEDIA-ECOM-AD-006-A",
@@ -1432,9 +1465,42 @@
       "phase": 4,
       "batch": "04.2",
       "category": "advertising-master",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 96,
+        "visual_checks": "Opaque branded composition, optimized image visually inspected with legible typography and draft CTA. Existing accepted imagery reused in an original editable advertising layout; fictional or conceptual visuals. No platform affiliation, performance promise or approved offer implied."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 61456,
+      "sha256": "c1a6257d73f7251687eb8f9ff4b6dd95088a73be996d17a68c5f914fb8e4b937",
+      "source_sha256": "fe80ae51620862edbabb6abb60221f3ef84033c447d1b60d74d062b15b110694",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-006-A.html",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-003-A-mobile-shopping-experience.webp",
+          "sha256": "3e556560ec31a5e94f8f9480cc9ac74a2bc439ce749cf7eb01cd251e422debea",
+          "alt": "Conceptual smartphone-first product discovery and mobile storefront"
+        }
+      ],
+      "alpha_zero_pct": 0,
+      "alt": "Mobile commerce advertisement: Make shopping effortless on every screen. Conceptual smartphone-first product discovery and mobile storefront.",
+      "path": "assets/e-commerce/advertising/LM-MEDIA-ECOM-AD-006-A-mobile-commerce.webp",
+      "intended_placement": "Draft advertising master",
+      "processing": "Chromium-rendered editable HTML at 1536 × 1024 using verified Plus Jakarta Sans and brand wordmark, converted to RGB WebP quality 92.",
+      "draft_headline": "Make shopping effortless on every screen.",
+      "draft_cta": "Discuss your online store",
+      "target_audience": "Businesses improving mobile shopping"
     },
     {
       "id": "LM-MEDIA-ECOM-AD-007-A",
@@ -1442,9 +1508,42 @@
       "phase": 4,
       "batch": "04.2",
       "category": "advertising-master",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 95,
+        "visual_checks": "Opaque branded composition, optimized image visually inspected with legible typography and draft CTA. Existing accepted imagery reused in an original editable advertising layout; fictional or conceptual visuals. No platform affiliation, performance promise or approved offer implied."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 73906,
+      "sha256": "c97f08025d1246fbf9155d45d570ff02491567fcff237ebfc428202d19a52651",
+      "source_sha256": "438a7df78bf82d1760b2b5b564eaec7e0b685b8ebf55bf7b7d31726205555ff5",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-007-A.html",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-004-A-shopping-cart-and-checkout.webp",
+          "sha256": "ce0442bc482c282ae98924d204dfa0a72b35f1751545710eceae917264dbc48c",
+          "alt": "Illustrated shopping cart and checkout sequence"
+        }
+      ],
+      "alpha_zero_pct": 0,
+      "alt": "Conversion-focused commerce advertisement: Build a smoother path from browsing to buying. Illustrated shopping cart and checkout sequence.",
+      "path": "assets/e-commerce/advertising/LM-MEDIA-ECOM-AD-007-A-conversion-focused-commerce.webp",
+      "intended_placement": "Draft advertising master",
+      "processing": "Chromium-rendered editable HTML at 1536 × 1024 using verified Plus Jakarta Sans and brand wordmark, converted to RGB WebP quality 92.",
+      "draft_headline": "Build a smoother path from browsing to buying.",
+      "draft_cta": "Request a consultation",
+      "target_audience": "Businesses improving their purchase journey"
     },
     {
       "id": "LM-MEDIA-ECOM-AD-008-A",
@@ -1452,9 +1551,42 @@
       "phase": 4,
       "batch": "04.2",
       "category": "advertising-master",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 96,
+        "visual_checks": "Opaque branded composition, optimized image visually inspected with legible typography and draft CTA. Existing accepted imagery reused in an original editable advertising layout; fictional or conceptual visuals. No platform affiliation, performance promise or approved offer implied."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 85228,
+      "sha256": "ebc9998ec98ab9c5568421abcf9de7bb2c6526bc51dabd35f31b2f0110194534",
+      "source_sha256": "57a962dbb52af64597c4f9bdb63656e958e2ac3610426a76b2b34b880bf92254",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-008-A.html",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-008-A-commerce-automation.webp",
+          "sha256": "98caa83c33e16fa782d62355d314c3776434b7254eeced9c13e46819df5fd9e0",
+          "alt": "Conceptual commerce automation and connected operational modules"
+        }
+      ],
+      "alpha_zero_pct": 0,
+      "alt": "Connected commerce operations advertisement: Connect your store. Simplify your operations. Conceptual commerce automation and connected operational modules.",
+      "path": "assets/e-commerce/advertising/LM-MEDIA-ECOM-AD-008-A-connected-operations.webp",
+      "intended_placement": "Draft advertising master",
+      "processing": "Chromium-rendered editable HTML at 1536 × 1024 using verified Plus Jakarta Sans and brand wordmark, converted to RGB WebP quality 92.",
+      "draft_headline": "Connect your store. Simplify your operations.",
+      "draft_cta": "Get a store development quote",
+      "target_audience": "Businesses with fragmented store management"
     },
     {
       "id": "LM-MEDIA-ECOM-AD-001-SQ",
@@ -1849,6 +1981,13 @@
     },
     {
       "batch": "04.1",
+      "state": "accepted-draft",
+      "accepted": 4,
+      "planned_total": 64,
+      "visual_review": "Public byte parity 14/14, gallery 6/6 and editable layouts 4/4 passed at 6d4760114981a83d173e1505298e2774f8aa04db (Pages run 46425587731)."
+    },
+    {
+      "batch": "04.2",
       "state": "accepted-draft",
       "accepted": 4,
       "planned_total": 64,

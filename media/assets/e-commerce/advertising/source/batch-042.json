@@ -1,0 +1,98 @@
+[
+  {
+    "n": 5,
+    "slug": "store-redesign",
+    "layout": "redesign",
+    "label": "E-commerce / Store redesign",
+    "headline": "Give your online store a better shopping experience.",
+    "copy": "Refresh product discovery, navigation and the shopping journey around your customers.",
+    "cta": "Explore your store redesign options",
+    "footer": "Store redesign",
+    "audience": "Existing online store owners",
+    "images": [
+      [
+        "011-A",
+        "Illustrated transition from an older storefront to a modern responsive store"
+      ]
+    ],
+    "id": "LM-MEDIA-ECOM-AD-005-A",
+    "sources": [
+      {
+        "path": "../../LM-MEDIA-ECOM-011-A-store-redesign-and-migration.webp",
+        "alt": "Illustrated transition from an older storefront to a modern responsive store"
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "slug": "mobile-commerce",
+    "layout": "mobile dark",
+    "label": "E-commerce / Mobile commerce",
+    "headline": "Make shopping effortless on every screen.",
+    "copy": "Create a mobile-first experience with clear products, navigation and checkout.",
+    "cta": "Discuss your online store",
+    "footer": "Mobile commerce",
+    "audience": "Businesses improving mobile shopping",
+    "images": [
+      [
+        "003-A",
+        "Conceptual smartphone-first product discovery and mobile storefront"
+      ]
+    ],
+    "id": "LM-MEDIA-ECOM-AD-006-A",
+    "sources": [
+      {
+        "path": "../../LM-MEDIA-ECOM-003-A-mobile-shopping-experience.webp",
+        "alt": "Conceptual smartphone-first product discovery and mobile storefront"
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "slug": "conversion-focused-commerce",
+    "layout": "conversion",
+    "label": "E-commerce / Conversion-focused commerce",
+    "headline": "Build a smoother path from browsing to buying.",
+    "copy": "Bring product discovery, cart and checkout together in one cohesive shopping journey.",
+    "cta": "Request a consultation",
+    "footer": "Conversion-focused commerce",
+    "audience": "Businesses improving their purchase journey",
+    "images": [
+      [
+        "004-A",
+        "Illustrated shopping cart and checkout sequence"
+      ]
+    ],
+    "id": "LM-MEDIA-ECOM-AD-007-A",
+    "sources": [
+      {
+        "path": "../../LM-MEDIA-ECOM-004-A-shopping-cart-and-checkout.webp",
+        "alt": "Illustrated shopping cart and checkout sequence"
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "slug": "connected-operations",
+    "layout": "operations dark",
+    "label": "E-commerce / Connected commerce operations",
+    "headline": "Connect your store. Simplify your operations.",
+    "copy": "Connect your inventory, orders, fulfilment and store integrations around your workflows.",
+    "cta": "Get a store development quote",
+    "footer": "Connected commerce operations",
+    "audience": "Businesses with fragmented store management",
+    "images": [
+      [
+        "008-A",
+        "Conceptual commerce automation and connected operational modules"
+      ]
+    ],
+    "id": "LM-MEDIA-ECOM-AD-008-A",
+    "sources": [
+      {
+        "path": "../../LM-MEDIA-ECOM-008-A-commerce-automation.webp",
+        "alt": "Conceptual commerce automation and connected operational modules"
+      }
+    ]
+  }
+]
