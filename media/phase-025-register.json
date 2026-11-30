@@ -1245,9 +1245,42 @@
       "phase": 4,
       "batch": "04.1",
       "category": "advertising-master",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 96,
+        "visual_checks": "Opaque branded composition, optimized image visually inspected with legible typography and draft CTA. Existing accepted imagery reused in an original editable advertising layout; fictional or conceptual visuals. No platform affiliation, performance promise or approved offer implied."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 81320,
+      "sha256": "0f83a0ff2e81b80d3557ec3cb554b2c09db765217a6176ba180e4a72b8e04b3d",
+      "source_sha256": "e0aa942f0164ce59dba4ea2e29e944f9b72df384bb480e6c0228974c2ecb7439",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-001-A.html",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-001-A-loom-line.webp",
+          "sha256": "673d2964bd0ed8760319599f17b7e70e88a09b9a9791317efd6db9a41c8bfddf",
+          "alt": "Responsive Loom & Line fictional fashion store on desktop and mobile"
+        }
+      ],
+      "alpha_zero_pct": 0,
+      "alt": "New store advertisement: Take your business online. Responsive Loom & Line fictional fashion store on desktop and mobile.",
+      "path": "assets/e-commerce/advertising/LM-MEDIA-ECOM-AD-001-A-launch-online-store.webp",
+      "intended_placement": "Draft advertising master",
+      "processing": "Chromium-rendered editable HTML at 1536 × 1024 using verified Plus Jakarta Sans and brand wordmark, converted to RGB WebP quality 92.",
+      "draft_headline": "Take your business online.",
+      "draft_cta": "Discuss your online store",
+      "target_audience": "Entrepreneurs and new retail brands"
     },
     {
       "id": "LM-MEDIA-ECOM-AD-002-A",
@@ -1255,9 +1288,42 @@
       "phase": 4,
       "batch": "04.1",
       "category": "advertising-master",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 96,
+        "visual_checks": "Opaque branded composition, optimized image visually inspected with legible typography and draft CTA. Existing accepted imagery reused in an original editable advertising layout; fictional or conceptual visuals. No platform affiliation, performance promise or approved offer implied."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 84986,
+      "sha256": "b025ac6b23edf6027e61285b8ab6f6475ce6c068222d21ec7f9f6989eeee27aa",
+      "source_sha256": "55342ab414112d6d8ed55512dacc27c5c0373d80d74f47fe3c46f428229d4f5c",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-002-A.html",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-009-A-shopify-store-development.webp",
+          "sha256": "06fbb9b7cbde3be715d48d782bbc531c3f840214925be1c58d905f35c31b533c",
+          "alt": "Conceptual storefront and modular commerce administration interface"
+        }
+      ],
+      "alpha_zero_pct": 0,
+      "alt": "Shopify development advertisement: Build a Shopify store designed for your business. Conceptual storefront and modular commerce administration interface.",
+      "path": "assets/e-commerce/advertising/LM-MEDIA-ECOM-AD-002-A-shopify-development.webp",
+      "intended_placement": "Draft advertising master",
+      "processing": "Chromium-rendered editable HTML at 1536 × 1024 using verified Plus Jakarta Sans and brand wordmark, converted to RGB WebP quality 92.",
+      "draft_headline": "Build a Shopify store designed for your business.",
+      "draft_cta": "Request a consultation",
+      "target_audience": "Businesses considering Shopify"
     },
     {
       "id": "LM-MEDIA-ECOM-AD-003-A",
@@ -1265,9 +1331,42 @@
       "phase": 4,
       "batch": "04.1",
       "category": "advertising-master",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 18,
+          "originality": 12,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 94,
+        "visual_checks": "Opaque branded composition, optimized image visually inspected with legible typography and draft CTA. Existing accepted imagery reused in an original editable advertising layout; fictional or conceptual visuals. No platform affiliation, performance promise or approved offer implied."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 77866,
+      "sha256": "686c0c26286a0f7cd45bb667c77b93b9ea0404031da1d01be5c01127f1eeec86",
+      "source_sha256": "0a6a5b8be2ad077d7d36052bdf540f16e96360ab245e9f9c7a9ad08e84ee83e5",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-003-A.html",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-010-A-woocommerce-store-development.webp",
+          "sha256": "ebc4bcbddc491d13b2a15bb2a39b4e135c5b2b1282a062efdd3da57648780c97",
+          "alt": "Modular commerce architecture with storefront, catalog and integration objects"
+        }
+      ],
+      "alpha_zero_pct": 0,
+      "alt": "WooCommerce development advertisement: Your online store. Built around your business. Modular commerce architecture with storefront, catalog and integration objects.",
+      "path": "assets/e-commerce/advertising/LM-MEDIA-ECOM-AD-003-A-woocommerce-development.webp",
+      "intended_placement": "Draft advertising master",
+      "processing": "Chromium-rendered editable HTML at 1536 × 1024 using verified Plus Jakarta Sans and brand wordmark, converted to RGB WebP quality 92.",
+      "draft_headline": "Your online store. Built around your business.",
+      "draft_cta": "Get a store development quote",
+      "target_audience": "Businesses requiring flexible commerce solutions"
     },
     {
       "id": "LM-MEDIA-ECOM-AD-004-A",
@@ -1275,9 +1374,47 @@
       "phase": 4,
       "batch": "04.1",
       "category": "advertising-master",
-      "state": "pending",
+      "state": "accepted-draft",
       "release_status": "draft",
-      "production_ready": false
+      "production_ready": false,
+      "acceptance": {
+        "scores": {
+          "palette": 20,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 14,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 97,
+        "visual_checks": "Opaque branded composition, optimized image visually inspected with legible typography and draft CTA. Existing accepted imagery reused in an original editable advertising layout; fictional or conceptual visuals. No platform affiliation, performance promise or approved offer implied."
+      },
+      "width": 1536,
+      "height": 1024,
+      "bytes": 84938,
+      "sha256": "d239407563ffc87285a870f4a9a904e7066e39c3c16c56f5e3a5d81aa2a51bbf",
+      "source_sha256": "2ed65f2078e6796a1dd0252abf42cdde7ca8b4a0df2980f189df12d4526a5c9e",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-004-A.html",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-002-C-product-catalog-management.webp",
+          "sha256": "31f21c3022057125114328a130819b65508c47cca750251864615a0eb5e3ed72",
+          "alt": "Illustrative retailer photographing a product at a workbench"
+        },
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-007-A-circuit-desk.webp",
+          "sha256": "d8741fc21b94d82d9fcdc40518c0ad6248f47571c427505bfc3150b9f92ae8d3",
+          "alt": "Fictional Circuit / Desk online store on desktop and mobile"
+        }
+      ],
+      "alpha_zero_pct": 0,
+      "alt": "Retail to online advertisement: Bring your products to more customers. Illustrative retailer photographing a product at a workbench and Fictional Circuit / Desk online store on desktop and mobile.",
+      "path": "assets/e-commerce/advertising/LM-MEDIA-ECOM-AD-004-A-retail-to-online.webp",
+      "intended_placement": "Draft advertising master",
+      "processing": "Chromium-rendered editable HTML at 1536 × 1024 using verified Plus Jakarta Sans and brand wordmark, converted to RGB WebP quality 92.",
+      "draft_headline": "Bring your products to more customers.",
+      "draft_cta": "Discuss your online store",
+      "target_audience": "Established offline retailers"
     },
     {
       "id": "LM-MEDIA-ECOM-AD-005-A",
@@ -1708,7 +1845,14 @@
       "state": "accepted-draft",
       "accepted": 2,
       "planned_total": 64,
-      "visual_review": "Both actual storefronts passed 12 local browser cases across Chromium, Firefox and WebKit; all six product images and both screenshot-derived masters reviewed on light and dark surfaces. Public deployment pending verification."
+      "visual_review": "Public byte parity 26/26, gallery 6/6 and store browser cases 12/12 passed at ba97983da523e27d42896da299c971fd5fcc9b20 (Pages run 46419760736)."
+    },
+    {
+      "batch": "04.1",
+      "state": "accepted-draft",
+      "accepted": 4,
+      "planned_total": 64,
+      "visual_review": "Four rendered, optimized opaque branded compositions visually inspected. Existing accepted artwork reused, source layouts and artwork references retained. Verified font and image loading, dimensions and overflow checks. Public deployment pending verification."
     }
   ],
   "supplemental_assets": []

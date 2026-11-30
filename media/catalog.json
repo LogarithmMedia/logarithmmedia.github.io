@@ -3,7 +3,7 @@
   "collection": "LM-MEDIA",
   "title": "Media Library",
   "release_status": "draft",
-  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review.",
+  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Four E-commerce advertising master compositions accepted for draft review.",
   "assets": [
     {
       "id": "LM-MEDIA-SVC-001-A",
@@ -11240,6 +11240,223 @@
       "acceptance_score": 96,
       "demo_url": "../demos/e-commerce/supply-collective/",
       "fictional_demo": true
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-001-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-master",
+      "title": "Take your business online.",
+      "variant": "A",
+      "visual_type": "composed-advertising",
+      "concept": "001",
+      "concept_title": "Launch your online store",
+      "description": "New store advertisement: Take your business online. Responsive Loom & Line fictional fashion store on desktop and mobile.",
+      "alt": "New store advertisement: Take your business online. Responsive Loom & Line fictional fashion store on desktop and mobile.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/LM-MEDIA-ECOM-AD-001-A-launch-online-store.webp",
+      "bytes": 81320,
+      "sha256": "0f83a0ff2e81b80d3557ec3cb554b2c09db765217a6176ba180e4a72b8e04b3d",
+      "source_sha256": "e0aa942f0164ce59dba4ea2e29e944f9b72df384bb480e6c0228974c2ecb7439",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "Existing accepted artwork and original editable HTML composition",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-001-A.html",
+      "source_composition_sha256": "634e86798f4c9769c33741173981fb47ab35d043a4e5d9528e4d52513cb4f054",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-001-A-loom-line.webp",
+          "sha256": "673d2964bd0ed8760319599f17b7e70e88a09b9a9791317efd6db9a41c8bfddf",
+          "alt": "Responsive Loom & Line fictional fashion store on desktop and mobile"
+        }
+      ],
+      "processing": "Chromium-rendered editable HTML at 1536 × 1024 using verified Plus Jakarta Sans and brand wordmark, converted to RGB WebP quality 92.",
+      "usage": [
+        "Draft advertising concept"
+      ],
+      "background_policy": "intentional opaque advertising master",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Opaque branded composition, optimized image visually inspected with legible typography and draft CTA. Existing accepted imagery reused in an original editable advertising layout; fictional or conceptual visuals. No platform affiliation, performance promise or approved offer implied.",
+      "production_ready": false,
+      "acceptance_score": 96,
+      "target_audience": "Entrepreneurs and new retail brands",
+      "draft_headline": "Take your business online.",
+      "draft_cta": "Discuss your online store",
+      "service_source": "https://logarithmmedia.com/service/e-commerce/"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-002-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-master",
+      "title": "Build a Shopify store designed for your business.",
+      "variant": "A",
+      "visual_type": "composed-advertising",
+      "concept": "002",
+      "concept_title": "Shopify development",
+      "description": "Shopify development advertisement: Build a Shopify store designed for your business. Conceptual storefront and modular commerce administration interface.",
+      "alt": "Shopify development advertisement: Build a Shopify store designed for your business. Conceptual storefront and modular commerce administration interface.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/LM-MEDIA-ECOM-AD-002-A-shopify-development.webp",
+      "bytes": 84986,
+      "sha256": "b025ac6b23edf6027e61285b8ab6f6475ce6c068222d21ec7f9f6989eeee27aa",
+      "source_sha256": "55342ab414112d6d8ed55512dacc27c5c0373d80d74f47fe3c46f428229d4f5c",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "Existing accepted artwork and original editable HTML composition",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-002-A.html",
+      "source_composition_sha256": "9f013b32bffdd1a8c1abe8a3fde1ed0a92a9f99986b79ba916ea163e6b186797",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-009-A-shopify-store-development.webp",
+          "sha256": "06fbb9b7cbde3be715d48d782bbc531c3f840214925be1c58d905f35c31b533c",
+          "alt": "Conceptual storefront and modular commerce administration interface"
+        }
+      ],
+      "processing": "Chromium-rendered editable HTML at 1536 × 1024 using verified Plus Jakarta Sans and brand wordmark, converted to RGB WebP quality 92.",
+      "usage": [
+        "Draft advertising concept"
+      ],
+      "background_policy": "intentional opaque advertising master",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Opaque branded composition, optimized image visually inspected with legible typography and draft CTA. Existing accepted imagery reused in an original editable advertising layout; fictional or conceptual visuals. No platform affiliation, performance promise or approved offer implied.",
+      "production_ready": false,
+      "acceptance_score": 96,
+      "target_audience": "Businesses considering Shopify",
+      "draft_headline": "Build a Shopify store designed for your business.",
+      "draft_cta": "Request a consultation",
+      "service_source": "https://logarithmmedia.com/service/e-commerce/"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-003-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-master",
+      "title": "Your online store. Built around your business.",
+      "variant": "A",
+      "visual_type": "composed-advertising",
+      "concept": "003",
+      "concept_title": "WooCommerce development",
+      "description": "WooCommerce development advertisement: Your online store. Built around your business. Modular commerce architecture with storefront, catalog and integration objects.",
+      "alt": "WooCommerce development advertisement: Your online store. Built around your business. Modular commerce architecture with storefront, catalog and integration objects.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/LM-MEDIA-ECOM-AD-003-A-woocommerce-development.webp",
+      "bytes": 77866,
+      "sha256": "686c0c26286a0f7cd45bb667c77b93b9ea0404031da1d01be5c01127f1eeec86",
+      "source_sha256": "0a6a5b8be2ad077d7d36052bdf540f16e96360ab245e9f9c7a9ad08e84ee83e5",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "Existing accepted artwork and original editable HTML composition",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-003-A.html",
+      "source_composition_sha256": "bd1f82771421e5e3722a641aebc7230e040541da82b7cc0528efd902269dcde0",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-010-A-woocommerce-store-development.webp",
+          "sha256": "ebc4bcbddc491d13b2a15bb2a39b4e135c5b2b1282a062efdd3da57648780c97",
+          "alt": "Modular commerce architecture with storefront, catalog and integration objects"
+        }
+      ],
+      "processing": "Chromium-rendered editable HTML at 1536 × 1024 using verified Plus Jakarta Sans and brand wordmark, converted to RGB WebP quality 92.",
+      "usage": [
+        "Draft advertising concept"
+      ],
+      "background_policy": "intentional opaque advertising master",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Opaque branded composition, optimized image visually inspected with legible typography and draft CTA. Existing accepted imagery reused in an original editable advertising layout; fictional or conceptual visuals. No platform affiliation, performance promise or approved offer implied.",
+      "production_ready": false,
+      "acceptance_score": 94,
+      "target_audience": "Businesses requiring flexible commerce solutions",
+      "draft_headline": "Your online store. Built around your business.",
+      "draft_cta": "Get a store development quote",
+      "service_source": "https://logarithmmedia.com/service/e-commerce/"
+    },
+    {
+      "id": "LM-MEDIA-ECOM-AD-004-A",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "advertising-master",
+      "title": "Bring your products to more customers.",
+      "variant": "A",
+      "visual_type": "composed-advertising",
+      "concept": "004",
+      "concept_title": "Retail to online commerce",
+      "description": "Retail to online advertisement: Bring your products to more customers. Illustrative retailer photographing a product at a workbench and Fictional Circuit / Desk online store on desktop and mobile.",
+      "alt": "Retail to online advertisement: Bring your products to more customers. Illustrative retailer photographing a product at a workbench and Fictional Circuit / Desk online store on desktop and mobile.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": false,
+      "status": "draft",
+      "availability": "available",
+      "path": "assets/e-commerce/advertising/LM-MEDIA-ECOM-AD-004-A-retail-to-online.webp",
+      "bytes": 84938,
+      "sha256": "d239407563ffc87285a870f4a9a904e7066e39c3c16c56f5e3a5d81aa2a51bbf",
+      "source_sha256": "2ed65f2078e6796a1dd0252abf42cdde7ca8b4a0df2980f189df12d4526a5c9e",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "Existing accepted artwork and original editable HTML composition",
+      "source_composition": "assets/e-commerce/advertising/source/LM-MEDIA-ECOM-AD-004-A.html",
+      "source_composition_sha256": "833235ac8cc3e851d0712827725057f8d281ed59a527b5555c667287aea78634",
+      "source_artworks": [
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-002-C-product-catalog-management.webp",
+          "sha256": "31f21c3022057125114328a130819b65508c47cca750251864615a0eb5e3ed72",
+          "alt": "Illustrative retailer photographing a product at a workbench"
+        },
+        {
+          "path": "assets/e-commerce/LM-MEDIA-ECOM-SHW-007-A-circuit-desk.webp",
+          "sha256": "d8741fc21b94d82d9fcdc40518c0ad6248f47571c427505bfc3150b9f92ae8d3",
+          "alt": "Fictional Circuit / Desk online store on desktop and mobile"
+        }
+      ],
+      "processing": "Chromium-rendered editable HTML at 1536 × 1024 using verified Plus Jakarta Sans and brand wordmark, converted to RGB WebP quality 92.",
+      "usage": [
+        "Draft advertising concept"
+      ],
+      "background_policy": "intentional opaque advertising master",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 0
+      },
+      "review_notes": "Opaque branded composition, optimized image visually inspected with legible typography and draft CTA. Existing accepted imagery reused in an original editable advertising layout; fictional or conceptual visuals. No platform affiliation, performance promise or approved offer implied.",
+      "production_ready": false,
+      "acceptance_score": 97,
+      "target_audience": "Established offline retailers",
+      "draft_headline": "Bring your products to more customers.",
+      "draft_cta": "Discuss your online store",
+      "service_source": "https://logarithmmedia.com/service/e-commerce/"
     }
   ],
   "collections": [
