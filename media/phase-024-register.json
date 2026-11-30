@@ -801,11 +801,51 @@
       "category": "website-showcase",
       "title": "Education",
       "intended_placement": "Portfolio / industry demos",
-      "state": "planned",
+      "state": "accepted-draft",
       "release_status": "draft",
       "production_ready": false,
-      "acceptance": null,
-      "fictional_demo": true
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 95,
+        "visual_checks": "Fictional functional HTML demonstration; screenshot-derived artwork visually checked on cool white and deep navy. Draft only. Original generated photograph; course registration is a local demonstration. The device composition uses light-mode screenshots, verified against both gallery surfaces. Local Chromium, Firefox and WebKit desktop/mobile accessibility and interaction tests passed."
+      },
+      "fictional_demo": true,
+      "width": 1536,
+      "height": 1024,
+      "bytes": 101776,
+      "sha256": "785f1ad8c0aee1871021dcc3432614be74afbe253a27d3f976bad56383845a02",
+      "alpha_zero_pct": 26.57,
+      "source_sha256": "05692f57a12019098849e12b63b1a77da0c71daf48fc67b8eae479388b6c39f3",
+      "edge_alpha_max": 0,
+      "alt": "Desktop and mobile views of a fictional skills academy featuring Indian learners and course category navigation.",
+      "processing": "Actual Chromium desktop and mobile viewport screenshots, proportionally resized inside navy device frames with transparent canvas and soft shadows; optimized WebP quality 91.",
+      "path": "assets/web-development/LM-MEDIA-WEB-SHW-005-A-meridian.webp",
+      "source_screenshots": [
+        {
+          "path": "demos/web-development/meridian/screenshots/1440-light.png",
+          "sha256": "05692f57a12019098849e12b63b1a77da0c71daf48fc67b8eae479388b6c39f3",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/web-development/meridian/screenshots/390-light.png",
+          "sha256": "d663adab79f4275ea5abdf8ded799f4f1ee8cd9ca3de13a46825f41a45fff0a5",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "demo_url": "../demos/web-development/meridian/"
     },
     {
       "id": "LM-MEDIA-WEB-SHW-006-A",
@@ -814,11 +854,51 @@
       "category": "website-showcase",
       "title": "Local service",
       "intended_placement": "Portfolio / industry demos",
-      "state": "planned",
+      "state": "accepted-draft",
       "release_status": "draft",
       "production_ready": false,
-      "acceptance": null,
-      "fictional_demo": true
+      "acceptance": {
+        "scores": {
+          "palette": 19,
+          "relevance": 20,
+          "craftsmanship": 19,
+          "originality": 13,
+          "technical": 15,
+          "placement": 9
+        },
+        "total": 95,
+        "visual_checks": "Fictional functional HTML demonstration; screenshot-derived artwork visually checked on cool white and deep navy. Draft only. Original generated photograph; service enquiry is a local demonstration. Desktop uses the photo on the left; mobile prioritizes the headline. Local Chromium, Firefox and WebKit desktop/mobile accessibility and interaction tests passed."
+      },
+      "fictional_demo": true,
+      "width": 1536,
+      "height": 1024,
+      "bytes": 103568,
+      "sha256": "0e90e4bf81e4a89e01212bb342d9a2c4a578120d97bbeeccb4222a2531cfc318",
+      "alpha_zero_pct": 26.25,
+      "source_sha256": "692af8e3bc53b5c3ebb87dc4957b23093c425216f876113cb28cb4efb252b2d6",
+      "edge_alpha_max": 0,
+      "alt": "Desktop and mobile views of a fictional Delhi NCR home maintenance website featuring a technician and service navigation.",
+      "processing": "Actual Chromium desktop and mobile viewport screenshots, proportionally resized inside navy device frames with transparent canvas and soft shadows; optimized WebP quality 91.",
+      "path": "assets/web-development/LM-MEDIA-WEB-SHW-006-A-relay.webp",
+      "source_screenshots": [
+        {
+          "path": "demos/web-development/relay/screenshots/1440-light.png",
+          "sha256": "692af8e3bc53b5c3ebb87dc4957b23093c425216f876113cb28cb4efb252b2d6",
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        {
+          "path": "demos/web-development/relay/screenshots/390-light.png",
+          "sha256": "f085f15dff24fc238e94ad319785dd33c63ffa5110aebc1f48aaf73dffd5fb05",
+          "dimensions": [
+            390,
+            844
+          ]
+        }
+      ],
+      "demo_url": "../demos/web-development/relay/"
     },
     {
       "id": "LM-MEDIA-WEB-AD-001-A",
@@ -1220,6 +1300,12 @@
     {
       "date": "2026-11-30",
       "phase": "03.2",
+      "state": "accepted-draft",
+      "evidence": "Two functional fictional HTML demos, 12 local browser/viewport tests passed across themes, accessibility, interactions and network checks; both masters visually verified on both surfaces, dimensions, alpha and SHA-256 checked. Public Pages run 46363930547 succeeded at 3f18a7fd6bcf9e45fc5b15d56bb391ce86722cc3; 6 gallery and 12 demo browser checks passed, 20 public files byte-identical."
+    },
+    {
+      "date": "2026-11-30",
+      "phase": "03.3",
       "state": "accepted-draft",
       "evidence": "Two functional fictional HTML demos, 12 local browser/viewport tests passed across themes, accessibility, interactions and network checks; both masters visually verified on both surfaces, dimensions, alpha and SHA-256 checked. Public verification pending."
     }
