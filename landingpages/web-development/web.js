@@ -58,6 +58,7 @@
   });
   update();
   const select = document.getElementById('web-direction');
+  const defaultDirection = select.options[0].value;
   const art = document.querySelector('.web-main-art');
   const title = document.getElementById('visual-title');
   const directions = JSON.parse(document.getElementById('web-directions').textContent);
@@ -79,7 +80,7 @@
   select.addEventListener('change', () => {
     choose(select.value);
     const updated = new URL(location.href);
-    if (select.value === 'architecture') updated.searchParams.delete('hero');
+    if (select.value === defaultDirection) updated.searchParams.delete('hero');
     else updated.searchParams.set('hero', select.value);
     history.replaceState(null, '', updated);
   });
