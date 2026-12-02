@@ -1,0 +1,30 @@
+/* E-commerce-only interaction and contact-form refinements. */
+.commerce-page .commerce-section-cta { display:flex; justify-content:center; margin-top:clamp(1.5rem,4vw,3rem); }
+.commerce-page .commerce-motion { justify-self:start; color:var(--btn-link); background:var(--lab-card); border:1px solid var(--lab-line); border-radius:999px; padding:.4rem .9rem; min-height:44px; font:inherit; font-size:.8rem; cursor:pointer; }
+.commerce-page .hs-scroll-stage { background:var(--lab-page); }
+.commerce-page .hs-scroll-card { grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); }
+.commerce-page .hs-scroll-copy ul { margin:1rem 0 1.25rem; padding-left:1.2rem; color:var(--lab-body); }
+.commerce-page .hs-scroll-copy .lm-btn { margin-top:.6rem; }
+.commerce-page .hs-scroll-nav { margin-bottom:12px; }
+.commerce-page .hs-scroll-card img { display:block; }
+.commerce-page .commerce-form-grid { display:grid; gap:.45rem; margin:1.25rem 0 1.5rem; }
+.commerce-page .commerce-form-grid label { display:block; min-height:0; border:0; padding:0; font-size:.85rem; font-weight:700; margin-top:.45rem; cursor:default; }
+.commerce-page .commerce-form-grid label span { color:#a9c2ff; }
+.commerce-page .commerce-form-grid :is(input,select,textarea) { box-sizing:border-box; width:100%; min-height:44px; height:auto; padding:.7rem .85rem; border:1px solid #8997ac; border-radius:.65rem; background:var(--lm-ink-3); color:#fff; font:inherit; }
+.commerce-page .commerce-form-grid textarea { resize:vertical; }
+.commerce-page .commerce-form-grid input::placeholder { color:#c9d2e0; }
+.commerce-page .commerce-form small a { color:#a9c2ff; }
+.commerce-page .commerce-form-status { margin-top:.75rem; font-size:.875rem; }
+.commerce-page .commerce-form-status:empty { display:none; }
+@media (max-width:680px) { .commerce-page .hs-scroll-card { grid-template-columns:minmax(0,1fr); } }
+@media (prefers-reduced-motion:no-preference) and (forced-colors:none) {
+  .commerce-page[data-motion=on] .store-media img { transition:transform .35s ease; }
+  .commerce-page[data-motion=on] .store-card:hover .store-media img { transform:scale(1.035); }
+  .commerce-page[data-motion=on] .commerce-strip strong { animation:commerce-pulse 1.8s ease-out 1; }
+  .commerce-page[data-motion=on] .commerce-strip strong:nth-of-type(2) { animation-delay:.15s; }
+  .commerce-page[data-motion=on] .commerce-strip strong:nth-of-type(3) { animation-delay:.3s; }
+  .commerce-page[data-motion=on] .commerce-strip strong:nth-of-type(4) { animation-delay:.45s; }
+  @keyframes commerce-pulse { 0% { color:#a9c2ff; transform:translateY(4px); } 100% { color:white; transform:none; } }
+}
+.commerce-page[data-motion=off] .floating-panel { animation:none; }
+@media (forced-colors:active) { .commerce-page .commerce-form-grid :is(input,select,textarea) { border:1px solid CanvasText; color:CanvasText; background:Canvas; } }
