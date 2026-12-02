@@ -7,6 +7,7 @@
     const previous = rail.querySelector('[data-rail-prev]');
     const next = rail.querySelector('[data-rail-next]');
     const stage = rail.closest('.framework-layout') || rail;
+    const scrollDriven = Boolean(rail.closest('#process'));
     const track = document.createElement('div');
     track.className = 'rail-scroll-track';
     stage.before(track);
@@ -20,7 +21,10 @@
     function render(index) {
       selected = index;
       tabs.forEach((tab, i) => tab.setAttribute('aria-pressed', String(i === index)));
-      cards.forEach((card, i) => card.toggleAttribute('data-rail-active', i === index));
+      cards.forEach((card, i) => {
+        card.toggleAttribute('data-rail-active', i === index);
+        card.inert = i !== index;
+      });
       const tab = tabs[index], tabBar = tab.parentElement;
       if (tabBar.scrollWidth > tabBar.clientWidth) {
         const left = tab.offsetLeft - tabs[0].offsetLeft;
@@ -67,10 +71,10 @@
     function measure() {
       stageTop = (document.querySelector('.site-header')?.offsetHeight || 0) + 16;
       const height = stage.getBoundingClientRect().height;
-      const enabled = !motion.matches && document.body.dataset.motion !== 'off' && height + stageTop + 16 <= innerHeight;
+      const enabled = scrollDriven && !motion.matches && document.body.dataset.motion !== 'off' && innerWidth >= 761 && innerHeight >= 650 && height + stageTop + 16 <= innerHeight;
       track.classList.toggle('is-scroll', enabled);
       if (enabled) {
-        distance = (cards.length - 1) * Math.max(180, Math.min(340, innerHeight * .34));
+        distance = (cards.length - 1) * Math.max(220, innerHeight * .42);
         track.style.setProperty('--rail-top', stageTop + 'px');
         track.style.setProperty('--rail-height', height + 'px');
         track.style.setProperty('--rail-distance', distance + 'px');
