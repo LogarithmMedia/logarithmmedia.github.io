@@ -1,24 +1,82 @@
 (() => {
   const journey = document.querySelector('[data-journey]');
   if (journey) {
+    const track = journey.closest('[data-journey-track]');
     const buttons = [...journey.querySelectorAll('[data-journey-button]')];
     const panels = [...journey.querySelectorAll('[data-journey-panel]')];
+    const preference = matchMedia('(prefers-reduced-motion: no-preference) and (forced-colors: none)');
+    let active = -1;
+    let scrolling = false;
+    let stageTop = 0;
+    let distance = 0;
+    let animation;
+    let frame = 0;
     function select(index, animate = false) {
+      if (index === active) return;
+      active = index;
+      animation?.cancel();
       buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
-      panels.forEach((panel, i) => { panel.hidden = i !== index; });
-      if (animate && document.body.dataset.motion === 'on' &&
-          !matchMedia('(prefers-reduced-motion: reduce)').matches &&
-          !matchMedia('(forced-colors: active)').matches) {
-        panels[index].animate([{opacity:.35,transform:'translateY(8px)'},{opacity:1,transform:'none'}], {duration:240});
+      panels.forEach((panel, i) => {
+        panel.hidden = i !== index;
+        panel.inert = i !== index;
+        if (i === index) panel.removeAttribute('aria-hidden');
+        else panel.setAttribute('aria-hidden', 'true');
+      });
+      if (animate && document.body.dataset.motion === 'on' && preference.matches && panels[index].animate) {
+        animation = panels[index].animate([{opacity:.35,transform:'translateY(8px)'},{opacity:1,transform:'none'}], {duration:240});
       }
+    }
+    function update() {
+      if (!scrolling) return;
+      const progress = Math.max(0, Math.min(1, (stageTop - track.getBoundingClientRect().top) / distance));
+      track.style.setProperty('--journey-progress', progress);
+      select(Math.round(progress * (panels.length - 1)), true);
+    }
+    function measure() {
+      scrolling = false;
+      if (!preference.matches || document.body.dataset.motion !== 'on' || innerHeight < 520) {
+        track.classList.remove('is-scroll');
+        animation?.cancel();
+        return;
+      }
+      track.classList.add('is-scroll');
+      const height = journey.offsetHeight;
+      if (height > innerHeight - 32) {
+        track.classList.remove('is-scroll');
+        return;
+      }
+      stageTop = Math.max(16, Math.round((innerHeight - height) / 2));
+      distance = Math.round(Math.max(220, innerHeight * .42) * (panels.length - 1));
+      track.style.setProperty('--journey-height', height + 'px');
+      track.style.setProperty('--journey-top', stageTop + 'px');
+      track.style.setProperty('--journey-distance', distance + 'px');
+      scrolling = true;
+      update();
     }
     buttons.forEach((button, index) => {
       panels[index].id = 'journey-panel-' + (index + 1);
       button.setAttribute('aria-controls', panels[index].id);
-      button.addEventListener('click', () => select(index, true));
+      button.addEventListener('click', () => {
+        if (scrolling) {
+          const start = track.getBoundingClientRect().top + scrollY - stageTop;
+          window.scrollTo({top:start + distance * index / (panels.length - 1), behavior:'instant'});
+          update();
+        } else select(index, true);
+      });
     });
     select(0);
     journey.dataset.enhanced = '';
+    if (track) {
+      addEventListener('scroll', () => {
+        if (!scrolling || frame) return;
+        frame = requestAnimationFrame(() => { frame = 0; update(); });
+      }, {passive:true});
+      addEventListener('resize', measure);
+      preference.addEventListener('change', measure);
+      new MutationObserver(measure).observe(document.body, {attributes:true, attributeFilter:['data-motion']});
+      document.fonts?.ready.then(measure);
+      measure();
+    }
   }
   const byId = id => document.getElementById(id);
   const visitors = byId('hl-visits'), rate = byId('hl-rate'), aov = byId('hl-aov');
