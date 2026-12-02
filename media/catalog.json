@@ -3,7 +3,7 @@
   "collection": "LM-MEDIA",
   "title": "Media Library",
   "release_status": "draft",
-  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. E-commerce square advertising exports accepted for draft review. E-commerce landscape advertising exports accepted for draft review. E-commerce feed portrait advertising exports accepted for draft review. Ten supplemental human-led E-commerce hero creatives added for draft review.",
+  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. E-commerce square advertising exports accepted for draft review. E-commerce landscape advertising exports accepted for draft review. E-commerce feed portrait advertising exports accepted for draft review. Thirty supplemental human-led E-commerce creatives added for draft review.",
   "assets": [
     {
       "id": "LM-MEDIA-SVC-001-A",
@@ -14402,6 +14402,946 @@
         ]
       },
       "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-011-A",
+      "title": "Custom storefront UX",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 252762,
+      "sha256": "5e41225404b150252223ceba248d65b84df9480f558853d3d728b77fad112244",
+      "source_sha256": "1661650a103df9b9e5668bc79cacd5f60dd16ccdb4242f6ef735aabf4fc320fd",
+      "alt": "A woman designing an online storefront with product and interface mockups.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-011-A-custom-storefront-ux.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-011",
+      "concept_title": "Custom storefront UX",
+      "description": "A woman designing an online storefront with product and interface mockups.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 40.79,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-012-A",
+      "title": "Platform migration",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 318066,
+      "sha256": "d8314eac6354c4e5d721785e7c8ee0b7a2a7b81849730d9f2da5e84cc433f5ce",
+      "source_sha256": "4760f0f44de14a50965357673b0a2c7713c4d93cd21750efd28006f84b268624",
+      "alt": "A developer demonstrating a store migration between digital storefronts.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-012-A-platform-migration.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-012",
+      "concept_title": "Platform migration",
+      "description": "A developer demonstrating a store migration between digital storefronts.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 37.13,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-013-A",
+      "title": "WooCommerce configuration",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 239266,
+      "sha256": "7b41c5ad1d0b18184d408696606b15779f366092d90c1b407b8ed5481adcd518",
+      "source_sha256": "09bc086a6d7143600c7aacb7d928ec5857d67c9c76d0ae047aa6d8d951ff13fd",
+      "alt": "A merchant configuring a product catalogue on a laptop.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-013-A-woocommerce-configuration.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-013",
+      "concept_title": "WooCommerce configuration",
+      "description": "A merchant configuring a product catalogue on a laptop.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 41.57,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-014-A",
+      "title": "Omnichannel planning",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 263772,
+      "sha256": "9a16aa14cb2c763c973faef39aecc3e82fb69345f69f576374209795dd382bde",
+      "source_sha256": "795aab2b52e7d65c571845fe69b7d90f68a5f5a38532f94ce07f09c7401c9456",
+      "alt": "Two colleagues planning a connected online and physical retail experience.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-014-A-omnichannel-planning.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-014",
+      "concept_title": "Omnichannel planning",
+      "description": "Two colleagues planning a connected online and physical retail experience.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 39.87,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-015-A",
+      "title": "Sneaker comparison",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 260604,
+      "sha256": "20c32a015bf6ad69be95e11363e93bbea0ab45f0aa0895884b4d6464b972e890",
+      "source_sha256": "4baa2f9546121f1b250815ff227597c1c962fb10c707c1409be0091a466807e4",
+      "alt": "A shopper comparing sneakers using a digital product comparison panel.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-015-A-sneaker-comparison.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-015",
+      "concept_title": "Sneaker comparison",
+      "description": "A shopper comparing sneakers using a digital product comparison panel.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 35.96,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-016-A",
+      "title": "Furniture catalogue",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 334150,
+      "sha256": "45706ac9033c6e43606d6d8503636a226f3fefb260ea0740b285d9c338212d96",
+      "source_sha256": "1ae1ce8d68a2d882f1bfef4f4ceb12156f282e59fd7229cf0fdc2f804899ab0c",
+      "alt": "A shopper browsing furniture options and material swatches on a tablet.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-016-A-furniture-catalogue.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-016",
+      "concept_title": "Furniture catalogue",
+      "description": "A shopper browsing furniture options and material swatches on a tablet.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 36.65,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-017-A",
+      "title": "Handbag search and filters",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 288096,
+      "sha256": "b8d0151a0477a8ff35fcbc1a511e405aa94eeb78b58cae31aa5cc2051b90e2fd",
+      "source_sha256": "42ed74de7fc7e20880888ae9c35e5c3e0135f09caf605e160c2188db0bbd93ad",
+      "alt": "A shopper using a phone to filter handbags in an online store.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-017-A-handbag-search-filter.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-017",
+      "concept_title": "Handbag search and filters",
+      "description": "A shopper using a phone to filter handbags in an online store.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 46.97,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-018-A",
+      "title": "Augmented watch preview",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 258806,
+      "sha256": "85d1da6f758f28d9386cf7cd8bb55027dfcac586ee2f2c6b4dccc0e5f2984c24",
+      "source_sha256": "4eb99bd8acd79c819b2ccadba1bbd8eded21266bee2dc071f36ba09c014b1e6f",
+      "alt": "A customer comparing a physical watch with an interactive digital preview.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-018-A-watch-augmented-preview.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-018",
+      "concept_title": "Augmented watch preview",
+      "description": "A customer comparing a physical watch with an interactive digital preview.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 56.14,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-019-A",
+      "title": "Secure UPI checkout",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 204426,
+      "sha256": "359aec31ed903aaee9e2e7d04bb727ce8f23dcb2f07461105299d0d35dd99883",
+      "source_sha256": "017556092e8e4e9fcb709b30e8fe3792d5aecd686a2da3341435c2c45f457691",
+      "alt": "A shopper using a mobile payment interface with security indicators.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-019-A-secure-upi-checkout.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-019",
+      "concept_title": "Secure UPI checkout",
+      "description": "A shopper using a mobile payment interface with security indicators.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 61.23,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-020-A",
+      "title": "Abandoned cart recovery",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 187998,
+      "sha256": "d915bfe7a1512365432f68d20c48671d67ab5c600f2299a3f30dc656af9c00c5",
+      "source_sha256": "c3b307077c7642b75d294cb602ff9974b029376a005b633217a8749597c25707",
+      "alt": "A merchant monitoring cart recovery and customer messaging.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-020-A-abandoned-cart-recovery.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-020",
+      "concept_title": "Abandoned cart recovery",
+      "description": "A merchant monitoring cart recovery and customer messaging.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 55.69,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-021-A",
+      "title": "Conversion A/B testing",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 191288,
+      "sha256": "90924abdf142750f3c905ac854b678f583360647d033ec9b079e5306822d105b",
+      "source_sha256": "55ff51277089c00314103b9408897804b6eff1bd6dc21fa4ae14fd09922c0908",
+      "alt": "A UX specialist comparing two checkout layouts on tablets.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-021-A-conversion-ab-testing.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-021",
+      "concept_title": "Conversion A/B testing",
+      "description": "A UX specialist comparing two checkout layouts on tablets.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 46.45,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-022-A",
+      "title": "Warehouse inventory",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 200424,
+      "sha256": "9ea0cbe6387e1e4768b0074071b2fcb9d90aad50fd8253012d90f3916fb8b9c8",
+      "source_sha256": "28596c9ec22047e75e0013a2c5dbe1094bd969ff0b0a600a68ee0fa7c7250649",
+      "alt": "A warehouse manager scanning parcels beside an inventory interface.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-022-A-warehouse-inventory.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-022",
+      "concept_title": "Warehouse inventory",
+      "description": "A warehouse manager scanning parcels beside an inventory interface.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 50.3,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-023-A",
+      "title": "Parcel packing and delivery",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 224590,
+      "sha256": "d624f3fe4bccf8a67ad2002e754c941bc79634d2424140048beddaa478584108",
+      "source_sha256": "74f2880bacf5180d1a2020260792c442de025c3cf248f61a762e68159c31bb17",
+      "alt": "A fulfilment worker packing a parcel beside delivery tracking graphics.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-023-A-parcel-packing-delivery.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-023",
+      "concept_title": "Parcel packing and delivery",
+      "description": "A fulfilment worker packing a parcel beside delivery tracking graphics.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 46.5,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-024-A",
+      "title": "ERP, POS and marketplace integration",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 240036,
+      "sha256": "45d9d54953d3bf8e08ca936d72449f09ea442c5619be611041cd5a650257c622",
+      "source_sha256": "f4dc213a4edaa172093a9df7610fedcd89314ddb81481875094dc04ed4de17ac",
+      "alt": "Two colleagues working with a point-of-sale terminal and connected commerce systems.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-024-A-erp-pos-marketplace.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-024",
+      "concept_title": "ERP, POS and marketplace integration",
+      "description": "Two colleagues working with a point-of-sale terminal and connected commerce systems.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 43.47,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-025-A",
+      "title": "Home decor artisan",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 367950,
+      "sha256": "dd1c27f17c885f325c6aa1edfebc3848d618a82d76eb4ba45c0e569913b9aac9",
+      "source_sha256": "19b076f73f94975f387be4fce2ac0a7fc1c69a3e32b0dfdb0734512616278d8e",
+      "alt": "An artisan presenting handmade home decor products beside her digital storefront.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-025-A-home-decor-artisan.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-025",
+      "concept_title": "Home decor artisan",
+      "description": "An artisan presenting handmade home decor products beside her digital storefront.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 46.6,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-026-A",
+      "title": "Organic food founder",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 295698,
+      "sha256": "1cdac37480a24e01eab86abb086ae6183ee8420825f7986d4ec07502e8447635",
+      "source_sha256": "71f7f83965781528e8bdf463872d8e1d724ad7fdfa905604390fe5aee87c8b93",
+      "alt": "A founder showcasing packaged food products beside an online product catalogue.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-026-A-organic-food-founder.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-026",
+      "concept_title": "Organic food founder",
+      "description": "A founder showcasing packaged food products beside an online product catalogue.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 52.24,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-027-A",
+      "title": "Sports and fitness retailer",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 202806,
+      "sha256": "984619b734b5b0281ddbd881a77f275a3a9ad2d7e5e13893b90b6253cd6cdbf7",
+      "source_sha256": "615ccc3ccb1d84b092a40ef54076e6c52b3a713e68ba2fdeb8a61b9b687b6ee3",
+      "alt": "A retailer holding a kettlebell beside a sporting goods storefront.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-027-A-sports-fitness-retailer.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-027",
+      "concept_title": "Sports and fitness retailer",
+      "description": "A retailer holding a kettlebell beside a sporting goods storefront.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 55.95,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-028-A",
+      "title": "B2B wholesale owner",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 227376,
+      "sha256": "1458f6e5f3ea2ae856ab1afbea3a237d7dd8e7088fd69268c8d7bae8a26abea0",
+      "source_sha256": "ecc52dab5f72701857aa4a6b09001f6cf13ae437dae7de67c28c23b014523972",
+      "alt": "A wholesaler reviewing apparel and a digital product catalogue.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-028-A-b2b-wholesale-owner.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-028",
+      "concept_title": "B2B wholesale owner",
+      "description": "A wholesaler reviewing apparel and a digital product catalogue.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 43.96,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-029-A",
+      "title": "CRM and loyalty",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 236344,
+      "sha256": "9d470a1fc1f22b1f5cb90a822efa85a89679523947bfd06bc9b027a3af7bd4d9",
+      "source_sha256": "9c518dad34212977d6d8d7a76f6baacb310c557f71175fe4bec0e7c2dc636183",
+      "alt": "A merchant reviewing customer profiles and loyalty workflows on a tablet.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-029-A-crm-loyalty.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-029",
+      "concept_title": "CRM and loyalty",
+      "description": "A merchant reviewing customer profiles and loyalty workflows on a tablet.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 53.55,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-ECOM-HUM-030-A",
+      "title": "Retention email campaigns",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 176476,
+      "sha256": "a52209c2ab86d0a04f7d96be833d8e0c49f4805c46879d71b8acb4b2919c0dbf",
+      "source_sha256": "7aa540ec2da8b87ad6afd8ab33342693bbe4b5d8154072f4f4a04f01fa1ea5f2",
+      "alt": "A merchant reviewing a campaign calendar and email automation on a tablet.",
+      "path": "assets/e-commerce/LM-MEDIA-ECOM-HUM-030-A-retention-email-campaign.webp",
+      "production_ready": false,
+      "processing": "Original retained locally. Near-transparent alpha residue removed, near-opaque alpha normalized, composition scaled proportionally with clear transparent canvas padding; WebP quality 90.",
+      "collection": "LM-MEDIA-025",
+      "service": "e-commerce",
+      "subcategory": "human-led",
+      "variant": "A",
+      "visual_type": "photorealistic-human-led",
+      "concept": "HUM-030",
+      "concept_title": "Retention email campaigns",
+      "description": "A merchant reviewing a campaign calendar and email automation on a tablet.",
+      "format": "webp",
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_type": "AI-generated photorealistic artwork",
+      "usage": [
+        "E-commerce service page",
+        "Draft visual review"
+      ],
+      "background_policy": "transparent illustration",
+      "theme": "both themes",
+      "transparency": {
+        "transparent_pixel_percent": 60.61,
+        "edge_alpha_max": 0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
     }
   ],
   "collections": [
