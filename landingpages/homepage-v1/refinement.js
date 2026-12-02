@@ -7,7 +7,7 @@
     const previous = rail.querySelector('[data-rail-prev]');
     const next = rail.querySelector('[data-rail-next]');
     const stage = rail.closest('.framework-layout') || rail;
-    const scrollDriven = Boolean(rail.closest('#process'));
+    const scrollDriven = Boolean(rail.closest('#challenges, #segments, #framework, #process'));
     const track = document.createElement('div');
     track.className = 'rail-scroll-track';
     stage.before(track);
