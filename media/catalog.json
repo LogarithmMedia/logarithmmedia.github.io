@@ -15869,6 +15869,936 @@
         ],
         "edge_alpha_max": 1
       }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-001-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-hero",
+      "title": "Founder site review",
+      "variant": "A",
+      "description": "Hero concepts. Fictional scene for the Web Development landing page.",
+      "alt": "A founder compares her services website on a desktop monitor and phone.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-001-A-founder-site-review.webp",
+      "bytes": 205292,
+      "sha256": "ff8d23dd0014c0784887acda21016a7b6fbc18835e0d3b69ce2e9617b80ae604",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "1e33dedfe4997c0d9628130a3f305a4355fd2ea4df20aa4f2a11f99e32261963",
+      "transparency": {
+        "transparent_pixel_percent": 28.04,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-002-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-hero",
+      "title": "Collaborative prototype",
+      "variant": "A",
+      "description": "Hero concepts. Fictional scene for the Web Development landing page.",
+      "alt": "A designer and business owner compare a wireframe with a finished homepage.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-002-A-collaborative-prototype.webp",
+      "bytes": 239328,
+      "sha256": "b5424d29f8e900666b5c5e6ea095aa9c39c99fa89a78978cc9541ac406ceda99",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "61f2760bc94bb44501a2df149e5c3378a38ff229788b966766c5c8c541faac28",
+      "transparency": {
+        "transparent_pixel_percent": 31.09,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-003-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-hero",
+      "title": "Mobile booking",
+      "variant": "A",
+      "description": "Hero concepts. Fictional scene for the Web Development landing page.",
+      "alt": "A customer chooses an available appointment time on his phone.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-003-A-mobile-booking.webp",
+      "bytes": 183740,
+      "sha256": "faf675e1d47a3cda22d0b1721e41c3395bbdfffde6daba8641367ee20c6e6720",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "bb97dd3901300decb54717fe095cc3e507a117ec680dcbcb753770ad0f27028e",
+      "transparency": {
+        "transparent_pixel_percent": 40.46,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-004-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-hero",
+      "title": "Owner redesign",
+      "variant": "A",
+      "description": "Hero concepts. Fictional scene for the Web Development landing page.",
+      "alt": "A business owner compares two versions of her website.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-004-A-owner-redesign.webp",
+      "bytes": 183076,
+      "sha256": "3e9d31e46b6332b94a61db3872b4c9bb71a5182505f3440cb8402e18aaedb414",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "38d6c9ab9a3ebdb22482e232ec3df51fac1028793fc90d46aa34b89b645eb9a5",
+      "transparency": {
+        "transparent_pixel_percent": 38.6,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-005-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-hero",
+      "title": "B2B services",
+      "variant": "A",
+      "description": "Hero concepts. Fictional scene for the Web Development landing page.",
+      "alt": "A consultant presents service categories on a corporate website.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-005-A-b2b-services.webp",
+      "bytes": 129508,
+      "sha256": "d7bf37011dc11e876e754aa815ef6478463086caceb5f9873a7e777871216fc8",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "2ba31c3651c5fb13bc0ccd63cf7ead0274843cf8e0a513c1e8201e3c0903ba60",
+      "transparency": {
+        "transparent_pixel_percent": 43.49,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-006-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-hero",
+      "title": "Clinic appointment",
+      "variant": "A",
+      "description": "Hero concepts. Fictional scene for the Web Development landing page.",
+      "alt": "A practice manager checks the online appointment calendar.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-006-A-clinic-appointment.webp",
+      "bytes": 159704,
+      "sha256": "84d0b2f8ba2c45383be511ecf527d2ce3477cb6f9841f2eb7457ea97b83cd3a5",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "ac57d4283f581389a76d09f7a4ef33ff0075242dc83e22bc533a63d6d8b71a5d",
+      "transparency": {
+        "transparent_pixel_percent": 44.26,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-007-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-hero",
+      "title": "School admissions",
+      "variant": "A",
+      "description": "Hero concepts. Fictional scene for the Web Development landing page.",
+      "alt": "Two admissions colleagues review course discovery and the enquiry form.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-007-A-school-admissions.webp",
+      "bytes": 187132,
+      "sha256": "e4abddc0764db470a071d81c8cf92ef851d5bcbc8f8c2fd0f6a76d2a6e0250f1",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "ad57816ad20c21ad582e88bc52cb85ce58d875bd4064ac5b9fc1f64820ea29f4",
+      "transparency": {
+        "transparent_pixel_percent": 26.86,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-008-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-hero",
+      "title": "Property viewing",
+      "variant": "A",
+      "description": "Hero concepts. Fictional scene for the Web Development landing page.",
+      "alt": "A property advisor reviews a listing and viewing request on a tablet.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-008-A-property-viewing.webp",
+      "bytes": 161434,
+      "sha256": "ae4039fe11654a42d128d512092052f226e51a331da8c6e6c7bde045e9f253b1",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "72cdc76f97c7d55d2452dee4aaaf1726da64931d0c9b194b887cbb606f2b95f5",
+      "transparency": {
+        "transparent_pixel_percent": 53.25,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-009-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-hero",
+      "title": "Local quote request",
+      "variant": "A",
+      "description": "Hero concepts. Fictional scene for the Web Development landing page.",
+      "alt": "A local service owner checks a quote request on his tablet.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-009-A-local-quote-request.webp",
+      "bytes": 137184,
+      "sha256": "9a9f866d4eb8945176097c0d51ac0814080bf450d3ebacef2178edc48958775d",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "b8f545408c15a98893434cc5850f7b332a1e08689dcb9b821b445ba22b10cee6",
+      "transparency": {
+        "transparent_pixel_percent": 45.9,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-010-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-hero",
+      "title": "CMS handover",
+      "variant": "A",
+      "description": "Hero concepts. Fictional scene for the Web Development landing page.",
+      "alt": "Two colleagues compare a CMS update with the live website.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-010-A-cms-handover.webp",
+      "bytes": 172580,
+      "sha256": "48f20df6ab74cd9894cbddf986d7daa6869bc2b3941527f8993b6211bf134516",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "8cb1bd6e4db0a870753926f7a4613d547c171f04e287b376b7b41dbf4aa40163",
+      "transparency": {
+        "transparent_pixel_percent": 32.93,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-011-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-challenges",
+      "title": "Outdated navigation",
+      "variant": "A",
+      "description": "Business challenges. Fictional scene for the Web Development landing page.",
+      "alt": "A business owner searches the nested menu of his website.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-011-A-outdated-navigation.webp",
+      "bytes": 162262,
+      "sha256": "306a1fe2827f9ac1e0c86fb0f571c962d9543595840dc8291ec5b14e0b18448e",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "bc3f7448aa2d604644c23941439a7bbcd5593746007adeee5d48743681e6f902",
+      "transparency": {
+        "transparent_pixel_percent": 42.76,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-012-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-challenges",
+      "title": "Slow mobile page",
+      "variant": "A",
+      "description": "Business challenges. Fictional scene for the Web Development landing page.",
+      "alt": "A visitor waits for a website to load on her phone.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-012-A-slow-mobile-page.webp",
+      "bytes": 177552,
+      "sha256": "803b95decd17666253c6178b90c35d421d679585667337623a3099af781229dd",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "f60e0df7714e1e9c3517f596d5022a6746cb39595bd19e8bcd613d464e035c4c",
+      "transparency": {
+        "transparent_pixel_percent": 48.38,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-013-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-challenges",
+      "title": "Long enquiry form",
+      "variant": "A",
+      "description": "Business challenges. Fictional scene for the Web Development landing page.",
+      "alt": "A prospective customer pauses at a long enquiry form.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-013-A-long-enquiry-form.webp",
+      "bytes": 175700,
+      "sha256": "d2a6a33f76f5b5c5dbb0f11383b99d6b888ef89113ba9e1d678c9888a89dbd4e",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "f4712d006b291daa8df4fb01268fb35d3b49c6817b277cdd9e39288175595f7a",
+      "transparency": {
+        "transparent_pixel_percent": 30.97,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-014-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-challenges",
+      "title": "Inconsistent hours",
+      "variant": "A",
+      "description": "Business challenges. Fictional scene for the Web Development landing page.",
+      "alt": "An office manager compares opening hours on two website pages.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-014-A-inconsistent-hours.webp",
+      "bytes": 157412,
+      "sha256": "1f2cc6ff682843fbb097e3dcf962ec0c96889ae35485ec2e16a3370f1ed0d663",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "a5c48bcc4ddf2e56becd319461bf6af5de1590a13c5ee4d82cc8c6e921912146",
+      "transparency": {
+        "transparent_pixel_percent": 42.13,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-015-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-services",
+      "title": "Corporate service structure",
+      "variant": "A",
+      "description": "What we build. Fictional scene for the Web Development landing page.",
+      "alt": "A consultant arranges service categories for a corporate website.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-015-A-corporate-service-structure.webp",
+      "bytes": 139850,
+      "sha256": "2e02a3a9619f17ed3ac39128e53e9a8233d6f67979c4a334ae2448123545c66d",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "c45ae71912934fefe0f93a62c4197aeef672445d11d4b14231d7ecf6f3769e4d",
+      "transparency": {
+        "transparent_pixel_percent": 41.0,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-016-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-services",
+      "title": "Campaign landing page",
+      "variant": "A",
+      "description": "What we build. Fictional scene for the Web Development landing page.",
+      "alt": "A marketer reviews a webinar landing page on a laptop.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-016-A-campaign-landing-page.webp",
+      "bytes": 165234,
+      "sha256": "f4ae46e9e354cb928346a4099d9c5a355af483639d9f329619c987f0c495b892",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "b0f127c9ec04cb0c4565f899c08069e9269d17702a47efc12dc4da8d6c7e50cf",
+      "transparency": {
+        "transparent_pixel_percent": 41.77,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-017-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-services",
+      "title": "Custom quote calculator",
+      "variant": "A",
+      "description": "What we build. Fictional scene for the Web Development landing page.",
+      "alt": "A developer tests the inputs and result in a service quote calculator.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-017-A-custom-quote-calculator.webp",
+      "bytes": 144004,
+      "sha256": "9c7bb70950eee66406df187442a38fe15c03a218accc5a7c3681533d17eae0df",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "7feb3903d0df6e15734a4082a1a42d7d971588ca290975232bb426ffcd38c8da",
+      "transparency": {
+        "transparent_pixel_percent": 46.4,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-018-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-services",
+      "title": "CMS service editor",
+      "variant": "A",
+      "description": "What we build. Fictional scene for the Web Development landing page.",
+      "alt": "A content editor adds a service page in a content management system.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-018-A-cms-service-editor.webp",
+      "bytes": 142014,
+      "sha256": "e5e700aebd310414f3bab300b175c9a4da1bf6d0cac682f73403f0b1ff9b7ec0",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "1b0e5a6b4f80fec9147718ab505eb03e913f18458668e0498953d1a4f9451e77",
+      "transparency": {
+        "transparent_pixel_percent": 46.52,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-019-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-journey",
+      "title": "Mobile service discovery",
+      "variant": "A",
+      "description": "Visitor journey. Fictional scene for the Web Development landing page.",
+      "alt": "A visitor scans a list of local services on her phone.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-019-A-mobile-service-discovery.webp",
+      "bytes": 184800,
+      "sha256": "4d34f27f3bdd404bc168b168883967a1e57400ac635e5f25418d9a24fd56500c",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "022b3673318c498fa568e63340e2aa16e0e24e395bec458d3b7e334fa5067e54",
+      "transparency": {
+        "transparent_pixel_percent": 46.15,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-020-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-journey",
+      "title": "Service comparison",
+      "variant": "A",
+      "description": "Visitor journey. Fictional scene for the Web Development landing page.",
+      "alt": "A prospective customer compares two service options on a tablet.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-020-A-service-comparison.webp",
+      "bytes": 151146,
+      "sha256": "b1675ff3fc5ee989402fbfe60528675a35a7e5b473ed800f09b20c4f1ace9bca",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "815f8309075b0fcd86d6fbfdcd23174697af710ed98ce1628c10cf02efd9d8b6",
+      "transparency": {
+        "transparent_pixel_percent": 48.88,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-021-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-journey",
+      "title": "Short booking form",
+      "variant": "A",
+      "description": "Visitor journey. Fictional scene for the Web Development landing page.",
+      "alt": "A customer completes a short service booking form.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-021-A-short-booking-form.webp",
+      "bytes": 175994,
+      "sha256": "748ecad7b8230b39c0c98549c92b855fe2eeb3f9bb847693ce0ab90e23f309e3",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "8027a166fb8aaf6574abb6f0dd890fcac227000f76fee219680e79493f1dea13",
+      "transparency": {
+        "transparent_pixel_percent": 45.32,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-022-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-journey",
+      "title": "Returning appointment details",
+      "variant": "A",
+      "description": "Visitor journey. Fictional scene for the Web Development landing page.",
+      "alt": "A returning visitor checks an appointment confirmation on his phone.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-022-A-returning-appointment-details.webp",
+      "bytes": 161250,
+      "sha256": "51c620272ee472f35a7f10c4d458e2b9fb74f6e88412b7618624e2634da3fa31",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "233e26c346bba75b5f0d38572c0345d1a55f777971033e92119b0fd9d3d35265",
+      "transparency": {
+        "transparent_pixel_percent": 48.56,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-023-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-engineering",
+      "title": "Low-end phone test",
+      "variant": "A",
+      "description": "Engineering and handover. Fictional scene for the Web Development landing page.",
+      "alt": "A tester checks website loading on a budget smartphone.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-023-A-low-end-phone-test.webp",
+      "bytes": 136756,
+      "sha256": "070b450dde8fd4f33b990ee7c8c57b2f9fc5f2edcc15442e9ed5aca18e4a306a",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "032dcd5d8fbefa2ce107f18914a9b537eeb02e65e021b07584a0db2ae88c9d06",
+      "transparency": {
+        "transparent_pixel_percent": 49.06,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 1
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-024-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-engineering",
+      "title": "Keyboard accessibility test",
+      "variant": "A",
+      "description": "Engineering and handover. Fictional scene for the Web Development landing page.",
+      "alt": "A QA specialist checks website navigation with a keyboard.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-024-A-keyboard-accessibility-test.webp",
+      "bytes": 175658,
+      "sha256": "cc5bfcb9c95fc5435e09eb79afa0848fccb0731aa9eb303d4cedb4c9e52b4472",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "ea6dda7f61f2b43c487597c80c076586fee0639dc4e4e62a0c55d89bb7829bf5",
+      "transparency": {
+        "transparent_pixel_percent": 42.82,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-025-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-engineering",
+      "title": "CRM enquiry test",
+      "variant": "A",
+      "description": "Engineering and handover. Fictional scene for the Web Development landing page.",
+      "alt": "An operations lead checks that a website enquiry reaches the CRM.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-025-A-crm-enquiry-test.webp",
+      "bytes": 158754,
+      "sha256": "78e44f0fbaaeab0aa1bcaf181a07861df540f7acd0f60c48d84afbc19a852586",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "575d27a97302406a37a6f321523a97aaa8d79e8e447ec2101122aebff7167119",
+      "transparency": {
+        "transparent_pixel_percent": 34.91,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-026-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-engineering",
+      "title": "Backup restore check",
+      "variant": "A",
+      "description": "Engineering and handover. Fictional scene for the Web Development landing page.",
+      "alt": "A developer checks the result of a staging backup restore.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-026-A-backup-restore-check.webp",
+      "bytes": 138778,
+      "sha256": "66583aae19fe41fb46ec6665b8b5a27e44c60de7253346d2b5d17755726ebd92",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "5e3c48c1694ab6637227b1aaa22d81fbcfc06732723a957ae7b14e3f558791ea",
+      "transparency": {
+        "transparent_pixel_percent": 51.23,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-027-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-process",
+      "title": "Project discovery",
+      "variant": "A",
+      "description": "Process and consultation. Fictional scene for the Web Development landing page.",
+      "alt": "A founder and strategist discuss project priorities and a sitemap.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-027-A-project-discovery.webp",
+      "bytes": 166174,
+      "sha256": "1dc2deebd9e109b41381befcc9d535ee9b7f16e31dcf54a10f8c46a4b6bbb7f0",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "b320ebecce13303f3ff401e4564e1eb8b58336c95bdba52f85c930536fc5d981",
+      "transparency": {
+        "transparent_pixel_percent": 36.96,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-028-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-process",
+      "title": "Prototype user test",
+      "variant": "A",
+      "description": "Process and consultation. Fictional scene for the Web Development landing page.",
+      "alt": "A designer observes a visitor trying a website prototype on a tablet.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-028-A-prototype-user-test.webp",
+      "bytes": 215478,
+      "sha256": "499f26821bf9b0c3b50e31f5bc780b173a3d095d29ba6ff13fb817354f5b6506",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "958a4c14f45b85e08fbb877ce5526f0fc7bee2f96b0a11f05500574f5b87c91c",
+      "transparency": {
+        "transparent_pixel_percent": 36.23,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-029-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-process",
+      "title": "Pre-launch team test",
+      "variant": "A",
+      "description": "Process and consultation. Fictional scene for the Web Development landing page.",
+      "alt": "Two team members test a webpage on a laptop and phone before launch.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-029-A-prelaunch-team-test.webp",
+      "bytes": 179242,
+      "sha256": "77327dcab1c23199f67829389548e79d37dd491f4225da938d2f73e6f76801fc",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "adf58af4d9c2869767e3db921eacc941fa4a0fcf743b8d17c312c7100270508d",
+      "transparency": {
+        "transparent_pixel_percent": 35.41,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-WEB-HL-030-A",
+      "collection": "LM-MEDIA-027",
+      "service": "web-hl-process",
+      "title": "Founder consultation",
+      "variant": "A",
+      "description": "Process and consultation. Fictional scene for the Web Development landing page.",
+      "alt": "A founder points out a website issue during a consultation.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-030-A-founder-consultation.webp",
+      "bytes": 167852,
+      "sha256": "bd9fcec4f3f20f0808326e9b2e5cc873342504e1f2e82e6d5484296b3855abb6",
+      "source_type": "AI-generated photorealistic human-led illustration",
+      "source_sha256": "6ee438a2061f06f750d600d8431bd91dd71a0f8a9181bd24904d303b16aec37f",
+      "transparency": {
+        "transparent_pixel_percent": 36.38,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
     }
   ],
   "collections": [
@@ -15963,6 +16893,10 @@
     {
       "id": "LM-MEDIA-026",
       "title": "Homepage V1 creatives"
+    },
+    {
+      "id": "LM-MEDIA-027",
+      "title": "Web Development human-led creatives"
     }
   ]
 }
