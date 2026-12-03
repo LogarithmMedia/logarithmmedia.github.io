@@ -3,7 +3,7 @@
   "collection": "LM-MEDIA",
   "title": "Media Library",
   "release_status": "draft",
-  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. E-commerce square advertising exports accepted for draft review. E-commerce landscape advertising exports accepted for draft review. E-commerce feed portrait advertising exports accepted for draft review. Thirty supplemental human-led E-commerce creatives added for draft review.",
+  "notes": "Clean restart: nine transparent service illustrations, four transparent challenge illustrations, six transparent conceptual project mockups, four intentional full-bleed customer segment photographs, four transparent growth framework illustrations, five transparent process illustrations, six intentional full-bleed editorial covers, eight opaque abstract brand backgrounds (four original and four calm alternatives), five opaque social sharing cover bases, four opaque hero alternatives, three transparent pricing and engagement illustrations, one transparent contextual help illustration, four transparent brand identity PNGs, eight transparent SEO service-page illustrations (four original variants and four human-led supplements), eight transparent Google Ads & PPC service-page illustrations (four object-only and four human-led), eight transparent Search Engine Marketing service-page illustrations (four object-only and four human-led), and twelve intentional full-bleed Social Media Marketing photographs and twelve transparent Social Media Marketing illustrations (four object-only A, four female-led B and four male-led C), plus four supplemental male-oriented derived crops with observed alpha, and eighteen transparent Content Marketing illustrations (nine core and nine supplemental; three core slots pending), and fourteen transparent Email Marketing illustrations (eleven core and three supplemental; retention object-only pending; six edge-alpha review flags), and twenty-two transparent Market Research illustrations (twelve core and ten supplemental). Eight transparent Web Development technical illustrations, four transparent photorealistic female-led illustrations and four transparent photorealistic male-led illustrations. Draft only; owner approval required before production use. Four transparent E-commerce technical illustrations accepted for draft review. Four additional commerce operations and integration illustrations accepted for draft review. Four additional platform development, migration and conversion illustrations accepted for draft review. Four photorealistic female-led E-commerce illustrations accepted for draft review. Four photorealistic male-led E-commerce illustrations accepted for draft review. Four additional photorealistic E-commerce illustrations accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Two functional E-commerce showcase masters accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. Four E-commerce advertising master compositions accepted for draft review. E-commerce square advertising exports accepted for draft review. E-commerce landscape advertising exports accepted for draft review. E-commerce feed portrait advertising exports accepted for draft review. Thirty supplemental human-led E-commerce creatives added for draft review. Seventeen transparent Homepage V1 creatives added for draft review, including two illustrative project concepts.",
   "assets": [
     {
       "id": "LM-MEDIA-SVC-001-A",
@@ -15342,6 +15342,533 @@
         ]
       },
       "review_notes": "Decoded alpha, dimensions and transparent canvas edges checked. Light and dark contact sheets reviewed. Owner review required before production use."
+    },
+    {
+      "id": "LM-MEDIA-HOME-001-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-primary",
+      "title": "Hero - Digital growth partnership",
+      "variant": "A",
+      "description": "Hero, web design and consultation.",
+      "alt": "Indian marketing professionals collaborating at a laptop with digital growth and website graphics.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-001-A-hero-digital-growth-partnership.webp",
+      "bytes": 246906,
+      "sha256": "14fa1c355bff1280385a5de56e49b20c070792bb7e12f3194dddd40a42b4ed95",
+      "source_type": "AI-generated standalone raster illustration",
+      "source_sha256": "0ab549a58a2f7c5987f68c45c38c2c0d252088636dcad6e3e25de97355aea7db",
+      "transparency": {
+        "transparent_pixel_percent": 26.68,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 253
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-002-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-primary",
+      "title": "Web design and development",
+      "variant": "A",
+      "description": "Hero, web design and consultation.",
+      "alt": "Indian web designer working at a desktop monitor and phone with website design visuals.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-002-A-web-design-and-development.webp",
+      "bytes": 180346,
+      "sha256": "4509469e252d2d45c46712afa377e095788d544e897863ea304a906306b5cafe",
+      "source_type": "AI-generated standalone raster illustration",
+      "source_sha256": "c125cd8ab73bd5e98008fb81fb0bb9c85249baa8e0505ac246a38a1ff31c5d99",
+      "transparency": {
+        "transparent_pixel_percent": 66.91,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 1
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-003-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-primary",
+      "title": "Let us talk - Business consultation",
+      "variant": "A",
+      "description": "Hero, web design and consultation.",
+      "alt": "Two Indian business professionals discussing analytics and growth around a consultation table.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-003-A-let-us-talk-business-consultation.webp",
+      "bytes": 262054,
+      "sha256": "e6d6f4549ecaed304dfbce7b5b9c4c5805c41b47aed72b9bb88450e050930c73",
+      "source_type": "AI-generated standalone raster illustration",
+      "source_sha256": "01ad7939415d9993e406dbf1d41885d9affbcae70e0e53fcdb434306fc9add73",
+      "transparency": {
+        "transparent_pixel_percent": 29.5,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 254
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-004-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-segments",
+      "title": "B2B businesses",
+      "variant": "A",
+      "description": "Who we work with.",
+      "alt": "Two business professionals reviewing a lead pipeline at a laptop.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-004-A-b2b-businesses.webp",
+      "bytes": 259736,
+      "sha256": "a51eeda27c1a9e58decbfcce00864d25f2546397475f80ced06847d399aadc8b",
+      "source_type": "AI-generated standalone raster illustration",
+      "source_sha256": "7bc48f157619479720b694f98c432c472e8f4462232012f4cdc3c275c6e788f8",
+      "transparency": {
+        "transparent_pixel_percent": 33.11,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 253
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-005-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-segments",
+      "title": "E-commerce brands",
+      "variant": "A",
+      "description": "Who we work with.",
+      "alt": "An ecommerce business owner checking online orders beside shipping parcels.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-005-A-e-commerce-brands.webp",
+      "bytes": 177154,
+      "sha256": "06707646c3a15a58b1799db7e23327f6a815031ec75a9ffd8447bffb8157d29e",
+      "source_type": "AI-generated standalone raster illustration",
+      "source_sha256": "d0a8337686ff15993f24a522511e73ceeb9490ed42c3169a139f03d93e99b752",
+      "transparency": {
+        "transparent_pixel_percent": 51.71,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 254
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-006-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-segments",
+      "title": "Local businesses",
+      "variant": "A",
+      "description": "Who we work with.",
+      "alt": "A neighborhood shop owner beside a checkout counter and location icon.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-006-A-local-businesses.webp",
+      "bytes": 270478,
+      "sha256": "c4ec437fb146a387c77527304548e3ba8f91b186dc2a159e9ff9d4c6c30d66a1",
+      "source_type": "AI-generated standalone raster illustration",
+      "source_sha256": "ab760ee8bc6dd74750268ddd61805f90fe5fdac91983da0c2417e6d4ccc97d11",
+      "transparency": {
+        "transparent_pixel_percent": 48.26,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 254
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-007-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-segments",
+      "title": "Startups",
+      "variant": "A",
+      "description": "Who we work with.",
+      "alt": "Two startup founders discussing a digital product prototype at a small table.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-007-A-startups.webp",
+      "bytes": 200596,
+      "sha256": "bf79ff7e994635d7c84158fa5a2164fe78619d84e1bb2597447fab198612f3c1",
+      "source_type": "AI-generated standalone raster illustration",
+      "source_sha256": "32427d06ac48db962dc5778ff97b5fc542a6540e7b2afa727b75b6eb7595cb9e",
+      "transparency": {
+        "transparent_pixel_percent": 52.13,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 2
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-008-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-business",
+      "title": "Business challenges",
+      "variant": "A",
+      "description": "Marketing performance and disconnected systems.",
+      "alt": "A business owner reviewing underperforming marketing, represented by a declining chart and disconnected funnel.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-008-A-business-challenges.webp",
+      "bytes": 219424,
+      "sha256": "83b248a19e58a00d17b32e19e2e0dbd05b51fdc5c99bead5c38198c1c85422d0",
+      "source_type": "AI-generated standalone raster illustration",
+      "source_sha256": "45df6409c168e04a4591876ab99a2d0b663acffd331fda6fcfda8467e06f2b45",
+      "transparency": {
+        "transparent_pixel_percent": 42.44,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 253
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-009-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-business",
+      "title": "Business outcomes",
+      "variant": "A",
+      "description": "Qualified leads and measurable growth.",
+      "alt": "A business owner reviewing progress on a tablet beside a connected funnel and rising chart.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-009-A-business-outcomes.webp",
+      "bytes": 241630,
+      "sha256": "3671ca36c625aa7d750394a4b6bd7fe15cb1eaac25e20b354d28eabe6e8ab31e",
+      "source_type": "AI-generated standalone raster illustration",
+      "source_sha256": "fbafdd0b390d83cfa87d34f91c7142a55748c14638ce043a794023b9b1ad1b1e",
+      "transparency": {
+        "transparent_pixel_percent": 43.52,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 253
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-010-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-growth",
+      "title": "Connected Marketing System",
+      "variant": "A",
+      "description": "Growth framework.",
+      "alt": "Indian marketing strategist at a laptop with connected website, search, campaign and customer-management graphics.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-010-A-connected-marketing-system.webp",
+      "bytes": 229912,
+      "sha256": "8276bba18d967a853a1262a99dcc3ed213891822eac2ed74fcd3679abe36b36d",
+      "source_type": "AI-generated original",
+      "source_sha256": "1f82f77fcc9565718fd5cce786b1d906f1d69468efa549b52bfcf9b74911c2e8",
+      "transparency": {
+        "transparent_pixel_percent": 39.04,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 253
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-011-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-growth",
+      "title": "Continuous Optimization",
+      "variant": "A",
+      "description": "Growth framework.",
+      "alt": "Indian marketing analyst at a laptop with a performance dashboard, growth chart and iteration arrows.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-011-A-continuous-optimization.webp",
+      "bytes": 214030,
+      "sha256": "620832968f266e0ac5db035619c02e8ac84becf6317792b7e8fe575c077cf5ce",
+      "source_type": "AI-generated original",
+      "source_sha256": "78f0701a2c5aa06a09efe46e27777acc30a22ed7402302f1e1f17a67186490c3",
+      "transparency": {
+        "transparent_pixel_percent": 46.03,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 254
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-012-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-why",
+      "title": "Clarity at Every Step",
+      "variant": "A",
+      "description": "Why LogarithmMedia.",
+      "alt": "Two Indian agency professionals discussing a laptop with a conceptual performance dashboard.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-012-A-clarity-at-every-step.webp",
+      "bytes": 238026,
+      "sha256": "ef77c54f72ab26afd0eae984d0ccfd1f2608ee738d0741dfbba3a57d9c96e4e9",
+      "source_type": "AI-generated original",
+      "source_sha256": "ccec07149eb3b7d6b2833adebb4776ac212197feaa479efb7740f7ec3d770ffa",
+      "transparency": {
+        "transparent_pixel_percent": 26.52,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 254
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-013-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-insights",
+      "title": "Website Conversion Readiness",
+      "variant": "A",
+      "description": "Insights.",
+      "alt": "Indian UX designer holding a tablet beside responsive website mockups and a checkmark.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-013-A-website-conversion-readiness.webp",
+      "bytes": 100536,
+      "sha256": "fa2b973d9c815b20812e00bae859bf3e813254c4d5d67a344a12270df1edd8c3",
+      "source_type": "AI-generated original",
+      "source_sha256": "500c67a31c245fd4cd6b38b76f6d52fc3334df3b14414ac6420dacd3f32b0f5f",
+      "transparency": {
+        "transparent_pixel_percent": 76.65,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 0
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-014-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-insights",
+      "title": "Effective Advertising Campaigns",
+      "variant": "A",
+      "description": "Insights.",
+      "alt": "Indian marketer holding a tablet beside a blue advertising target and analytics chart.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-014-A-effective-advertising-campaigns.webp",
+      "bytes": 102026,
+      "sha256": "c83d9c634d622508875918aa17b52445183b82bc9036afdb05db04f988ef23b5",
+      "source_type": "AI-generated original",
+      "source_sha256": "6fa90864598279d3282e30365201ea65215f56f57c880cd8d6121b4f231e53ea",
+      "transparency": {
+        "transparent_pixel_percent": 78.28,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 1
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-015-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-insights",
+      "title": "Connecting Brands with Customers",
+      "variant": "A",
+      "description": "Insights.",
+      "alt": "Two Indian colleagues discussing a tablet beside a blue customer community graphic.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-015-A-connecting-brands-with-customers.webp",
+      "bytes": 253976,
+      "sha256": "feb9445113495a84ed5cb525678880747a8a9299cf52d3ad4b7b0652978c9601",
+      "source_type": "AI-generated original",
+      "source_sha256": "3aba26b92ee5cff53f7d5f04df7a90a3ce7f2ca11258f8de823ddae18755b7d6",
+      "transparency": {
+        "transparent_pixel_percent": 33.06,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 253
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-016-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-showcase",
+      "title": "Responsive Web Experience",
+      "variant": "A",
+      "description": "Illustrative project concept featuring a fictional website.",
+      "alt": "Illustrative responsive website design on a desktop monitor, tablet and smartphone.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-016-A-responsive-web-experience.webp",
+      "bytes": 127740,
+      "sha256": "0386f57a2b9fb880822504a137df881e557830ea490b73ff1f9640249fd7158c",
+      "source_type": "AI-generated illustrative portfolio concept",
+      "source_sha256": "90ea0f671587b8368160eb32b03dd0dfc2955a23969edcf3d8d0d7623017e9cf",
+      "transparency": {
+        "transparent_pixel_percent": 33.69,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 1
+      }
+    },
+    {
+      "id": "LM-MEDIA-HOME-017-A",
+      "collection": "LM-MEDIA-026",
+      "service": "home-showcase",
+      "title": "E-commerce Storefront",
+      "variant": "A",
+      "description": "Illustrative project concept featuring a fictional storefront.",
+      "alt": "Illustrative online storefront shown on a laptop and mobile phone beside a shopping bag and parcel.",
+      "format": "webp",
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "status": "draft",
+      "availability": "available",
+      "production_ready": false,
+      "path": "assets/homepage-v1/LM-MEDIA-HOME-017-A-e-commerce-storefront.webp",
+      "bytes": 175138,
+      "sha256": "f3150b6910eb1d9c60a354f1573be16c6ff0cf8a1cc740ab7ec29a3fa024f569",
+      "source_type": "AI-generated illustrative portfolio concept",
+      "source_sha256": "3b4204a6e905624a60bf6760e9d2fe4b6eba852225c65364910c56b729b30c01",
+      "transparency": {
+        "transparent_pixel_percent": 26.9,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edge_alpha_max": 1
+      }
     }
   ],
   "collections": [
@@ -15432,6 +15959,10 @@
     {
       "id": "LM-MEDIA-025",
       "title": "E-commerce"
+    },
+    {
+      "id": "LM-MEDIA-026",
+      "title": "Homepage V1 creatives"
     }
   ]
 }
