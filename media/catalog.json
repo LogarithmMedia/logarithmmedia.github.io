@@ -16026,37 +16026,6 @@
       }
     },
     {
-      "id": "LM-MEDIA-WEB-HL-006-B",
-      "collection": "LM-MEDIA-027",
-      "service": "web-hl-hero",
-      "title": "Clinic appointment",
-      "variant": "B",
-      "description": "Hero concepts. Fictional scene for the Web Development landing page.",
-      "alt": "Seen from behind, a clinic receptionist checks appointment availability on a monitor.",
-      "format": "webp",
-      "width": 1536,
-      "height": 1024,
-      "alpha": true,
-      "status": "draft",
-      "availability": "available",
-      "production_ready": false,
-      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-006-B-clinic-appointment.webp",
-      "bytes": 243798,
-      "sha256": "8567b5574025324cdf451d0d722f48bdfca503994fa36f3e38223676a40895a0",
-      "source_type": "AI-generated photorealistic human-led illustration",
-      "source_sha256": "c07584c8df70f8b15fdc536d3c83871785bc87a0f38c1bce82e982115b1218cf",
-      "transparency": {
-        "transparent_pixel_percent": 31.71,
-        "corner_alpha": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "edge_alpha_max": 0
-      }
-    },
-    {
       "id": "LM-MEDIA-WEB-HL-007-A",
       "collection": "LM-MEDIA-027",
       "service": "web-hl-hero",
@@ -16078,68 +16047,6 @@
       "source_sha256": "ad57816ad20c21ad582e88bc52cb85ce58d875bd4064ac5b9fc1f64820ea29f4",
       "transparency": {
         "transparent_pixel_percent": 26.86,
-        "corner_alpha": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "edge_alpha_max": 0
-      }
-    },
-    {
-      "id": "LM-MEDIA-WEB-HL-008-B",
-      "collection": "LM-MEDIA-027",
-      "service": "web-hl-hero",
-      "title": "Property viewing",
-      "variant": "B",
-      "description": "Hero concepts. Fictional scene for the Web Development landing page.",
-      "alt": "An overhead view shows a property advisor looking down at a listing on a tablet.",
-      "format": "webp",
-      "width": 1536,
-      "height": 1024,
-      "alpha": true,
-      "status": "draft",
-      "availability": "available",
-      "production_ready": false,
-      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-008-B-property-viewing.webp",
-      "bytes": 299980,
-      "sha256": "0b3d1046110e8126623df63d0876777395650e64d36394b2c8557e03ad256b07",
-      "source_type": "AI-generated photorealistic human-led illustration",
-      "source_sha256": "327b972c60ecbd6b41ff014b648c8450ee0cfd585a91b9bc66e53d4d7305f5f5",
-      "transparency": {
-        "transparent_pixel_percent": 33.55,
-        "corner_alpha": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "edge_alpha_max": 0
-      }
-    },
-    {
-      "id": "LM-MEDIA-WEB-HL-009-B",
-      "collection": "LM-MEDIA-027",
-      "service": "web-hl-hero",
-      "title": "Local quote request",
-      "variant": "B",
-      "description": "Hero concepts. Fictional scene for the Web Development landing page.",
-      "alt": "A repair technician reads a service enquiry on his phone beside a tool roll.",
-      "format": "webp",
-      "width": 1536,
-      "height": 1024,
-      "alpha": true,
-      "status": "draft",
-      "availability": "available",
-      "production_ready": false,
-      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-009-B-local-quote-request.webp",
-      "bytes": 229236,
-      "sha256": "543f14a4519348f4b4d96243af0dc85d1ab93efec7c0c0f43c3e326167501056",
-      "source_type": "AI-generated photorealistic human-led illustration",
-      "source_sha256": "7b405fdf5a93322eb953e11bb4e4602da42ae877ccd9bdba8a894e46183be917",
-      "transparency": {
-        "transparent_pixel_percent": 30.48,
         "corner_alpha": [
           0,
           0,
@@ -16274,37 +16181,6 @@
       }
     },
     {
-      "id": "LM-MEDIA-WEB-HL-014-B",
-      "collection": "LM-MEDIA-027",
-      "service": "web-hl-challenges",
-      "title": "Inconsistent hours",
-      "variant": "B",
-      "description": "Business challenges. Fictional scene for the Web Development landing page.",
-      "alt": "An office manager marks conflicting opening hours on two printed website pages.",
-      "format": "webp",
-      "width": 1536,
-      "height": 1024,
-      "alpha": true,
-      "status": "draft",
-      "availability": "available",
-      "production_ready": false,
-      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-014-B-inconsistent-hours.webp",
-      "bytes": 212892,
-      "sha256": "347329fab73459f5a0639163ac3fe0c9c9eb2e27a0262e9ed92892e72170fc3e",
-      "source_type": "AI-generated photorealistic human-led illustration",
-      "source_sha256": "fec6b89af6a4bc890f9af613e235572b23972994df876da377508db27476c9f8",
-      "transparency": {
-        "transparent_pixel_percent": 29.89,
-        "corner_alpha": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "edge_alpha_max": 0
-      }
-    },
-    {
       "id": "LM-MEDIA-WEB-HL-015-A",
       "collection": "LM-MEDIA-027",
       "service": "web-hl-services",
@@ -16326,68 +16202,6 @@
       "source_sha256": "c45ae71912934fefe0f93a62c4197aeef672445d11d4b14231d7ecf6f3769e4d",
       "transparency": {
         "transparent_pixel_percent": 41.0,
-        "corner_alpha": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "edge_alpha_max": 0
-      }
-    },
-    {
-      "id": "LM-MEDIA-WEB-HL-016-B",
-      "collection": "LM-MEDIA-027",
-      "service": "web-hl-services",
-      "title": "Campaign landing page",
-      "variant": "B",
-      "description": "What we build. Fictional scene for the Web Development landing page.",
-      "alt": "From behind her shoulder, a campaign coordinator reviews a webinar page on her laptop.",
-      "format": "webp",
-      "width": 1536,
-      "height": 1024,
-      "alpha": true,
-      "status": "draft",
-      "availability": "available",
-      "production_ready": false,
-      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-016-B-campaign-landing-page.webp",
-      "bytes": 202812,
-      "sha256": "ac587bb0b824a13bb76b9d8586ca4954e0a82dec831b43645e1d677ee27fca9b",
-      "source_type": "AI-generated photorealistic human-led illustration",
-      "source_sha256": "6ef79a50120ae662fc3eb785a7acef0f81806cc199bba3582c51fb8c33d8d270",
-      "transparency": {
-        "transparent_pixel_percent": 31.13,
-        "corner_alpha": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "edge_alpha_max": 0
-      }
-    },
-    {
-      "id": "LM-MEDIA-WEB-HL-017-B",
-      "collection": "LM-MEDIA-027",
-      "service": "web-hl-services",
-      "title": "Custom quote calculator",
-      "variant": "B",
-      "description": "What we build. Fictional scene for the Web Development landing page.",
-      "alt": "A software engineer checks a service quote form on a tablet beside handwritten notes.",
-      "format": "webp",
-      "width": 1536,
-      "height": 1024,
-      "alpha": true,
-      "status": "draft",
-      "availability": "available",
-      "production_ready": false,
-      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-017-B-custom-quote-calculator.webp",
-      "bytes": 174938,
-      "sha256": "565840d3641444259b0be55113456db26de87397317724074f974f75ef27e7bd",
-      "source_type": "AI-generated photorealistic human-led illustration",
-      "source_sha256": "bab82cd56a6c1992f792a9a920b3dc93ca72dd544fce7b5b7d1f69637ed46f55",
-      "transparency": {
-        "transparent_pixel_percent": 46.53,
         "corner_alpha": [
           0,
           0,
@@ -16584,37 +16398,6 @@
       }
     },
     {
-      "id": "LM-MEDIA-WEB-HL-024-B",
-      "collection": "LM-MEDIA-027",
-      "service": "web-hl-engineering",
-      "title": "Keyboard accessibility test",
-      "variant": "B",
-      "description": "Engineering and handover. Fictional scene for the Web Development landing page.",
-      "alt": "A tester uses an external keyboard to navigate a website with a visible focus outline.",
-      "format": "webp",
-      "width": 1536,
-      "height": 1024,
-      "alpha": true,
-      "status": "draft",
-      "availability": "available",
-      "production_ready": false,
-      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-024-B-keyboard-accessibility-test.webp",
-      "bytes": 164816,
-      "sha256": "cc76cd2fe910dad795043039293d8170ec97ddb45bee38a51218e073888f9a60",
-      "source_type": "AI-generated photorealistic human-led illustration",
-      "source_sha256": "bd7acd312adc46c0a606d6753654033cd469c5829f6b3af892cf2b03119c013c",
-      "transparency": {
-        "transparent_pixel_percent": 53.48,
-        "corner_alpha": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "edge_alpha_max": 0
-      }
-    },
-    {
       "id": "LM-MEDIA-WEB-HL-025-A",
       "collection": "LM-MEDIA-027",
       "service": "web-hl-engineering",
@@ -16729,37 +16512,6 @@
       "source_sha256": "958a4c14f45b85e08fbb877ce5526f0fc7bee2f96b0a11f05500574f5b87c91c",
       "transparency": {
         "transparent_pixel_percent": 36.23,
-        "corner_alpha": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "edge_alpha_max": 0
-      }
-    },
-    {
-      "id": "LM-MEDIA-WEB-HL-029-B",
-      "collection": "LM-MEDIA-027",
-      "service": "web-hl-process",
-      "title": "Pre-launch team test",
-      "variant": "B",
-      "description": "Process and consultation. Fictional scene for the Web Development landing page.",
-      "alt": "Two colleagues seen from behind compare a webpage on a laptop and phone before launch.",
-      "format": "webp",
-      "width": 1536,
-      "height": 1024,
-      "alpha": true,
-      "status": "draft",
-      "availability": "available",
-      "production_ready": false,
-      "path": "assets/web-development-human-led/LM-MEDIA-WEB-HL-029-B-prelaunch-team-test.webp",
-      "bytes": 306946,
-      "sha256": "221b67ed8a1b59d961a88b7aee95773868a80474a1f464d31ee59b36a80c15a3",
-      "source_type": "AI-generated photorealistic human-led illustration",
-      "source_sha256": "1f5113c03b647ddea2d44de7ebcb6b4c1b3a33566d68c758cf973704d6dba921",
-      "transparency": {
-        "transparent_pixel_percent": 20.93,
         "corner_alpha": [
           0,
           0,
