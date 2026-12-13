@@ -38,9 +38,11 @@
 <link href="/website-preview/assets/design/sections/hero.css" rel="stylesheet"/>
 <link href="/website-preview/assets/design/landingpages/landing.css" rel="stylesheet"/>
 <link href="/website-preview/assets/design/landingpages/web-development/web.css" rel="stylesheet"/>
+<link href="/website-preview/assets/design/components/hero-slider.css" rel="stylesheet"/>
 <link href="/website-preview/assets/design/landingpages/seo/seo.css" rel="stylesheet"/>
 <script defer="" src="/website-preview/assets/design/sections/hero.js"></script>
 <script defer="" src="/website-preview/assets/design/landingpages/web-development/web.js"></script>
+<script defer="" src="/website-preview/assets/design/components/hero-slider.js"></script>
 <link href="/website-preview/assets/design/pages/homepage-sections.css" rel="stylesheet"/>
 <link href="/website-preview/assets/design/sections/service-marquee.css" rel="stylesheet"/>
 <link href="/website-preview/assets/design/landingpages/seo-variant-b/motion.css" rel="stylesheet"/>
@@ -108,10 +110,10 @@
 <div class="web-stage" data-reveal="">
 <div aria-hidden="true" class="web-orbit">
 </div>
-<div class="web-browser">
+<div aria-label="Featured visuals" aria-roledescription="carousel" class="web-browser" data-hero-slider="" role="region">
 <div class="web-browser-bar"><span aria-hidden="true" class="web-dots"><i></i><i></i><i></i></span><span class="mono">DISCOVER → SHOP → RETURN</span><span aria-hidden="true">⌘</span>
 </div>
-<div class="web-hero-art"><img alt="A woman presenting her online fashion storefront and merchandise." class="web-main-art" decoding="async" fetchpriority="high" height="1024" src="/website-preview/assets/design/media/assets/e-commerce/LM-MEDIA-ECOM-HUM-001-A-fashion-founder.webp" width="1536"/>
+<div class="web-hero-art"><div class="web-hero-slides" data-hero-slides=""><div aria-label="1 of 4: Fashion founder" aria-roledescription="slide" class="web-hero-slide is-active" data-hero-slide="" role="group"><img alt="A woman presenting her online fashion storefront and merchandise." class="web-main-art" decoding="async" fetchpriority="high" height="1024" src="/website-preview/assets/design/media/assets/e-commerce/LM-MEDIA-ECOM-HUM-001-A-fashion-founder.webp" width="1536"/></div><div aria-label="2 of 4: Shopify entrepreneur" aria-roledescription="slide" class="web-hero-slide" data-hero-slide="" hidden="" role="group"><img alt="A man managing an online store on his laptop with commerce interface elements." class="web-main-art" decoding="async" height="1024" loading="lazy" src="/website-preview/assets/design/media/assets/e-commerce/LM-MEDIA-ECOM-HUM-002-A-shopify-entrepreneur.webp" width="1536"/></div><div aria-label="3 of 4: Skincare founder" aria-roledescription="slide" class="web-hero-slide" data-hero-slide="" hidden="" role="group"><img alt="A woman showcasing skincare merchandise alongside a digital product collection." class="web-main-art" decoding="async" height="1024" loading="lazy" src="/website-preview/assets/design/media/assets/e-commerce/LM-MEDIA-ECOM-HUM-003-A-skincare-founder.webp" width="1536"/></div><div aria-label="4 of 4: D2C co-founders" aria-roledescription="slide" class="web-hero-slide" data-hero-slide="" hidden="" role="group"><img alt="Two entrepreneurs collaborating on their direct-to-consumer online store." class="web-main-art" decoding="async" height="1024" loading="lazy" src="/website-preview/assets/design/media/assets/e-commerce/LM-MEDIA-ECOM-HUM-008-A-d2c-cofounders.webp" width="1536"/></div></div>
 <div aria-hidden="true" class="web-float web-float-top"><span>✦</span>
 <div><strong>Discover products</strong><small>Storefront experience</small>
 </div>
@@ -121,8 +123,8 @@
 </div>
 </div>
 <div aria-hidden="true" class="web-scan">
-</div><button aria-pressed="false" class="lm-motion-toggle" data-web-motion="" hidden="" type="button"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path class="lm-motion-pause" d="M7.5 5h3v14h-3zM13.5 5h3v14h-3z"></path><path class="lm-motion-play" d="M8 5.2v13.6a.6.6 0 0 0 .9.5l10.6-6.8a.6.6 0 0 0 0-1L8.9 4.7a.6.6 0 0 0-.9.5z"></path></svg><span class="lm-motion-label">Pause motion</span></button>
-</div>
+</div></div>
+<div class="web-browser-foot"><div class="web-slide-captions"><div class="web-slide-caption is-active" data-hero-caption=""><strong>Fashion founder</strong><small>A storefront that shows the brand</small></div><div class="web-slide-caption" data-hero-caption="" hidden=""><strong>Shopify entrepreneur</strong><small>Simple, organised store management</small></div><div class="web-slide-caption" data-hero-caption="" hidden=""><strong>Skincare founder</strong><small>Products presented with care</small></div><div class="web-slide-caption" data-hero-caption="" hidden=""><strong>D2C co-founders</strong><small>Selling directly to customers</small></div></div><div class="web-slide-controls" data-hero-controls="" hidden=""><button aria-pressed="false" class="lm-motion-toggle" data-web-motion="" hidden="" type="button"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path class="lm-motion-pause" d="M7.5 5h3v14h-3zM13.5 5h3v14h-3z"></path><path class="lm-motion-play" d="M8 5.2v13.6a.6.6 0 0 0 .9.5l10.6-6.8a.6.6 0 0 0 0-1L8.9 4.7a.6.6 0 0 0-.9.5z"></path></svg><span class="lm-motion-label">Pause slideshow and motion</span></button><div aria-label="Choose a slide" class="web-slide-dots" role="group"><button aria-current="true" aria-label="Slide 1: Fashion founder" class="web-slide-dot" data-hero-dot="" type="button"><i></i></button><button aria-current="false" aria-label="Slide 2: Shopify entrepreneur" class="web-slide-dot" data-hero-dot="" type="button"><i></i></button><button aria-current="false" aria-label="Slide 3: Skincare founder" class="web-slide-dot" data-hero-dot="" type="button"><i></i></button><button aria-current="false" aria-label="Slide 4: D2C co-founders" class="web-slide-dot" data-hero-dot="" type="button"><i></i></button></div></div></div>
 </div>
 </div>
 </div>

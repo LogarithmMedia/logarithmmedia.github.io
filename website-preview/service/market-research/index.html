@@ -38,9 +38,11 @@
 <link href="/website-preview/assets/design/sections/hero.css" rel="stylesheet"/>
 <link href="/website-preview/assets/design/landingpages/landing.css" rel="stylesheet"/>
 <link href="/website-preview/assets/design/landingpages/web-development/web.css" rel="stylesheet"/>
+<link href="/website-preview/assets/design/components/hero-slider.css" rel="stylesheet"/>
 <link href="/website-preview/assets/design/landingpages/seo/seo.css" rel="stylesheet"/>
 <script defer="" src="/website-preview/assets/design/sections/hero.js"></script>
 <script defer="" src="/website-preview/assets/design/landingpages/web-development/web.js"></script>
+<script defer="" src="/website-preview/assets/design/components/hero-slider.js"></script>
 <link href="/website-preview/assets/design/pages/homepage-sections.css" rel="stylesheet"/>
 <link href="/website-preview/assets/design/sections/service-marquee.css" rel="stylesheet"/>
 <link href="/website-preview/assets/design/landingpages/seo-variant-b/motion.css" rel="stylesheet"/>
@@ -108,10 +110,10 @@
 <div class="web-stage" data-reveal="">
 <div aria-hidden="true" class="web-orbit">
 </div>
-<div class="web-browser">
+<div aria-label="Featured visuals" aria-roledescription="carousel" class="web-browser" data-hero-slider="" role="region">
 <div class="web-browser-bar"><span aria-hidden="true" class="web-dots"><i></i><i></i><i></i></span><span class="mono">QUESTION → EVIDENCE → DECISION</span><span aria-hidden="true">⌘</span>
 </div>
-<div class="web-hero-art"><img alt="A researcher reviewing printed findings beside a chart and magnifier." class="web-main-art" decoding="async" fetchpriority="high" height="1024" src="/website-preview/assets/design/media/assets/market-research/LM-MEDIA-MR-001-B-market-intelligence-female-led.webp" width="1536"/>
+<div class="web-hero-art"><div class="web-hero-slides" data-hero-slides=""><div aria-label="1 of 4: Market intelligence" aria-roledescription="slide" class="web-hero-slide is-active" data-hero-slide="" role="group"><img alt="A researcher reviewing printed findings beside a chart and magnifier." class="web-main-art" decoding="async" fetchpriority="high" height="1024" src="/website-preview/assets/design/media/assets/market-research/LM-MEDIA-MR-001-B-market-intelligence-female-led.webp" width="1536"/></div><div aria-label="2 of 4: Customer insights" aria-roledescription="slide" class="web-hero-slide" data-hero-slide="" hidden="" role="group"><img alt="A researcher using a tablet beside audience profiles and findings." class="web-main-art" decoding="async" height="1024" loading="lazy" src="/website-preview/assets/design/media/assets/market-research/LM-MEDIA-MR-002-C-customer-insights-male-led.webp" width="1536"/></div><div aria-label="3 of 4: Competitor analysis" aria-roledescription="slide" class="web-hero-slide" data-hero-slide="" hidden="" role="group"><img alt="An analyst reviewing a competitor comparison on a display." class="web-main-art" decoding="async" height="1024" loading="lazy" src="/website-preview/assets/design/media/assets/market-research/LM-MEDIA-MR-003-B-competitor-analysis-female-led.webp" width="1536"/></div><div aria-label="4 of 4: Decision checklist" aria-roledescription="slide" class="web-hero-slide" data-hero-slide="" hidden="" role="group"><img alt="An illustrated research checklist, target and charts." class="web-main-art" decoding="async" height="1024" loading="lazy" src="/website-preview/assets/design/media/assets/market-research/LM-MEDIA-MR-EX-005-A-strategic-decision-checklist.webp" width="1536"/></div></div>
 <div aria-hidden="true" class="web-float web-float-top"><span>✦</span>
 <div><strong>Understand the market</strong><small>Customers and competitors</small>
 </div>
@@ -121,8 +123,8 @@
 </div>
 </div>
 <div aria-hidden="true" class="web-scan">
-</div><button aria-pressed="false" class="lm-motion-toggle" data-web-motion="" hidden="" type="button"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path class="lm-motion-pause" d="M7.5 5h3v14h-3zM13.5 5h3v14h-3z"></path><path class="lm-motion-play" d="M8 5.2v13.6a.6.6 0 0 0 .9.5l10.6-6.8a.6.6 0 0 0 0-1L8.9 4.7a.6.6 0 0 0-.9.5z"></path></svg><span class="lm-motion-label">Pause motion</span></button>
-</div>
+</div></div>
+<div class="web-browser-foot"><div class="web-slide-captions"><div class="web-slide-caption is-active" data-hero-caption=""><strong>Market intelligence</strong><small>Understand your market clearly</small></div><div class="web-slide-caption" data-hero-caption="" hidden=""><strong>Customer insights</strong><small>Learn what customers need</small></div><div class="web-slide-caption" data-hero-caption="" hidden=""><strong>Competitor analysis</strong><small>See where you stand</small></div><div class="web-slide-caption" data-hero-caption="" hidden=""><strong>Decision checklist</strong><small>Turn findings into next steps</small></div></div><div class="web-slide-controls" data-hero-controls="" hidden=""><button aria-pressed="false" class="lm-motion-toggle" data-web-motion="" hidden="" type="button"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path class="lm-motion-pause" d="M7.5 5h3v14h-3zM13.5 5h3v14h-3z"></path><path class="lm-motion-play" d="M8 5.2v13.6a.6.6 0 0 0 .9.5l10.6-6.8a.6.6 0 0 0 0-1L8.9 4.7a.6.6 0 0 0-.9.5z"></path></svg><span class="lm-motion-label">Pause slideshow and motion</span></button><div aria-label="Choose a slide" class="web-slide-dots" role="group"><button aria-current="true" aria-label="Slide 1: Market intelligence" class="web-slide-dot" data-hero-dot="" type="button"><i></i></button><button aria-current="false" aria-label="Slide 2: Customer insights" class="web-slide-dot" data-hero-dot="" type="button"><i></i></button><button aria-current="false" aria-label="Slide 3: Competitor analysis" class="web-slide-dot" data-hero-dot="" type="button"><i></i></button><button aria-current="false" aria-label="Slide 4: Decision checklist" class="web-slide-dot" data-hero-dot="" type="button"><i></i></button></div></div></div>
 </div>
 </div>
 </div>
